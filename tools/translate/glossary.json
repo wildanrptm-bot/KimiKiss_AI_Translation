@@ -1,14 +1,14 @@
 {
- "_note": "Approved glossary (docs/glossary.md; decisions D1-D11 final, approved 2026-10-07). `policy` holds the compact rules per decision, `speakers` the codes and plates, `terms` the checked and advisory terms. Terms: `variants` lists accepted alternatives (case-insensitive); weak=true marks single-character keys that occur inside other words (advisory only); kind honorific/suffix and one- or two-kana keys are not checked. Checker: when `ja` occurs in the source line the English line should use `en` or one of `variants`.",
+ "_note": "Glosarium Lokalisasi Bahasa Indonesia (diadaptasi dari docs/glossary.md; keputusan D1-D11). Properti 'en' dipertahankan sebagai target bahasa Indonesia agar kompatibel dengan skrip checker bawaan.",
  "approved": true,
- "approved_on": "2026-10-07",
+ "approved_on": "2026-11-30",
  "policy": {
   "D1_name_order": {
-   "decision": "Family-given wherever a full name is printed: 'Sakino Asuka', 'Satonaka Narumi'. Full names are rare (introductions); no extra effort. The seven name plates in labels.tsv already follow this and the name-entry screen is surname first ({Nm} then {Nn}). Spoken address is a bare name (D3).",
+   "decision": "Urutan Marga-Nama Depan di mana pun nama lengkap dicetak: 'Sakino Asuka', 'Satonaka Narumi'. Layar input nama menggunakan marga terlebih dahulu ({Nm} lalu {Nn}). Sapaan lisan menggunakan nama panggilan tanpa marga (D3).",
    "order": "family-given"
   },
   "D2_romanization": {
-   "decision": "Hepburn, ASCII only (the font has no macrons), long vowels written as the kana, as the English anime database (MyAnimeList) spells them: ou/oo, uu, ei. Gives Shijou, Yuumi, Kuryuu, Kouichi; names without a long vowel stay Mao, Eriko, Narumi, Asuka, Nana.",
+   "decision": "Hepburn, hanya ASCII (font tidak mendukung makron), vokal panjang ditulis ganda sesuai standar MyAnimeList: ou/oo, uu, ei. Menghasilkan Shijou, Yuumi, Kuryuu, Kouichi; nama tanpa vokal panjang tetap Mao, Eriko, Narumi, Asuka, Nana.",
    "examples": [
     "Shijou",
     "Yuumi",
@@ -17,2308 +17,391 @@
    ],
    "macrons": false,
    "label_changes_applied": {
-    "233": "Shijou Mitsuki (was Gijo Mizuki, wrong reading)",
-    "72": "Kuryuu Megumu (was Kuriu Megumi)",
-    "539": "Hoshino Yuumi (was Hoshino Yumi)"
+    "233": "Shijou Mitsuki",
+    "72": "Kuryuu Megumu",
+    "539": "Hoshino Yuumi"
    },
-   "default_player_name": "Aihara Kouichi ({Nm} = Aihara, {Nn} = Kouichi; GameParam:166/167, K2_Script:13 = Aihara)"
+   "default_player_name": "Aihara Kouichi ({Nm} = Aihara, {Nn} = Kouichi)"
   },
   "D3_honorifics": {
-   "decision": "Omit honorifics, as most anime subtitles do. A name with san/kun/chan/sama is written as the bare name. sensei attached to a name becomes 'Mr. <surname>' or 'Ms. <surname>' by the character's sex. A standalone sensei used as a form of address may stay 'Sensei'. All other special forms follow D5.",
+   "decision": "Hapus akhiran honorifik (-san, -kun, -chan, -sama) seperti standar takarir anime. Nama + sensei menjadi 'Pak <marga>' atau 'Bu <marga>' sesuai jenis kelamin. Sensei yang berdiri sendiri boleh tetap 'Sensei'.",
    "honorifics": "omit",
    "rules": [
-    "name + san/kun/chan/sama -> bare name ('Sakino', 'Narumi', '{Nm}')",
-    "name + senpai -> bare name (standalone senpai: see D5)",
-    "name + sensei -> 'Mr. <surname>' / 'Ms. <surname>' by sex ('Ms. Kawada')",
-    "standalone sensei as address -> 'Sensei' (allowed); as a common noun -> 'teacher'",
-    "never write -san, -kun, -chan, -sama, -senpai, -sensei or -nee after a name"
+    "nama + san/kun/chan/sama -> nama saja ('Sakino', 'Narumi', '{Nm}')",
+    "nama + senpai -> nama saja (senpai berdiri sendiri: lihat D5)",
+    "nama + sensei -> 'Pak <marga>' / 'Bu <marga>' sesuai gender ('Bu Kawada')",
+    "sensei berdiri sendiri sebagai sapaan -> 'Sensei'; sebagai kata benda umum -> 'guru'",
+    "jangan pernah menulis -san, -kun, -chan, -sama, -senpai, -sensei, atau -nee di belakang nama"
    ],
    "kept_address_forms": [
-    "Master",
+    "Tuan",
     "Senpai",
     "Sensei",
-    "Big Bro",
-    "big brother"
-   ],
-   "counts": {
-    "surname+san (nine named characters)": 2432,
-    "chan": 1906,
-    "kun": 991,
-    "senpai": 797,
-    "sensei": 314,
-    "san total": 2845
-   }
+    "Kak",
+    "kakak"
+   ]
   },
   "D4_megumu_gag": {
-   "decision": "Her name is Kuryuu Megumu. Keep the joke: people misread it as 'Megumi' and she corrects them (MEG_DEA:46-67, MEG_KIS_A:37), e.g. \"It's Megumu, not Megumi!\". Translate, do not localize.",
+   "decision": "Namanya Kuryuu Megumu. Pertahankan lelucon salah baca: orang-orang salah membacanya sebagai 'Megumi' dan ia selalu mengoreksinya (MEG_DEA:46-67, MEG_KIS_A:37), mis. \"Namaku Megumu, bukan Megumi!\".",
    "name": "Kuryuu Megumu",
    "misreading": "Megumi"
   },
   "D5_special_address": {
-   "decision": "Keep only the address forms that fit English and that anime subtitles commonly keep. Everything else: keep the name part, drop the suffix.",
+   "decision": "Pertahankan hanya bentuk sapaan yang natural dalam bahasa Indonesia dan budaya anime. Selebihnya: ambil namanya saja, buang akhiran honorifiknya.",
    "kept_address_forms": {
-    "Master": "goshujin-sama, Mitsuki to the player (242 uses; the player and Nana quote it)",
-    "Senpai": "Narumi's standalone senpai for the player (name + senpai -> bare name)",
-    "Sensei": "standalone sensei used as address; allowed",
-    "Big Bro": "Nana's oniichan as a direct address; 'big brother' in prose and narration"
+    "Tuan": "goshujin-sama, panggilan Mitsuki kepada pemain (242 kali; pemain dan Nana juga mengutipnya)",
+    "Senpai": "panggilan standalone Narumi kepada pemain (nama + senpai -> nama saja)",
+    "Sensei": "panggilan standalone sensei; diperbolehkan",
+    "Kak": "panggilan oniichan dari Nana sebagai sapaan langsung; 'kakak' dalam narasi/prosa"
    },
-   "mao": "the player's Mao-nee-chan -> 'Mao' ('Mao-nee' is too foreign); a bare nee-chan -> 'sis' only where the line needs it",
+   "mao": "panggilan pemain Mao-nee-chan -> 'Mao' (atau 'Kak Mao' bila konteks membutuhkan)",
    "bare_name": [
-    "Eriko and Hiiragi call the player by bare {Nm}",
-    "Mao calls the player by bare {Nn}"
+    "Eriko dan Hiiragi memanggil pemain dengan {Nm} saja",
+    "Mao memanggil pemain dengan {Nn} saja"
    ],
-   "nicknames": "keep the name part, drop the suffix: Tomo (Kawada, from Mao), Naru (Narumi, from Nana), Mana (Manami), Rukko (Kaoruko), Eri (Eriko)"
+   "nicknames": "ambil nama panggilannya, buang akhiran: Tomo (Kawada, dari Mao), Naru (Narumi, dari Nana), Mana (Manami), Rukko (Kaoruko), Eri (Eriko)"
   },
   "D6_sfx_laughs": {
-   "decision": "Translate sound effects into English interjections (Hehe, Ahaha, Hmm..., Eep!). Only two romanized signature laughs are kept: 'Ehehe' and 'Fufu'. Narration onomatopoeia becomes English words (Thud, Crash). Tilde: drop by default; keep a trailing '~' only for Mao, Nana and Narumi on playful lines; stretch a vowel ('Sooo') only for emphasis. No action tags like *giggle*.",
+   "decision": "Terjemahkan efek suara ke interjeksi bahasa Indonesia (Hehe, Ahaha, Hmm..., Eek!). Dua tawa khas dipertahankan: 'Ehehe' dan 'Fufu'. Onomatope narasi diterjemahkan (Bruak, Brak). Tanda gelombang (~): umumnya dihapus; pertahankan '~' di akhir kalimat hanya untuk Mao, Nana, dan Narumi saat bercanda. Jangan gunakan tag aksi seperti *cekikikan*.",
    "signature_laughs": [
     "Ehehe",
     "Fufu"
    ],
-   "tilde": "mostly dropped; trailing ~ only Mao, Nana, Narumi when playful",
-   "table": "docs/glossary.md section 1 (Sound effects and interjections)"
+   "tilde": "umumnya dihapus; ~ di akhir hanya untuk Mao, Nana, Narumi saat bercanda"
   },
   "D7_punctuation": {
-   "decision": "Ellipsis: three ASCII periods '...' for the single ellipsis and '......' for the double; no spaced dots and no ellipsis glyph. Stammer: initial letter + hyphen, one repeat ('S-sorry', 'I-it's'), only where the Japanese repeats the sound; {W n} splits inside words are voice timing, not stammer. Speech in straight double quotes; thoughts in (parentheses) as the Japanese does; narration unquoted. ?! for exclamation-question marks; never more than two marks in a row.",
+   "decision": "Elipsis: tiga titik ASCII '...' untuk elipsis tunggal dan '......' untuk elipsis ganda. Gagap: huruf awal + tanda hubung, satu pengulangan ('M-maaf', 'I-itu'), hanya jika bahasa Jepang mengulang bunyinya. Dialog menggunakan tanda kutip ganda lurus; monolog batin dalam tanda (kurung); narasi tanpa kutip. Gunakan ?! untuk tanda tanya-seru; maksimal dua tanda baca berurutan.",
    "ellipsis": "...",
    "double_ellipsis": "......",
-   "stammer": "S-sorry",
+   "stammer": "M-maaf",
    "speech_quotes": "straight double quotes",
    "thought_quotes": "parentheses",
    "max_stacked_marks": 2
   },
   "D8_school_game_terms": {
-   "decision": "school festival; Topic Bag (not deck); Discipline Committee; Library Committee; Year 1/2/3 and Class 2-A; Infirmary; Schoolyard; Gym. Tab and label texts stay as in labels.tsv ('Back Lot', 'Garden'); prose may use the natural phrase ('behind the school', 'flower bed'). A teacher's title follows D3.",
+   "decision": "festival sekolah; Kantong Topik; Komisi Disiplin; Pengurus Perpustakaan; Kelas 1/2/3 dan Kelas 2-A; UKS; Lapangan; Aula Olahraga. Teks tab/label mengikuti labels.tsv, sedangkan prosa/dialog menggunakan frasa alami ('belakang sekolah', 'taman bunga').",
    "terms": [
-    "school festival",
-    "Topic Bag",
-    "Discipline Committee",
-    "Library Committee",
-    "Year 1",
-    "Year 2",
-    "Year 3",
-    "Class 2-A",
-    "Infirmary",
-    "Schoolyard",
-    "Gym"
+    "festival sekolah",
+    "Kantong Topik",
+    "Komisi Disiplin",
+    "Pengurus Perpustakaan",
+    "Kelas 1",
+    "Kelas 2",
+    "Kelas 3",
+    "Kelas 2-A",
+    "UKS",
+    "Lapangan",
+    "Aula Olahraga"
    ],
    "tabs_vs_prose": {
-    "Back Lot": "behind the school",
-    "Garden": "flower bed"
+    "Belakang Sekolah": "belakang sekolah",
+    "Taman Bunga": "taman bunga"
    }
   },
   "D9_plates": {
-   "decision": "Surname plates as in the original (Nana and Gunpei are given names; KEI is the role Officer). The indent after a plate is raised to 5 cells = 115 px and line 1 starts at that column (script patches Parson.message1.asm and TextWindow.output0.asm, D-023). A plate must measure at most 115 px with tools/font/en_widths.json at scale 1.0. Kobayakawa measures 138 px and does not fit, so MIC uses the given name Michi (58 px). EX1, EX2 and ETC: check in emulator.",
+   "decision": "Plate nama marga sesuai aslinya (Nana dan Gunpei menggunakan nama depan; KEI menggunakan peran Petugas). Lebar maksimal plate adalah 115 px dengan en_widths.json pada skala 1.0.",
    "max_px": 115,
    "indent_cells": 5,
    "plates": {
-    "K2_Script:13": {
-     "speaker": "PLY",
-     "plate": "Aihara",
-     "px": 70,
-     "note": "default; at run time the plate is the typed surname {Nm}, reserved 120 px (en_text.NAME_PX)"
-    },
-    "K2_Script:19": {
-     "speaker": "YUM",
-     "plate": "Hoshino",
-     "px": 86
-    },
-    "K2_Script:22": {
-     "speaker": "NAR",
-     "plate": "Satonaka",
-     "px": 100
-    },
-    "K2_Script:24": {
-     "speaker": "MAO",
-     "plate": "Mizusawa",
-     "px": 107
-    },
-    "K2_Script:26": {
-     "speaker": "ASU",
-     "plate": "Sakino",
-     "px": 72
-    },
-    "K2_Script:28": {
-     "speaker": "ERI",
-     "plate": "Futami",
-     "px": 73
-    },
-    "K2_Script:30": {
-     "speaker": "MIT",
-     "plate": "Shijou",
-     "px": 65
-    },
-    "K2_Script:32": {
-     "speaker": "NAN",
-     "plate": "Nana",
-     "px": 56
-    },
-    "K2_Script:34": {
-     "speaker": "AKI",
-     "plate": "Hiiragi",
-     "px": 70
-    },
-    "K2_Script:36": {
-     "speaker": "TOM",
-     "plate": "Kawada",
-     "px": 86
-    },
-    "K2_Script:38": {
-     "speaker": "MEG",
-     "plate": "Kuryuu",
-     "px": 76
-    },
-    "K2_Script:40": {
-     "speaker": "GUN",
-     "plate": "Gunpei",
-     "px": 75
-    },
-    "K2_Script:42": {
-     "speaker": "MAN",
-     "plate": "Hiba",
-     "px": 49
-    },
-    "K2_Script:44": {
-     "speaker": "KAO",
-     "plate": "Yuzuki",
-     "px": 73
-    },
-    "K2_Script:46": {
-     "speaker": "MIC",
-     "plate": "Michi",
-     "px": 58,
-     "note": "surname Kobayakawa is 138 px and does not fit 115 px: given name used"
-    },
-    "K2_Script:48": {
-     "speaker": "KEI",
-     "plate": "Officer",
-     "px": 76,
-     "note": "the original plate is the role, not the surname"
-    },
-    "K2_Script:50": {
-     "speaker": "EX1",
-     "plate": null,
-     "px": null,
-     "note": "check in emulator"
-    },
-    "K2_Script:52": {
-     "speaker": "EX2",
-     "plate": null,
-     "px": null,
-     "note": "check in emulator"
-    },
-    "K2_Script:54": {
-     "speaker": "ETB",
-     "plate": "Boy",
-     "px": 40
-    },
-    "K2_Script:56": {
-     "speaker": "ETG",
-     "plate": "Girl",
-     "px": 37
-    },
-    "K2_Script:58": {
-     "speaker": "ETC",
-     "plate": "???",
-     "px": 36,
-     "note": "check in emulator"
-    }
+    "K2_Script:13": { "speaker": "PLY", "plate": "Aihara", "px": 70 },
+    "K2_Script:19": { "speaker": "YUM", "plate": "Hoshino", "px": 86 },
+    "K2_Script:22": { "speaker": "NAR", "plate": "Satonaka", "px": 100 },
+    "K2_Script:24": { "speaker": "MAO", "plate": "Mizusawa", "px": 107 },
+    "K2_Script:26": { "speaker": "ASU", "plate": "Sakino", "px": 72 },
+    "K2_Script:28": { "speaker": "ERI", "plate": "Futami", "px": 73 },
+    "K2_Script:30": { "speaker": "MIT", "plate": "Shijou", "px": 65 },
+    "K2_Script:32": { "speaker": "NAN", "plate": "Nana", "px": 56 },
+    "K2_Script:34": { "speaker": "AKI", "plate": "Hiiragi", "px": 70 },
+    "K2_Script:36": { "speaker": "TOM", "plate": "Kawada", "px": 86 },
+    "K2_Script:38": { "speaker": "MEG", "plate": "Kuryuu", "px": 76 },
+    "K2_Script:40": { "speaker": "GUN", "plate": "Gunpei", "px": 75 },
+    "K2_Script:42": { "speaker": "MAN", "plate": "Hiba", "px": 49 },
+    "K2_Script:44": { "speaker": "KAO", "plate": "Yuzuki", "px": 73 },
+    "K2_Script:46": { "speaker": "MIC", "plate": "Michi", "px": 58 },
+    "K2_Script:48": { "speaker": "KEI", "plate": "Petugas", "px": 78 },
+    "K2_Script:50": { "speaker": "EX1", "plate": null, "px": null },
+    "K2_Script:52": { "speaker": "EX2", "plate": null, "px": null },
+    "K2_Script:54": { "speaker": "ETB", "plate": "Siswa", "px": 58 },
+    "K2_Script:56": { "speaker": "ETG", "plate": "Siswi", "px": 50 },
+    "K2_Script:58": { "speaker": "ETC", "plate": "???", "px": 36 }
    }
   },
   "D10_credits_devnotes": {
-   "decision": "Credits stay in Japanese: every StaffRoll record except the player-name 'and' line (StaffRoll:23) and the blank spacer (StaffRoll:25), and the credit rows GUN_PRO:29 to GUN_PRO:119, are translate=false in tools/reinsert/limits.json (note: credits stay Japanese, glossary D10). Dev memos (about 35 lines in MAO_PRO, ERI_PRO, YUM_KIS_A, ASU_PRO, NAR_KIS_A, e.g. 'LV2 kiss, all outfits, with or without mob') are not story text: translate literally, last priority.",
+   "decision": "Kredit tetap dalam bahasa Jepang (translate=false di limits.json). Catatan pengembang (dev memos sekitar 35 baris) diterjemahkan secara harfiah sebagai prioritas terakhir.",
    "credits": "leave in Japanese (translate=false)",
    "translatable_staffroll_records": [
     "StaffRoll:23",
     "StaffRoll:25"
    ],
    "locked_ids": "StaffRoll:* except :23 and :25 (144 records); GUN_PRO:29 .. GUN_PRO:119 (91 records)",
-   "dev_memos": "translate literally, last priority"
+   "dev_memos": "terjemahkan harfiah, prioritas terakhir"
   },
   "D11_tone": {
-   "decision": "Tone per speaker as below (full table with evidence in docs/glossary.md section 1).",
+   "decision": "Gaya bicara tiap karakter (menggunakan aku/kamu sebagai standar remaja sehari-hari, disesuaikan kepribadian masing-masing):",
    "speakers": {
-    "YUM": "soft, hesitant, polite but not stiff; many '...'; 'Yes', 'Mm'; laugh 'Fufu'",
-    "NAR": "bubbly kouhai, always polite, exclamations; says 'Senpai'; laugh 'Ehehe'; tilde allowed",
-    "MAO": "confident older-sister banter, teasing; 'Mao Check #N'; laugh 'Fufu'; tilde allowed",
-    "ASU": "casual tomboy, contractions, sports slang; 'Ahaha', 'Ehehe'; never prim",
-    "ERI": "dry, precise, deadpan; short sentences; no contractions in the cold lines; 'Heh.'",
-    "MIT": "formal, courteous, no contractions, gentle humor; calls the player 'Master'; laugh 'Fufu'",
-    "MEG": "stern, crisp, rule-quoting, fierce when called 'Megumi'; tomboyish pride",
-    "NAN": "cheerful little sister, childish rhythm; 'Big Bro'; 'Ehehe'; tilde allowed",
-    "TOM": "warm older-woman teacher, light teasing; 'Fufu'",
-    "AKI": "casual guy, dry advice; bare names, no honorifics",
-    "GUN": "gruff old shopkeeper; at most 'ya', 'gonna'; not heavy dialect",
-    "PLY": "ordinary boy, mild self-deprecation; thoughts in (...)"
+    "YUM": "lembut, ragu-ragu, sopan tapi tidak kaku; banyak '...'; 'Iya', 'Hm'; tawa 'Fufu'",
+    "NAR": "adik kelas ceria, selalu sopan dan antusias; memanggil 'Senpai'; tawa 'Ehehe'; tilde diperbolehkan",
+    "MAO": "kakak teman masa kecil yang percaya diri dan suka menggoda; 'Cek Mao #N'; tawa 'Fufu'; tilde diperbolehkan",
+    "ASU": "tomboi santai, bahasa gaul/olahraga kasual; 'Ahaha', 'Ehehe'; tidak pernah kaku",
+    "ERI": "datar, presisi, dingin; kalimat pendek; baku ('saya/kamu') pada dialog dingin; 'Heh.'",
+    "MIT": "formal, santun, anggun, humor halus ('saya/Tuan'); memanggil pemain 'Tuan'; tawa 'Fufu'",
+    "MEG": "tegas, ketus, taat aturan, galak jika dipanggil 'Megumi'; kebanggaan tomboi",
+    "NAN": "adik perempuan ceria, ritme kekanak-kanakan; memanggil 'Kak'; 'Ehehe'; tilde diperbolehkan",
+    "TOM": "guru wanita dewasa yang hangat, suka menggoda ringan; 'Fufu'",
+    "AKI": "teman cowok santai, saran ceplas-ceplos; memanggil nama tanpa honorifik",
+    "GUN": "kakek pemilik kedai yang galak namun perhatian; gaya bicara orang tua tegas",
+    "PLY": "remaja laki-laki biasa, kadang merendah; monolog batin dalam (...)"
    }
   }
  },
  "speakers": [
-  {
-   "code": "PLY",
-   "lines": 14846,
-   "ja": "相原 光一 (default)",
-   "reading": "あいはら こういち",
-   "en": "{Nm} {Nn} (default Aihara Kouichi)",
-   "plate": "{Nm}",
-   "role": "Player character: thoughts （…） and speech 「…」 share the code",
-   "plate_id": "K2_Script:13",
-   "plate_px": 96,
-   "plate_note": "default Aihara (70 px); typed surname, reserved 120 px (en_text.NAME_PX)"
-  },
-  {
-   "code": "SYS",
-   "lines": 997,
-   "ja": "(narration)",
-   "reading": "",
-   "en": "",
-   "plate": "",
-   "role": "Narration, no plate"
-  },
-  {
-   "code": "ASU",
-   "lines": 2762,
-   "ja": "咲野 明日夏",
-   "reading": "さきの あすか",
-   "en": "Sakino Asuka",
-   "plate": "Sakino",
-   "role": "Heroine, 2-C, plays on the boys' soccer team",
-   "plate_id": "K2_Script:26",
-   "plate_px": 72
-  },
-  {
-   "code": "NAR",
-   "lines": 2708,
-   "ja": "里仲 なるみ",
-   "reading": "さとなか なるみ",
-   "en": "Satonaka Narumi",
-   "plate": "Satonaka",
-   "role": "Heroine, 1-A, Nana's classmate, udon-shop granddaughter, Udon/Home Ec clubs",
-   "plate_id": "K2_Script:22",
-   "plate_px": 100
-  },
-  {
-   "code": "ERI",
-   "lines": 2698,
-   "ja": "二見 瑛理子",
-   "reading": "ふたみ えりこ",
-   "en": "Futami Eriko",
-   "plate": "Futami",
-   "role": "Heroine, 2-B, IQ-190 loner of the science lab",
-   "plate_id": "K2_Script:28",
-   "plate_px": 73
-  },
-  {
-   "code": "MIT",
-   "lines": 2674,
-   "ja": "祇条 深月",
-   "reading": "しじょう みつき",
-   "en": "Shijou Mitsuki",
-   "plate": "Shijou",
-   "role": "Heroine, 2-B, heiress; calls the player ご主人様",
-   "plate_id": "K2_Script:30",
-   "plate_px": 65
-  },
-  {
-   "code": "MAO",
-   "lines": 2662,
-   "ja": "水澤 摩央",
-   "reading": "みずさわ まお",
-   "en": "Mizusawa Mao",
-   "plate": "Mizusawa",
-   "role": "Heroine, 3rd-year older childhood friend (the player calls her just Mao); the font prints 水〆 for the surname",
-   "plate_id": "K2_Script:24",
-   "plate_px": 107
-  },
-  {
-   "code": "YUM",
-   "lines": 2359,
-   "ja": "星乃 結美",
-   "reading": "ほしの ゆうみ",
-   "en": "Hoshino Yuumi",
-   "plate": "Hoshino",
-   "role": "Heroine, 2-A, shy Library Committee member",
-   "plate_id": "K2_Script:19",
-   "plate_px": 86
-  },
-  {
-   "code": "NAN",
-   "lines": 1224,
-   "ja": "相原 菜々",
-   "reading": "あいはら なな",
-   "en": "{Nm} Nana",
-   "plate": "Nana",
-   "role": "Player's little sister, 1-A; unlockable route NAN; family name follows the player's {Nm}",
-   "plate_id": "K2_Script:32",
-   "plate_px": 56
-  },
-  {
-   "code": "MEG",
-   "lines": 859,
-   "ja": "栗生 恵",
-   "reading": "くりゅう めぐむ",
-   "en": "Kuryuu Megumu",
-   "plate": "Kuryuu",
-   "role": "Heroine (unlocked later), 2-A, Discipline Committee, judo dojo; insists on めぐむ",
-   "plate_id": "K2_Script:38",
-   "plate_px": 76
-  },
-  {
-   "code": "TOM",
-   "lines": 295,
-   "ja": "川田 知子",
-   "reading": "かわだ ともこ",
-   "en": "Kawada Tomoko",
-   "plate": "Kawada",
-   "role": "Modern-Japanese teacher, Swim Club adviser; Mao calls her トモちゃん",
-   "plate_id": "K2_Script:36",
-   "plate_px": 86
-  },
-  {
-   "code": "AKI",
-   "lines": 271,
-   "ja": "柊 明良",
-   "reading": "ひいらぎ あきら",
-   "en": "Hiiragi Akira",
-   "plate": "Hiiragi",
-   "role": "Player's best friend and adviser, 2-A",
-   "plate_id": "K2_Script:34",
-   "plate_px": 70
-  },
-  {
-   "code": "KAO",
-   "lines": 43,
-   "ja": "夕月 薫子",
-   "reading": "ゆづき かおるこ",
-   "en": "Yuzuki Kaoruko",
-   "plate": "Yuzuki",
-   "role": "Narumi's friend, 1-B, udon club; Narumi: るっこちゃん",
-   "plate_id": "K2_Script:44",
-   "plate_px": 73
-  },
-  {
-   "code": "MAN",
-   "lines": 37,
-   "ja": "飛羽 愛美",
-   "reading": "ひば まなみ",
-   "en": "Hiba Manami",
-   "plate": "Hiba",
-   "role": "Narumi's friend, 1-C, udon club; Narumi: まなちゃん",
-   "plate_id": "K2_Script:42",
-   "plate_px": 49
-  },
-  {
-   "code": "GUN",
-   "lines": 10,
-   "ja": "里仲 軍平",
-   "reading": "さとなか ぐんぺい",
-   "en": "Satonaka Gunpei",
-   "plate": "Gunpei",
-   "role": "Narumi's grandfather, owner of 里なか; 10 lines incl. the 鬼兵 drill-sergeant gag",
-   "plate_id": "K2_Script:40",
-   "plate_px": 75
-  },
-  {
-   "code": "MIC",
-   "lines": 5,
-   "ja": "小早川 美千",
-   "reading": "こばやかわ みち",
-   "en": "Kobayakawa Michi",
-   "plate": "Michi",
-   "role": "First-year girl who adores Asuka (5 lines); plate Michi because Kobayakawa (138 px) does not fit",
-   "plate_id": "K2_Script:46",
-   "plate_px": 58
-  },
-  {
-   "code": "KEI",
-   "lines": 5,
-   "ja": "霧島 敬子",
-   "reading": "きりしま けいこ",
-   "en": "Kirishima Keiko",
-   "plate": "Officer",
-   "role": "Guidance officer (補導員), 5 lines",
-   "plate_id": "K2_Script:48",
-   "plate_px": 76
-  },
-  {
-   "code": "ETB",
-   "lines": 30,
-   "ja": "男子",
-   "reading": "",
-   "en": "Boy",
-   "plate": "Boy",
-   "role": "Male student extras (plate 男　子)",
-   "plate_id": "K2_Script:54",
-   "plate_px": 40
-  },
-  {
-   "code": "ETG",
-   "lines": 10,
-   "ja": "女子",
-   "reading": "",
-   "en": "Girl",
-   "plate": "Girl",
-   "role": "Female student extras (plate 女　子)",
-   "plate_id": "K2_Script:56",
-   "plate_px": 37
-  },
-  {
-   "code": "ETC",
-   "lines": 9,
-   "ja": "？？？",
-   "reading": "",
-   "en": "???",
-   "plate": "???",
-   "role": "Unnamed speaker: ramen/udon cooks, shop staff (plate ？？？)",
-   "plate_id": "K2_Script:58",
-   "plate_px": 36,
-   "plate_note": "check in emulator"
-  },
-  {
-   "code": "EX1",
-   "lines": 7,
-   "ja": "特殊１",
-   "reading": "",
-   "en": "(open)",
-   "plate": "?",
-   "role": "Special extra 1 (Mao's friends, soccer teammates); plate: check in emulator",
-   "plate_id": "K2_Script:50",
-   "plate_px": null,
-   "plate_note": "check in emulator"
-  },
-  {
-   "code": "EX2",
-   "lines": 6,
-   "ja": "特殊２",
-   "reading": "",
-   "en": "(open)",
-   "plate": "?",
-   "role": "Special extra 2 (same pool); plate: check in emulator",
-   "plate_id": "K2_Script:52",
-   "plate_px": null,
-   "plate_note": "check in emulator"
-  }
+  { "code": "PLY", "lines": 14846, "ja": "相原 光一 (default)", "reading": "あいはら こういち", "en": "{Nm} {Nn} (default Aihara Kouichi)", "plate": "{Nm}", "role": "Karakter pemain: pikiran （…） dan ucapan 「…」 memakai kode yang sama", "plate_id": "K2_Script:13", "plate_px": 96 },
+  { "code": "SYS", "lines": 997, "ja": "(narration)", "reading": "", "en": "", "plate": "", "role": "Narasi, tanpa plate nama" },
+  { "code": "ASU", "lines": 2762, "ja": "咲野 明日夏", "reading": "さきの あすか", "en": "Sakino Asuka", "plate": "Sakino", "role": "Heroine, 2-C, bermain di tim sepak bola putra", "plate_id": "K2_Script:26", "plate_px": 72 },
+  { "code": "NAR", "lines": 2708, "ja": "里仲 なるみ", "reading": "さとなか なるみ", "en": "Satonaka Narumi", "plate": "Satonaka", "role": "Heroine, 1-A, teman sekelas Nana, cucu pemilik kedai udon, klub Udon/Tata Boga", "plate_id": "K2_Script:22", "plate_px": 100 },
+  { "code": "ERI", "lines": 2698, "ja": "二見 瑛理子", "reading": "ふたみ えりこ", "en": "Futami Eriko", "plate": "Futami", "role": "Heroine, 2-B, siswi penyendiri ber-IQ 190 di lab IPA", "plate_id": "K2_Script:28", "plate_px": 73 },
+  { "code": "MIT", "lines": 2674, "ja": "祇条 深月", "reading": "しじょう みつき", "en": "Shijou Mitsuki", "plate": "Shijou", "role": "Heroine, 2-B, putri keluarga kaya; memanggil pemain ご主人様 (Tuan)", "plate_id": "K2_Script:30", "plate_px": 65 },
+  { "code": "MAO", "lines": 2662, "ja": "水澤 摩央", "reading": "みずさわ まお", "en": "Mizusawa Mao", "plate": "Mizusawa", "role": "Heroine, kakak kelas 3 teman masa kecil (pemain memanggilnya Mao)", "plate_id": "K2_Script:24", "plate_px": 107 },
+  { "code": "YUM", "lines": 2359, "ja": "星乃 結美", "reading": "ほしの ゆうみ", "en": "Hoshino Yuumi", "plate": "Hoshino", "role": "Heroine, 2-A, pengurus perpustakaan yang pemalu", "plate_id": "K2_Script:19", "plate_px": 86 },
+  { "code": "NAN", "lines": 1224, "ja": "相原 菜々", "reading": "あいはら なな", "en": "{Nm} Nana", "plate": "Nana", "role": "Adik perempuan pemain, 1-A; marga mengikuti {Nm} pemain", "plate_id": "K2_Script:32", "plate_px": 56 },
+  { "code": "MEG", "lines": 859, "ja": "栗生 恵", "reading": "くりゅう めぐむ", "en": "Kuryuu Megumu", "plate": "Kuryuu", "role": "Heroine (terbuka belakangan), 2-A, Komisi Disiplin, dojo judo; bersikeras dipanggil Megumu", "plate_id": "K2_Script:38", "plate_px": 76 },
+  { "code": "TOM", "lines": 295, "ja": "川田 知子", "reading": "かわだ ともこ", "en": "Kawada Tomoko", "plate": "Kawada", "role": "Guru Bahasa Jepang Modern, pembina Klub Renang; Mao memanggilnya Tomo", "plate_id": "K2_Script:36", "plate_px": 86 },
+  { "code": "AKI", "lines": 271, "ja": "柊 明良", "reading": "ひいらぎ あきら", "en": "Hiiragi Akira", "plate": "Hiiragi", "role": "Sahabat sekaligus penasihat pemain, 2-A", "plate_id": "K2_Script:34", "plate_px": 70 },
+  { "code": "KAO", "lines": 43, "ja": "夕月 薫子", "reading": "ゆづき かおるこ", "en": "Yuzuki Kaoruko", "plate": "Yuzuki", "role": "Teman Narumi, 1-B, klub udon; dipanggil Rukko oleh Narumi", "plate_id": "K2_Script:44", "plate_px": 73 },
+  { "code": "MAN", "lines": 37, "ja": "飛羽 愛美", "reading": "ひば まなみ", "en": "Hiba Manami", "plate": "Hiba", "role": "Teman Narumi, 1-C, klub udon; dipanggil Mana oleh Narumi", "plate_id": "K2_Script:42", "plate_px": 49 },
+  { "code": "GUN", "lines": 10, "ja": "里仲 軍平", "reading": "さとなか ぐんぺい", "en": "Satonaka Gunpei", "plate": "Gunpei", "role": "Kakek Narumi, pemilik kedai udon Satonaka", "plate_id": "K2_Script:40", "plate_px": 75 },
+  { "code": "MIC", "lines": 5, "ja": "小早川 美千", "reading": "こばやかわ みち", "en": "Kobayakawa Michi", "plate": "Michi", "role": "Adik kelas 1 yang mengidolakan Asuka", "plate_id": "K2_Script:46", "plate_px": 58 },
+  { "code": "KEI", "lines": 5, "ja": "霧島 敬子", "reading": "きりしま けいこ", "en": "Kirishima Keiko", "plate": "Petugas", "role": "Petugas bimbingan siswa (補導員)", "plate_id": "K2_Script:48", "plate_px": 78 },
+  { "code": "ETB", "lines": 30, "ja": "男子", "reading": "", "en": "Siswa", "plate": "Siswa", "role": "Figuran siswa laki-laki", "plate_id": "K2_Script:54", "plate_px": 58 },
+  { "code": "ETG", "lines": 10, "ja": "女子", "reading": "", "en": "Siswi", "plate": "Siswi", "role": "Figuran siswi perempuan", "plate_id": "K2_Script:56", "plate_px": 50 },
+  { "code": "ETC", "lines": 9, "ja": "？？？", "reading": "", "en": "???", "plate": "???", "role": "Pembicara tak bernama: koki ramen/udon, staf toko", "plate_id": "K2_Script:58", "plate_px": 36 },
+  { "code": "EX1", "lines": 7, "ja": "特殊１", "reading": "", "en": "(open)", "plate": "?", "role": "Figuran khusus 1 (teman Mao, rekan tim sepak bola)", "plate_id": "K2_Script:50", "plate_px": null },
+  { "code": "EX2", "lines": 6, "ja": "特殊２", "reading": "", "en": "(open)", "plate": "?", "role": "Figuran khusus 2", "plate_id": "K2_Script:52", "plate_px": null }
  ],
  "terms": [
-  {
-   "ja": "星乃",
-   "en": "Hoshino",
-   "kind": "name",
-   "note": "Yuumi's family name; K2 plate id 19 'Hoshino'",
-   "count": 603
-  },
-  {
-   "ja": "結美",
-   "en": "Yuumi",
-   "kind": "name",
-   "note": "given name, ruby ゆうみ (YUM_DEA); labels.tsv entry 539 now 'Hoshino Yuumi' (was 'Yumi')",
-   "count": 22
-  },
-  {
-   "ja": "里仲",
-   "en": "Satonaka",
-   "kind": "name",
-   "note": "Narumi's and Gunpei's family name; ruby さとなか (shop 里なか is the same name)",
-   "count": 26
-  },
-  {
-   "ja": "なるみ",
-   "en": "Narumi",
-   "kind": "name",
-   "note": "given name; usually なるみちゃん",
-   "count": 593
-  },
-  {
-   "ja": "水澤",
-   "en": "Mizusawa",
-   "kind": "name",
-   "note": "font has no 澤: the game prints 水〆 (see 水〆)",
-   "count": 0
-  },
-  {
-   "ja": "水〆",
-   "en": "Mizusawa",
-   "kind": "name",
-   "note": "in-game spelling of 水澤 (〆 stands in for the missing glyph)",
-   "count": 37
-  },
-  {
-   "ja": "摩央",
-   "en": "Mao",
-   "kind": "name",
-   "note": "given name; player says 摩央姉ちゃん",
-   "count": 667
-  },
-  {
-   "ja": "咲野",
-   "en": "Sakino",
-   "kind": "name",
-   "note": "ruby さきの",
-   "count": 535
-  },
-  {
-   "ja": "明日夏",
-   "en": "Asuka",
-   "kind": "name",
-   "note": "given name, ruby あすか (credits misprint 明日香)",
-   "count": 30
-  },
-  {
-   "ja": "二見",
-   "en": "Futami",
-   "kind": "name",
-   "note": "ruby ふたみ",
-   "count": 623
-  },
-  {
-   "ja": "瑛理子",
-   "en": "Eriko",
-   "kind": "name",
-   "note": "given name, ruby えりこ",
-   "count": 31
-  },
-  {
-   "ja": "瑛理",
-   "en": "Eri",
-   "kind": "name",
-   "note": "short form: 瑛理ちゃん (classmates), えりちゃん (her mother)",
-   "count": 35
-  },
-  {
-   "ja": "祇条",
-   "en": "Shijou",
-   "kind": "name",
-   "note": "ruby しじょう; labels.tsv entry 233 now 'Shijou Mitsuki' (was 'Gijo', wrong reading)",
-   "count": 565
-  },
-  {
-   "ja": "深月",
-   "en": "Mitsuki",
-   "kind": "name",
-   "note": "given name, ruby みつき; labels.tsv entry 233 was 'Mizuki' (wrong), now 'Shijou Mitsuki'",
-   "count": 33
-  },
-  {
-   "ja": "栗生",
-   "en": "Kuryuu",
-   "kind": "name",
-   "note": "ruby くりゅう; labels.tsv entry 72 now 'Kuryuu Megumu' (was 'Kuriu')",
-   "count": 178
-  },
-  {
-   "ja": "栗生恵",
-   "en": "Kuryuu Megumu",
-   "kind": "name",
-   "note": "full name; 恵 alone is also in 知恵の輪, so only the full name is a checkable key",
-   "count": 2
-  },
-  {
-   "ja": "めぐむ",
-   "en": "Megumu",
-   "kind": "name",
-   "note": "her own reading (MEG_DEA:47, MEG_KIS_A:37): the name is Megumu (D4); labels.tsv entry 72 was 'Megumi'",
-   "count": 3
-  },
-  {
-   "ja": "めぐみ",
-   "en": "Megumi",
-   "kind": "name",
-   "note": "the misreading everyone makes; keep it as the gag (D4)",
-   "count": 7
-  },
-  {
-   "ja": "菜々",
-   "en": "Nana",
-   "kind": "name",
-   "note": "little sister; family name is the player's surname {Nm}",
-   "count": 444
-  },
-  {
-   "ja": "川田",
-   "en": "Kawada",
-   "kind": "name",
-   "note": "teacher; reading かわだ from ja.wikipedia (no ruby in text)",
-   "count": 136
-  },
-  {
-   "ja": "知子",
-   "en": "Tomoko",
-   "kind": "name",
-   "note": "Kawada's given name; Mao calls her トモちゃん",
-   "count": 5
-  },
-  {
-   "ja": "柊",
-   "en": "Hiiragi",
-   "kind": "name",
-   "note": "ruby ひいらぎ; called bare 柊 by the player and Eriko",
-   "weak": true,
-   "count": 82
-  },
-  {
-   "ja": "明良",
-   "en": "Akira",
-   "kind": "name",
-   "note": "given name, ruby あきら",
-   "count": 6
-  },
-  {
-   "ja": "夕月",
-   "en": "Yuzuki",
-   "kind": "name",
-   "note": "ゆづき from public sources (ja.wikipedia); not spelled in text",
-   "count": 5
-  },
-  {
-   "ja": "薫子",
-   "en": "Kaoruko",
-   "kind": "name",
-   "note": "nickname るっこ used by Narumi (bare 'Rukko')",
-   "count": 5
-  },
-  {
-   "ja": "飛羽",
-   "en": "Hiba",
-   "kind": "name",
-   "note": "ひば from public sources; not spelled in text",
-   "count": 5
-  },
-  {
-   "ja": "愛美",
-   "en": "Manami",
-   "kind": "name",
-   "note": "nickname まなちゃん used by Narumi (bare 'Mana')",
-   "count": 8
-  },
-  {
-   "ja": "軍平",
-   "en": "Gunpei",
-   "kind": "name",
-   "note": "Narumi's grandfather, owner of Satonaka udon shop",
-   "count": 3
-  },
-  {
-   "ja": "鬼兵",
-   "en": "Onihei",
-   "kind": "name",
-   "note": "joke persona in GUN_PRO (鬼兵先任伍長, a drill-sergeant gag)",
-   "count": 1
-  },
-  {
-   "ja": "小早川",
-   "en": "Kobayakawa",
-   "kind": "name",
-   "note": "Asuka's underclass admirer (speaker MIC)",
-   "count": 3,
-   "variants": [
-    "Michi"
-   ]
-  },
-  {
-   "ja": "美千",
-   "en": "Michi",
-   "kind": "name",
-   "note": "given name from credits",
-   "count": 2
-  },
-  {
-   "ja": "霧島",
-   "en": "Kirishima",
-   "kind": "name",
-   "note": "guidance officer (speaker KEI), credits only",
-   "count": 2
-  },
-  {
-   "ja": "敬子",
-   "en": "Keiko",
-   "kind": "name",
-   "note": "given name from credits",
-   "count": 2
-  },
-  {
-   "ja": "相原",
-   "en": "Aihara",
-   "kind": "name",
-   "note": "default player surname = {Nm} (D-016); Aihara Kouichi",
-   "count": 1
-  },
-  {
-   "ja": "光一",
-   "en": "Kouichi",
-   "kind": "name",
-   "note": "default player given name = {Nn}; default 'Kouichi' (D2)",
-   "count": 1
-  },
-  {
-   "ja": "輝日南高校",
-   "en": "Kibina High School",
-   "kind": "place",
-   "note": "school name; 輝日南 = きびな (ja.wikipedia)",
-   "count": 29,
-   "variants": [
-    "Kibina High"
-   ]
-  },
-  {
-   "ja": "輝日南",
-   "en": "Kibina",
-   "kind": "place",
-   "note": "town / school prefix",
-   "count": 43
-  },
-  {
-   "ja": "輝日東商業",
-   "en": "Kibito Commercial High School",
-   "kind": "place",
-   "note": "rival soccer opponent; 輝日東 = きびと",
-   "count": 21,
-   "variants": [
-    "Kibito Commercial"
-   ]
-  },
-  {
-   "ja": "きびな池",
-   "en": "Kibina Pond",
-   "kind": "place",
-   "note": "date spot",
-   "count": 14
-  },
-  {
-   "ja": "里なか",
-   "en": "Satonaka",
-   "kind": "place",
-   "note": "Sanuki udon shop run by Narumi's grandfather",
-   "count": 12,
-   "variants": [
-    "Sato-naka"
-   ]
-  },
-  {
-   "ja": "教室",
-   "en": "classroom",
-   "kind": "place",
-   "note": "",
-   "count": 116,
-   "variants": [
-    "homeroom",
-    "class",
-    "classroom"
-   ]
-  },
-  {
-   "ja": "図書室",
-   "en": "Library",
-   "kind": "place",
-   "note": "labels: Library",
-   "count": 83,
-   "variants": [
-    "library"
-   ]
-  },
-  {
-   "ja": "音楽室",
-   "en": "Music Room",
-   "kind": "place",
-   "note": "labels: Music Room",
-   "count": 28,
-   "variants": [
-    "music room"
-   ]
-  },
-  {
-   "ja": "理科室",
-   "en": "Science Lab",
-   "kind": "place",
-   "note": "labels: Science Lab",
-   "count": 22,
-   "variants": [
-    "science lab"
-   ]
-  },
-  {
-   "ja": "理科準備室",
-   "en": "Science Prep Room",
-   "kind": "place",
-   "note": "labels: Prep Room (location panel)",
-   "count": 36,
-   "variants": [
-    "science prep room",
-    "prep room"
-   ]
-  },
-  {
-   "ja": "家庭科室",
-   "en": "Home Ec Room",
-   "kind": "place",
-   "note": "labels: Home Ec",
-   "count": 29,
-   "variants": [
-    "home ec room"
-   ]
-  },
-  {
-   "ja": "保健室",
-   "en": "Infirmary",
-   "kind": "place",
-   "note": "nurse's office; labels: Infirmary",
-   "count": 37,
-   "variants": [
-    "infirmary"
-   ]
-  },
-  {
-   "ja": "職員室",
-   "en": "Staff Room",
-   "kind": "place",
-   "note": "",
-   "count": 19,
-   "variants": [
-    "staff room",
-    "teachers' room"
-   ]
-  },
-  {
-   "ja": "体育館",
-   "en": "Gym",
-   "kind": "place",
-   "note": "labels: Gym (Gymnasium is too wide)",
-   "count": 24,
-   "variants": [
-    "gym"
-   ]
-  },
-  {
-   "ja": "校庭",
-   "en": "Schoolyard",
-   "kind": "place",
-   "note": "labels: Schoolyard",
-   "count": 34,
-   "variants": [
-    "schoolyard"
-   ]
-  },
-  {
-   "ja": "校門",
-   "en": "School Gate",
-   "kind": "place",
-   "note": "",
-   "count": 75,
-   "variants": [
-    "school gate"
-   ]
-  },
-  {
-   "ja": "校舎裏",
-   "en": "behind the school",
-   "kind": "place",
-   "note": "labels: Back Lot on the tab; prose uses 'behind the school' (D8)",
-   "count": 42,
-   "variants": [
-    "Back Lot"
-   ]
-  },
-  {
-   "ja": "屋上",
-   "en": "Rooftop",
-   "kind": "place",
-   "note": "labels: Rooftop",
-   "count": 59,
-   "variants": [
-    "rooftop",
-    "roof"
-   ]
-  },
-  {
-   "ja": "渡り廊下",
-   "en": "Walkway",
-   "kind": "place",
-   "note": "labels: Walkway",
-   "count": 5,
-   "variants": [
-    "walkway"
-   ]
-  },
-  {
-   "ja": "廊下",
-   "en": "hallway",
-   "kind": "place",
-   "note": "labels: Year N Hall",
-   "count": 33,
-   "variants": [
-    "hall",
-    "corridor"
-   ]
-  },
-  {
-   "ja": "食堂",
-   "en": "Cafeteria",
-   "kind": "place",
-   "note": "labels: Cafeteria",
-   "count": 30,
-   "variants": [
-    "cafeteria"
-   ]
-  },
-  {
-   "ja": "テラス",
-   "en": "Terrace",
-   "kind": "place",
-   "note": "labels: Terrace",
-   "count": 35,
-   "variants": [
-    "terrace"
-   ]
-  },
-  {
-   "ja": "噴水",
-   "en": "Fountain",
-   "kind": "place",
-   "note": "labels: Fountain",
-   "count": 25,
-   "variants": [
-    "fountain"
-   ]
-  },
-  {
-   "ja": "花壇",
-   "en": "Garden",
-   "kind": "place",
-   "note": "labels: Garden on the tab; prose may say 'flower bed' (D8)",
-   "count": 9,
-   "variants": [
-    "garden",
-    "flower bed"
-   ]
-  },
-  {
-   "ja": "並木道",
-   "en": "tree-lined path",
-   "kind": "place",
-   "note": "",
-   "count": 11
-  },
-  {
-   "ja": "下駄箱",
-   "en": "shoe lockers",
-   "kind": "place",
-   "note": "",
-   "count": 9,
-   "variants": [
-    "shoe locker",
-    "shoe cubbies"
-   ]
-  },
-  {
-   "ja": "プール",
-   "en": "Pool",
-   "kind": "place",
-   "note": "labels: Pool",
-   "count": 138,
-   "variants": [
-    "pool"
-   ]
-  },
-  {
-   "ja": "更衣室",
-   "en": "Locker Room",
-   "kind": "place",
-   "note": "",
-   "count": 9,
-   "variants": [
-    "locker room",
-    "changing room"
-   ]
-  },
-  {
-   "ja": "商店街",
-   "en": "shopping street",
-   "kind": "place",
-   "note": "Narumi's shop and most date meeting points are here",
-   "count": 60,
-   "variants": [
-    "shopping district",
-    "shopping arcade"
-   ]
-  },
-  {
-   "ja": "駅前",
-   "en": "in front of the station",
-   "kind": "place",
-   "note": "",
-   "count": 52,
-   "variants": [
-    "station"
-   ]
-  },
-  {
-   "ja": "河原",
-   "en": "riverbank",
-   "kind": "place",
-   "note": "Asuka's practice spot",
-   "count": 34,
-   "variants": [
-    "riverside"
-   ]
-  },
-  {
-   "ja": "公園",
-   "en": "park",
-   "kind": "place",
-   "note": "",
-   "count": 55
-  },
-  {
-   "ja": "遊園地",
-   "en": "amusement park",
-   "kind": "place",
-   "note": "",
-   "count": 17
-  },
-  {
-   "ja": "ゲームセンター",
-   "en": "game center",
-   "kind": "place",
-   "note": "guidance officers patrol it",
-   "count": 19,
-   "variants": [
-    "arcade",
-    "game centre"
-   ]
-  },
-  {
-   "ja": "デパート",
-   "en": "department store",
-   "kind": "place",
-   "note": "",
-   "count": 19
-  },
-  {
-   "ja": "本屋",
-   "en": "bookstore",
-   "kind": "place",
-   "note": "",
-   "count": 24,
-   "variants": [
-    "bookshop"
-   ]
-  },
-  {
-   "ja": "路地裏",
-   "en": "back alley",
-   "kind": "place",
-   "note": "",
-   "count": 10
-  },
-  {
-   "ja": "学園祭",
-   "en": "school festival",
-   "kind": "term",
-   "note": "labels hint banner: 'school festival' (D8)",
-   "count": 113,
-   "variants": [
-    "School Festival"
-   ]
-  },
-  {
-   "ja": "放課後",
-   "en": "after school",
-   "kind": "term",
-   "note": "labels: After School (period tab)",
-   "count": 110,
-   "variants": [
-    "After School"
-   ]
-  },
-  {
-   "ja": "昼休み",
-   "en": "lunch break",
-   "kind": "term",
-   "note": "labels tab: Lunch",
-   "count": 40,
-   "variants": [
-    "lunchtime",
-    "Lunch Break",
-    "lunch"
-   ]
-  },
-  {
-   "ja": "休み時間",
-   "en": "break",
-   "kind": "term",
-   "note": "labels: Break 1 / Break 2",
-   "count": 16,
-   "variants": [
-    "recess"
-   ]
-  },
-  {
-   "ja": "登校",
-   "en": "going to school",
-   "kind": "term",
-   "note": "",
-   "count": 31,
-   "variants": [
-    "on the way to school"
-   ]
-  },
-  {
-   "ja": "下校",
-   "en": "heading home",
-   "kind": "term",
-   "note": "labels hint banner: after-school date",
-   "count": 10,
-   "variants": [
-    "after school",
-    "going home",
-    "after-school"
-   ]
-  },
-  {
-   "ja": "夏休み",
-   "en": "summer vacation",
-   "kind": "term",
-   "note": "",
-   "count": 48,
-   "variants": [
-    "summer break"
-   ]
-  },
-  {
-   "ja": "週末",
-   "en": "weekend",
-   "kind": "term",
-   "note": "",
-   "count": 84
-  },
-  {
-   "ja": "部活",
-   "en": "club activities",
-   "kind": "term",
-   "note": "labels: Clubs",
-   "count": 81,
-   "variants": [
-    "club"
-   ]
-  },
-  {
-   "ja": "サッカー部",
-   "en": "soccer club",
-   "kind": "term",
-   "note": "Asuka is in the boys' team",
-   "count": 76,
-   "variants": [
-    "soccer team"
-   ]
-  },
-  {
-   "ja": "水泳部",
-   "en": "Swim Club",
-   "kind": "term",
-   "note": "Kawada is the adviser",
-   "count": 36,
-   "variants": [
-    "swim club",
-    "swim team"
-   ]
-  },
-  {
-   "ja": "家庭部",
-   "en": "Home Ec Club",
-   "kind": "term",
-   "note": "Narumi's club",
-   "count": 15,
-   "variants": [
-    "home ec club",
-    "cooking club"
-   ]
-  },
-  {
-   "ja": "うどん同好会",
-   "en": "Udon Club",
-   "kind": "term",
-   "note": "Narumi, Manami, Kaoruko",
-   "count": 12,
-   "variants": [
-    "udon club",
-    "Udon Society"
-   ]
-  },
-  {
-   "ja": "風紀委員",
-   "en": "Discipline Committee",
-   "kind": "term",
-   "note": "Megumu's post",
-   "count": 46,
-   "variants": [
-    "discipline committee"
-   ]
-  },
-  {
-   "ja": "図書委員",
-   "en": "Library Committee",
-   "kind": "term",
-   "note": "Yuumi's post",
-   "count": 44,
-   "variants": [
-    "library committee"
-   ]
-  },
-  {
-   "ja": "保健体育委員",
-   "en": "Health and PE Committee",
-   "kind": "term",
-   "note": "",
-   "count": 7
-  },
-  {
-   "ja": "補導員",
-   "en": "guidance officer",
-   "kind": "term",
-   "note": "speaker label KEI",
-   "count": 2,
-   "variants": [
-    "truancy officer",
-    "Officer"
-   ]
-  },
-  {
-   "ja": "校則",
-   "en": "school rules",
-   "kind": "term",
-   "note": "labels: Rules",
-   "count": 74,
-   "variants": [
-    "rules"
-   ]
-  },
-  {
-   "ja": "制服",
-   "en": "uniform",
-   "kind": "term",
-   "note": "labels: Uniform",
-   "count": 91
-  },
-  {
-   "ja": "体操服",
-   "en": "gym clothes",
-   "kind": "term",
-   "note": "",
-   "count": 62,
-   "variants": [
-    "gym uniform",
-    "PE uniform"
-   ]
-  },
-  {
-   "ja": "ブルマ",
-   "en": "bloomers",
-   "kind": "term",
-   "note": "",
-   "count": 32,
-   "variants": [
-    "gym shorts"
-   ]
-  },
-  {
-   "ja": "スクール水着",
-   "en": "school swimsuit",
-   "kind": "term",
-   "note": "",
-   "count": 59
-  },
-  {
-   "ja": "水着",
-   "en": "swimsuit",
-   "kind": "term",
-   "note": "labels: Swimsuit",
-   "count": 163
-  },
-  {
-   "ja": "先輩",
-   "en": "Senpai",
-   "kind": "honorific",
-   "note": "Narumi's standalone address for the player: 'Senpai' (D5). After a name (明日夏先輩, {Nm}先輩, 栗生先輩) drop it: bare name (D3). Not checked",
-   "count": 797,
-   "variants": [
-    "senpai"
-   ]
-  },
-  {
-   "ja": "先生",
-   "en": "teacher",
-   "kind": "honorific",
-   "note": "after a name: 'Mr.'/'Ms.' + surname (D3); standalone address: 'Sensei' allowed; common noun: 'teacher'; labels topic: Teacher. Not checked",
-   "count": 314,
-   "variants": [
-    "Sensei",
-    "sensei",
-    "Teacher"
-   ]
-  },
-  {
-   "ja": "現代文",
-   "en": "modern Japanese class",
-   "kind": "term",
-   "note": "Kawada's subject (現代国語)",
-   "count": 6,
-   "variants": [
-    "modern lit"
-   ]
-  },
-  {
-   "ja": "宿題",
-   "en": "homework",
-   "kind": "term",
-   "note": "",
-   "count": 40
-  },
-  {
-   "ja": "補習",
-   "en": "remedial lesson",
-   "kind": "term",
-   "note": "",
-   "count": 7,
-   "variants": [
-    "makeup class"
-   ]
-  },
-  {
-   "ja": "赤点",
-   "en": "failing grade",
-   "kind": "term",
-   "note": "",
-   "count": 7,
-   "variants": [
-    "failing mark"
-   ]
-  },
-  {
-   "ja": "転校",
-   "en": "transfer",
-   "kind": "term",
-   "note": "labels topic: Transfer",
-   "count": 90,
-   "variants": [
-    "Transfer"
-   ]
-  },
-  {
-   "ja": "受験",
-   "en": "entrance exams",
-   "kind": "term",
-   "note": "labels topic: Exams",
-   "count": 65,
-   "variants": [
-    "exams"
-   ]
-  },
-  {
-   "ja": "話題",
-   "en": "topic",
-   "kind": "term",
-   "note": "game system; labels: topic names",
-   "count": 27,
-   "variants": [
-    "Topic"
-   ]
-  },
-  {
-   "ja": "話題袋",
-   "en": "Topic Bag",
-   "kind": "term",
-   "note": "labels entry 319: Topic Bag; not 'deck' (D8)",
-   "count": 4
-  },
-  {
-   "ja": "マッチング会話",
-   "en": "Topic Match",
-   "kind": "term",
-   "note": "K2_Script scene label (dev); in-game mini-conversation using topics",
-   "count": 10,
-   "variants": [
-    "matching talk"
-   ]
-  },
-  {
-   "ja": "アタック",
-   "en": "Attack",
-   "kind": "term",
-   "note": "labels: Attack",
-   "count": 1,
-   "variants": [
-    "attack"
-   ]
-  },
-  {
-   "ja": "リアクション",
-   "en": "reaction",
-   "kind": "term",
-   "note": "dev label",
-   "count": 8
-  },
-  {
-   "ja": "好感度",
-   "en": "affection",
-   "kind": "term",
-   "note": "labels hint banner: affection gauge",
-   "count": 3,
-   "variants": [
-    "Affection"
-   ]
-  },
-  {
-   "ja": "テンション",
-   "en": "Tension",
-   "kind": "term",
-   "note": "dev label",
-   "count": 1
-  },
-  {
-   "ja": "ドキドキ",
-   "en": "heartbeat",
-   "kind": "term",
-   "note": "dev label; as interjection see SFX",
-   "count": 60,
-   "variants": [
-    "Doki-doki"
-   ]
-  },
-  {
-   "ja": "フリーイベント",
-   "en": "Free Event",
-   "kind": "term",
-   "note": "dev label in EventTable",
-   "count": 27
-  },
-  {
-   "ja": "キス",
-   "en": "kiss",
-   "kind": "term",
-   "note": "title word; LV1/2/3 kiss events",
-   "count": 308,
-   "variants": [
-    "Kiss"
-   ]
-  },
-  {
-   "ja": "デート",
-   "en": "date",
-   "kind": "term",
-   "note": "labels: after-school date, holiday date",
-   "count": 44
-  },
-  {
-   "ja": "告白",
-   "en": "confession",
-   "kind": "term",
-   "note": "",
-   "count": 22
-  },
-  {
-   "ja": "主人公",
-   "en": "protagonist",
-   "kind": "term",
-   "note": "dev label; = the player character",
-   "count": 116,
-   "variants": [
-    "Protagonist"
-   ]
-  },
-  {
-   "ja": "摩央チェック",
-   "en": "Mao Check",
-   "kind": "term",
-   "note": "Mao's numbered 'rules for girls' (その1..); keep 'Mao Check #N'",
-   "count": 14,
-   "variants": [
-    "Mao Check"
-   ]
-  },
-  {
-   "ja": "アスカターン",
-   "en": "Asuka Turn",
-   "kind": "term",
-   "note": "Asuka's soccer move she is perfecting",
-   "count": 29,
-   "variants": [
-    "Asuka Turn"
-   ]
-  },
-  {
-   "ja": "勉強アレルギー",
-   "en": "study allergy",
-   "kind": "term",
-   "note": "Mao's studying allergy (hives)",
-   "count": 26,
-   "variants": [
-    "Study Allergy"
-   ]
-  },
-  {
-   "ja": "ジンマシン",
-   "en": "hives",
-   "kind": "term",
-   "note": "",
-   "count": 9
-  },
-  {
-   "ja": "ご主人様",
-   "en": "Master",
-   "kind": "term",
-   "note": "Mitsuki's address for the player (242 uses, 201 lines spoken by MIT; the player and Nana quote it): 'Master' (D5)",
-   "count": 242,
-   "variants": [
-    "master"
-   ]
-  },
-  {
-   "ja": "お嬢様",
-   "en": "young lady",
-   "kind": "term",
-   "note": "Mitsuki as a rich heiress; write 'young lady', not ojou-sama (D3)",
-   "count": 33
-  },
-  {
-   "ja": "婚約者",
-   "en": "fiance",
-   "kind": "term",
-   "note": "Mitsuki's arranged fiance",
-   "count": 21,
-   "variants": [
-    "fiancé"
-   ]
-  },
-  {
-   "ja": "讃岐うどん",
-   "en": "Sanuki udon",
-   "kind": "term",
-   "note": "",
-   "count": 9,
-   "variants": [
-    "Sanuki-style udon"
-   ]
-  },
-  {
-   "ja": "出汁",
-   "en": "dashi",
-   "kind": "term",
-   "note": "broth",
-   "count": 20,
-   "variants": [
-    "broth"
-   ]
-  },
-  {
-   "ja": "知恵の輪",
-   "en": "puzzle ring",
-   "kind": "term",
-   "note": "Nana's puzzle borrowed from Narumi",
-   "count": 18,
-   "variants": [
-    "ring puzzle"
-   ]
-  },
-  {
-   "ja": "紙芝居",
-   "en": "kamishibai",
-   "kind": "term",
-   "note": "picture-card storytelling (Yuumi's route)",
-   "count": 12,
-   "variants": [
-    "picture-card story"
-   ]
-  },
-  {
-   "ja": "デコちゅー",
-   "en": "forehead kiss",
-   "kind": "term",
-   "note": "Nana's 'deco-chu'; 'deco-chu' is accepted too",
-   "count": 8,
-   "variants": [
-    "deco-chu"
-   ]
-  },
-  {
-   "ja": "ロジ",
-   "en": "Roji",
-   "kind": "term",
-   "note": "Megumu's stray kitten (found in a 路地 alley, hence the name)",
-   "count": 12
-  },
-  {
-   "ja": "リンゴ",
-   "en": "Ringo",
-   "kind": "term",
-   "note": "Mitsuki's family dog",
-   "count": 1
-  },
-  {
-   "ja": "摩央姉ちゃん",
-   "en": "Mao",
-   "kind": "name",
-   "note": "player's address for Mao (627 uses): bare 'Mao', no -nee (D3/D5); a bare 姉ちゃん -> 'sis' only where needed",
-   "count": 621
-  },
-  {
-   "ja": "姉ちゃん",
-   "en": "sis",
-   "kind": "honorific",
-   "note": "only where the line needs it; 摩央姉ちゃん -> 'Mao' (D5). Not checked"
-  },
-  {
-   "ja": "なるみちゃん",
-   "en": "Narumi",
-   "kind": "name",
-   "note": "player's address for Narumi: bare name (D3)",
-   "count": 538
-  },
-  {
-   "ja": "なるちゃん",
-   "en": "Naru",
-   "kind": "name",
-   "note": "Nana's address for Narumi: drop the suffix (D5)",
-   "count": 47
-  },
-  {
-   "ja": "菜々ちゃん",
-   "en": "Nana",
-   "kind": "name",
-   "note": "Narumi and Mao for Nana: bare name (D3)",
-   "count": 75
-  },
-  {
-   "ja": "トモちゃん",
-   "en": "Tomo",
-   "kind": "name",
-   "note": "Mao's nickname for Kawada; Kawada objects (D5)",
-   "count": 6
-  },
-  {
-   "ja": "まなちゃん",
-   "en": "Mana",
-   "kind": "name",
-   "note": "Narumi for Hiba Manami (D5)",
-   "count": 12
-  },
-  {
-   "ja": "るっこちゃん",
-   "en": "Rukko",
-   "kind": "name",
-   "note": "Narumi for Yuzuki Kaoruko (D5)",
-   "count": 12
-  },
-  {
-   "ja": "瑛理ちゃん",
-   "en": "Eri",
-   "kind": "name",
-   "note": "Eriko's friends and mother (えりちゃん): drop the suffix (D5)",
-   "count": 3
-  },
-  {
-   "ja": "川田先生",
-   "en": "Ms. Kawada",
-   "kind": "name",
-   "note": "107 uses; sensei after a name -> 'Ms.' (Kawada is a woman), D3",
-   "count": 123,
-   "variants": [
-    "Ms Kawada"
-   ]
-  },
-  {
-   "ja": "お兄ちゃん",
-   "en": "Big Bro",
-   "kind": "name",
-   "note": "Nana for the player (375 uses): 'Big Bro' as a direct address, 'big brother' in prose (D5)",
-   "count": 405,
-   "variants": [
-    "big brother",
-    "Big Brother",
-    "big bro"
-   ]
-  },
-  {
-   "ja": "{Nm}君",
-   "en": "{Nm}",
-   "kind": "name",
-   "note": "Asuka, Yuumi, Megumu, Kawada: bare name (D3)"
-  },
-  {
-   "ja": "{Nm}さん",
-   "en": "{Nm}",
-   "kind": "name",
-   "note": "Mitsuki: bare name (D3)"
-  },
-  {
-   "ja": "{Nm}先輩",
-   "en": "{Nm}",
-   "kind": "name",
-   "note": "Narumi: bare name after a name (D3); standalone 先輩 = Senpai"
-  },
-  {
-   "ja": "明日夏先輩",
-   "en": "Asuka",
-   "kind": "name",
-   "note": "Narumi, Michi: bare name (D3)",
-   "count": 12
-  },
-  {
-   "ja": "栗生先輩",
-   "en": "Kuryuu",
-   "kind": "name",
-   "note": "Narumi for Megumu: bare surname (D3)",
-   "count": 2
-  },
-  {
-   "ja": "キミキス",
-   "en": "KimiKiss",
-   "kind": "term",
-   "note": "game title in system prompts",
-   "count": 27
-  },
-  {
-   "ja": "キミキスＰＬＵＳ",
-   "en": "KimiKiss PLUS",
-   "kind": "term",
-   "note": "this disc's title in save/load prompts",
-   "count": 17
-  },
-  {
-   "ja": "メモリーカード",
-   "en": "memory card",
-   "kind": "term",
-   "note": "system text",
-   "count": 128
-  },
-  {
-   "ja": "セーブデータ",
-   "en": "save data",
-   "kind": "term",
-   "note": "system text",
-   "count": 44
-  },
-  {
-   "ja": "ひきつぎ",
-   "en": "Carry Over",
-   "kind": "term",
-   "note": "labels",
-   "count": 0
-  },
-  {
-   "ja": "うどん",
-   "en": "udon",
-   "kind": "term",
-   "note": "",
-   "count": 234
-  },
-  {
-   "ja": "サッカー",
-   "en": "soccer",
-   "kind": "term",
-   "note": "",
-   "count": 222
-  },
-  {
-   "ja": "海",
-   "en": "the sea",
-   "kind": "term",
-   "note": "date destination; beach is fine; 海パン = swim trunks",
-   "weak": true,
-   "count": 114,
-   "variants": [
-    "beach",
-    "sea"
-   ]
-  },
-  {
-   "ja": "イタリア",
-   "en": "Italy",
-   "kind": "term",
-   "note": "Asuka's dream league; also a topic",
-   "count": 75
-  },
-  {
-   "ja": "ラーメン",
-   "en": "ramen",
-   "kind": "term",
-   "note": "",
-   "count": 65
-  },
-  {
-   "ja": "ダンス",
-   "en": "dance",
-   "kind": "term",
-   "note": "",
-   "count": 61
-  },
-  {
-   "ja": "テレビ",
-   "en": "TV",
-   "kind": "term",
-   "note": "",
-   "count": 56
-  },
-  {
-   "ja": "おじいちゃん",
-   "en": "Grandpa",
-   "kind": "term",
-   "note": "Narumi's name for Gunpei",
-   "count": 51
-  },
-  {
-   "ja": "イタリア語",
-   "en": "Italian",
-   "kind": "term",
-   "note": "topic label Italian",
-   "count": 51
-  },
-  {
-   "ja": "お父様",
-   "en": "Father",
-   "kind": "term",
-   "note": "Mitsuki; お母様 = Mother; お兄様 appears 0 times",
-   "count": 45
-  },
-  {
-   "ja": "ピアノ",
-   "en": "piano",
-   "kind": "term",
-   "note": "",
-   "count": 41
-  },
-  {
-   "ja": "ダイエット",
-   "en": "diet",
-   "kind": "term",
-   "note": "topic label Diet",
-   "count": 41
-  },
-  {
-   "ja": "ケーキ",
-   "en": "cake",
-   "kind": "term",
-   "note": "",
-   "count": 36
-  },
-  {
-   "ja": "山",
-   "en": "mountain",
-   "kind": "term",
-   "note": "",
-   "weak": true,
-   "count": 36
-  },
-  {
-   "ja": "コーヒー",
-   "en": "coffee",
-   "kind": "term",
-   "note": "",
-   "count": 33
-  },
-  {
-   "ja": "カレー",
-   "en": "curry",
-   "kind": "term",
-   "note": "",
-   "count": 33
-  },
-  {
-   "ja": "夕日",
-   "en": "sunset",
-   "kind": "term",
-   "note": "",
-   "count": 33
-  },
-  {
-   "ja": "跳び箱",
-   "en": "vaulting box",
-   "kind": "term",
-   "note": "Narumi/PE scenes",
-   "count": 33
-  },
-  {
-   "ja": "アイス",
-   "en": "ice cream",
-   "kind": "term",
-   "note": "",
-   "count": 32
-  },
-  {
-   "ja": "アレルギー",
-   "en": "allergy",
-   "kind": "term",
-   "note": "also 勉強アレルギー",
-   "count": 29
-  },
-  {
-   "ja": "映画",
-   "en": "movie",
-   "kind": "term",
-   "note": "",
-   "count": 29
-  },
-  {
-   "ja": "ゴルフ",
-   "en": "golf",
-   "kind": "term",
-   "note": "",
-   "count": 28
-  },
-  {
-   "ja": "麻雀",
-   "en": "mahjong",
-   "kind": "term",
-   "note": "mahjong mini-event (K2_Script 81.26)",
-   "count": 27
-  },
-  {
-   "ja": "クラシックバレエ",
-   "en": "classical ballet",
-   "kind": "term",
-   "note": "Mitsuki's accomplishment",
-   "count": 27
-  },
-  {
-   "ja": "バレーボール",
-   "en": "volleyball",
-   "kind": "term",
-   "note": "",
-   "count": 26
-  },
-  {
-   "ja": "チョコ",
-   "en": "chocolate",
-   "kind": "term",
-   "note": "",
-   "count": 26
-  },
-  {
-   "ja": "紅茶",
-   "en": "tea",
-   "kind": "term",
-   "note": "black tea",
-   "count": 24
-  },
-  {
-   "ja": "参考書",
-   "en": "study guide",
-   "kind": "term",
-   "note": "reference book",
-   "count": 23
-  },
-  {
-   "ja": "チアガール",
-   "en": "cheerleader",
-   "kind": "term",
-   "note": "",
-   "count": 23
-  },
-  {
-   "ja": "監督",
-   "en": "coach",
-   "kind": "term",
-   "note": "Asuka's team: coach; コーチ = coach too; マネージャー = manager",
-   "count": 23
-  },
-  {
-   "ja": "手料理",
-   "en": "home cooking",
-   "kind": "term",
-   "note": "topic label Cooking",
-   "count": 22
-  },
-  {
-   "ja": "屋敷",
-   "en": "mansion",
-   "kind": "term",
-   "note": "Mitsuki's house; お屋敷",
-   "count": 21
-  },
-  {
-   "ja": "花火",
-   "en": "fireworks",
-   "kind": "term",
-   "note": "",
-   "count": 20
-  },
-  {
-   "ja": "ラブレター",
-   "en": "love letter",
-   "kind": "term",
-   "note": "",
-   "count": 20
-  },
-  {
-   "ja": "ママ",
-   "en": "Mama",
-   "kind": "term",
-   "note": "also パパ = Papa; お母さん / お父さん = Mom / Dad",
-   "count": 20
-  },
-  {
-   "ja": "洋食",
-   "en": "Western food",
-   "kind": "term",
-   "note": "",
-   "count": 19
-  },
-  {
-   "ja": "テニス",
-   "en": "tennis",
-   "kind": "term",
-   "note": "",
-   "count": 19
-  },
-  {
-   "ja": "スナック菓子",
-   "en": "snacks",
-   "kind": "term",
-   "note": "",
-   "count": 19
-  },
-  {
-   "ja": "コンタクト",
-   "en": "contact lenses",
-   "kind": "term",
-   "note": "",
-   "count": 19
-  },
-  {
-   "ja": "弁当",
-   "en": "bento",
-   "kind": "term",
-   "note": "lunchbox",
-   "count": 18
-  },
-  {
-   "ja": "占い",
-   "en": "fortune-telling",
-   "kind": "term",
-   "note": "Kawada's speciality",
-   "count": 18
-  },
-  {
-   "ja": "ハンバーグ",
-   "en": "hamburger steak",
-   "kind": "term",
-   "note": "",
-   "count": 17
-  },
-  {
-   "ja": "コロッケパン",
-   "en": "croquette bun",
-   "kind": "term",
-   "note": "",
-   "count": 17
-  },
-  {
-   "ja": "カップラーメン",
-   "en": "instant ramen",
-   "kind": "term",
-   "note": "",
-   "count": 17
-  },
-  {
-   "ja": "フランス",
-   "en": "France",
-   "kind": "term",
-   "note": "",
-   "count": 16
-  },
-  {
-   "ja": "ジャンクフード",
-   "en": "junk food",
-   "kind": "term",
-   "note": "topic label Junk Food",
-   "count": 15
-  },
-  {
-   "ja": "逆上がり",
-   "en": "bar flip",
-   "kind": "term",
-   "note": "reverse bar swing (sakaagari)",
-   "count": 15
-  },
-  {
-   "ja": "おじさん",
-   "en": "uncle",
-   "kind": "term",
-   "note": "",
-   "count": 13
-  },
-  {
-   "ja": "カラオケ",
-   "en": "karaoke",
-   "kind": "term",
-   "note": "",
-   "count": 12
-  },
-  {
-   "ja": "味噌汁",
-   "en": "miso soup",
-   "kind": "term",
-   "note": "",
-   "count": 11
-  },
-  {
-   "ja": "ブランコ",
-   "en": "swing",
-   "kind": "term",
-   "note": "",
-   "count": 11
-  },
-  {
-   "ja": "紙飛行機",
-   "en": "paper airplane",
-   "kind": "term",
-   "note": "",
-   "count": 10
-  },
-  {
-   "ja": "ジョギング",
-   "en": "jogging",
-   "kind": "term",
-   "note": "",
-   "count": 10
-  },
-  {
-   "ja": "柔道",
-   "en": "judo",
-   "kind": "term",
-   "note": "Megumu's family dojo",
-   "count": 10
-  },
-  {
-   "ja": "道場",
-   "en": "dojo",
-   "kind": "term",
-   "note": "",
-   "count": 6
-  },
-  {
-   "ja": "ディフェンダー",
-   "en": "defender",
-   "kind": "term",
-   "note": "",
-   "count": 13
-  },
-  {
-   "ja": "顧問",
-   "en": "adviser",
-   "kind": "term",
-   "note": "",
-   "count": 13
-  },
-  {
-   "ja": "ビーチバレー",
-   "en": "beach volleyball",
-   "kind": "term",
-   "note": "",
-   "count": 10
-  },
-  {
-   "ja": "フォークダンス",
-   "en": "folk dance",
-   "kind": "term",
-   "note": "school festival dance",
-   "count": 10
-  },
-  {
-   "ja": "プレゼント",
-   "en": "present",
-   "kind": "term",
-   "note": "",
-   "count": 9
-  },
-  {
-   "ja": "リフティング",
-   "en": "juggling",
-   "kind": "term",
-   "note": "soccer ball juggling",
-   "count": 8
-  },
-  {
-   "ja": "リムジン",
-   "en": "limousine",
-   "kind": "term",
-   "note": "Mitsuki's ride",
-   "count": 7
-  },
-  {
-   "ja": "ユニフォーム",
-   "en": "kit",
-   "kind": "term",
-   "note": "soccer kit",
-   "count": 6
-  },
-  {
-   "ja": "マネージャー",
-   "en": "manager",
-   "kind": "term",
-   "note": "club manager",
-   "count": 6
-  },
-  {
-   "ja": "キャプテン",
-   "en": "captain",
-   "kind": "term",
-   "note": "",
-   "count": 6
-  },
-  {
-   "ja": "ワールドカップ",
-   "en": "World Cup",
-   "kind": "term",
-   "note": "",
-   "count": 5
-  },
-  {
-   "ja": "ソフトボール",
-   "en": "softball",
-   "kind": "term",
-   "note": "Mitsuki",
-   "count": 5
-  },
-  {
-   "ja": "ソフトテニス",
-   "en": "soft tennis",
-   "kind": "term",
-   "note": "",
-   "count": 6
-  },
-  {
-   "ja": "ハムカツパン",
-   "en": "ham cutlet bun",
-   "kind": "term",
-   "note": "",
-   "count": 6
-  },
-  {
-   "ja": "サンドウィッチ",
-   "en": "sandwich",
-   "kind": "term",
-   "note": "",
-   "count": 7
-  },
-  {
-   "ja": "ピザ",
-   "en": "pizza",
-   "kind": "term",
-   "note": "",
-   "count": 7
-  },
-  {
-   "ja": "メイド",
-   "en": "maid",
-   "kind": "term",
-   "note": "",
-   "count": 5
-  },
-  {
-   "ja": "ベンチ",
-   "en": "bench",
-   "kind": "term",
-   "note": "",
-   "count": 7
-  }
+  { "ja": "星乃", "en": "Hoshino", "kind": "name", "count": 603 },
+  { "ja": "結美", "en": "Yuumi", "kind": "name", "count": 22 },
+  { "ja": "里仲", "en": "Satonaka", "kind": "name", "count": 26 },
+  { "ja": "なるみ", "en": "Narumi", "kind": "name", "count": 593 },
+  { "ja": "水澤", "en": "Mizusawa", "kind": "name", "count": 0 },
+  { "ja": "水〆", "en": "Mizusawa", "kind": "name", "count": 37 },
+  { "ja": "摩央", "en": "Mao", "kind": "name", "count": 667 },
+  { "ja": "咲野", "en": "Sakino", "kind": "name", "count": 535 },
+  { "ja": "明日夏", "en": "Asuka", "kind": "name", "count": 30 },
+  { "ja": "二見", "en": "Futami", "kind": "name", "count": 623 },
+  { "ja": "瑛理子", "en": "Eriko", "kind": "name", "count": 31 },
+  { "ja": "瑛理", "en": "Eri", "kind": "name", "count": 35 },
+  { "ja": "祇条", "en": "Shijou", "kind": "name", "count": 565 },
+  { "ja": "深月", "en": "Mitsuki", "kind": "name", "count": 33 },
+  { "ja": "栗生", "en": "Kuryuu", "kind": "name", "count": 178 },
+  { "ja": "栗生恵", "en": "Kuryuu Megumu", "kind": "name", "count": 2 },
+  { "ja": "めぐむ", "en": "Megumu", "kind": "name", "count": 3 },
+  { "ja": "めぐみ", "en": "Megumi", "kind": "name", "count": 7 },
+  { "ja": "菜々", "en": "Nana", "kind": "name", "count": 444 },
+  { "ja": "川田", "en": "Kawada", "kind": "name", "count": 136 },
+  { "ja": "知子", "en": "Tomoko", "kind": "name", "count": 5 },
+  { "ja": "柊", "en": "Hiiragi", "kind": "name", "weak": true, "count": 82 },
+  { "ja": "明良", "en": "Akira", "kind": "name", "count": 6 },
+  { "ja": "夕月", "en": "Yuzuki", "kind": "name", "count": 5 },
+  { "ja": "薫子", "en": "Kaoruko", "kind": "name", "count": 5 },
+  { "ja": "飛羽", "en": "Hiba", "kind": "name", "count": 5 },
+  { "ja": "愛美", "en": "Manami", "kind": "name", "count": 8 },
+  { "ja": "軍平", "en": "Gunpei", "kind": "name", "count": 3 },
+  { "ja": "鬼兵", "en": "Onihei", "kind": "name", "count": 1 },
+  { "ja": "小早川", "en": "Kobayakawa", "kind": "name", "count": 3, "variants": ["Michi"] },
+  { "ja": "美千", "en": "Michi", "kind": "name", "count": 2 },
+  { "ja": "霧島", "en": "Kirishima", "kind": "name", "count": 2 },
+  { "ja": "敬子", "en": "Keiko", "kind": "name", "count": 2 },
+  { "ja": "相原", "en": "Aihara", "kind": "name", "count": 1 },
+  { "ja": "光一", "en": "Kouichi", "kind": "name", "count": 1 },
+  { "ja": "輝日南高校", "en": "SMA Kibina", "kind": "place", "count": 29, "variants": ["SMA Negeri Kibina", "Kibina"] },
+  { "ja": "輝日南", "en": "Kibina", "kind": "place", "count": 43 },
+  { "ja": "輝日東商業", "en": "SMK Kibito", "kind": "place", "count": 21, "variants": ["SMK Bisnis Kibito", "Kibito"] },
+  { "ja": "きびな池", "en": "Kolam Kibina", "kind": "place", "count": 14 },
+  { "ja": "里なか", "en": "Satonaka", "kind": "place", "count": 12, "variants": ["Sato-naka"] },
+  { "ja": "教室", "en": "ruang kelas", "kind": "place", "count": 116, "variants": ["kelas", "Ruang Kelas"] },
+  { "ja": "図書室", "en": "Perpustakaan", "kind": "place", "count": 83, "variants": ["perpustakaan"] },
+  { "ja": "音楽室", "en": "Ruang Musik", "kind": "place", "count": 28, "variants": ["ruang musik"] },
+  { "ja": "理科室", "en": "Lab IPA", "kind": "place", "count": 22, "variants": ["lab IPA", "laboratorium IPA"] },
+  { "ja": "理科準備室", "en": "Ruang Persiapan IPA", "kind": "place", "count": 36, "variants": ["ruang persiapan IPA", "Ruang Persiapan"] },
+  { "ja": "家庭科室", "en": "Ruang Tata Boga", "kind": "place", "count": 29, "variants": ["ruang tata boga", "Tata Boga"] },
+  { "ja": "保健室", "en": "UKS", "kind": "place", "count": 37, "variants": ["ruang UKS"] },
+  { "ja": "職員室", "en": "Ruang Guru", "kind": "place", "count": 19, "variants": ["ruang guru"] },
+  { "ja": "体育館", "en": "Aula Olahraga", "kind": "place", "count": 24, "variants": ["aula olahraga", "GOR", "aula"] },
+  { "ja": "校庭", "en": "Lapangan", "kind": "place", "count": 34, "variants": ["lapangan", "halaman sekolah"] },
+  { "ja": "校門", "en": "Gerbang Sekolah", "kind": "place", "count": 75, "variants": ["gerbang sekolah"] },
+  { "ja": "校舎裏", "en": "belakang sekolah", "kind": "place", "count": 42, "variants": ["Belakang Sekolah"] },
+  { "ja": "屋上", "en": "Atap", "kind": "place", "count": 59, "variants": ["atap", "atap sekolah"] },
+  { "ja": "渡り廊下", "en": "Selasar", "kind": "place", "count": 5, "variants": ["selasar", "koridor penghubung"] },
+  { "ja": "廊下", "en": "koridor", "kind": "place", "count": 33, "variants": ["Koridor", "lorong"] },
+  { "ja": "食堂", "en": "Kantin", "kind": "place", "count": 30, "variants": ["kantin"] },
+  { "ja": "テラス", "en": "Teras", "kind": "place", "count": 35, "variants": ["teras"] },
+  { "ja": "噴水", "en": "Air Mancur", "kind": "place", "count": 25, "variants": ["air mancur"] },
+  { "ja": "花壇", "en": "Taman Bunga", "kind": "place", "count": 9, "variants": ["taman bunga", "petak bunga"] },
+  { "ja": "並木道", "en": "jalan berpohon", "kind": "place", "count": 11 },
+  { "ja": "下駄箱", "en": "loker sepatu", "kind": "place", "count": 9, "variants": ["rak sepatu"] },
+  { "ja": "プール", "en": "Kolam Renang", "kind": "place", "count": 138, "variants": ["kolam renang"] },
+  { "ja": "更衣室", "en": "Ruang Ganti", "kind": "place", "count": 9, "variants": ["ruang ganti"] },
+  { "ja": "商店街", "en": "pusat pertokoan", "kind": "place", "count": 60, "variants": ["kawasan pertokoan", "jalan pertokoan"] },
+  { "ja": "駅前", "en": "depan stasiun", "kind": "place", "count": 52, "variants": ["stasiun"] },
+  { "ja": "河原", "en": "tepi sungai", "kind": "place", "count": 34, "variants": ["bantaran sungai"] },
+  { "ja": "公園", "en": "taman", "kind": "place", "count": 55 },
+  { "ja": "遊園地", "en": "taman hiburan", "kind": "place", "count": 17 },
+  { "ja": "ゲームセンター", "en": "pusat game", "kind": "place", "count": 19, "variants": ["arena bermain", "timezone"] },
+  { "ja": "デパート", "en": "toserba", "kind": "place", "count": 19, "variants": ["mal", "department store"] },
+  { "ja": "本屋", "en": "toko buku", "kind": "place", "count": 24 },
+  { "ja": "路地裏", "en": "gang sempit", "kind": "place", "count": 10 },
+  { "ja": "学園祭", "en": "festival sekolah", "kind": "term", "count": 113, "variants": ["Festival Sekolah"] },
+  { "ja": "放課後", "en": "sepulang sekolah", "kind": "term", "count": 110, "variants": ["Sepulang Sekolah", "pulang sekolah"] },
+  { "ja": "昼休み", "en": "istirahat siang", "kind": "term", "count": 40, "variants": ["Istirahat Siang", "jam makan siang"] },
+  { "ja": "休み時間", "en": "jam istirahat", "kind": "term", "count": 16, "variants": ["istirahat"] },
+  { "ja": "登校", "en": "berangkat sekolah", "kind": "term", "count": 31, "variants": ["perjalanan ke sekolah"] },
+  { "ja": "下校", "en": "pulang sekolah", "kind": "term", "count": 10, "variants": ["Pulang Sekolah"] },
+  { "ja": "夏休み", "en": "libur musim panas", "kind": "term", "count": 48, "variants": ["liburan musim panas"] },
+  { "ja": "週末", "en": "akhir pekan", "kind": "term", "count": 84 },
+  { "ja": "部活", "en": "kegiatan klub", "kind": "term", "count": 81, "variants": ["klub", "ekskul"] },
+  { "ja": "サッカー部", "en": "klub sepak bola", "kind": "term", "count": 76, "variants": ["tim sepak bola"] },
+  { "ja": "水泳部", "en": "Klub Renang", "kind": "term", "count": 36, "variants": ["klub renang"] },
+  { "ja": "家庭部", "en": "Klub Tata Boga", "kind": "term", "count": 15, "variants": ["klub tata boga"] },
+  { "ja": "うどん同好会", "en": "Klub Udon", "kind": "term", "count": 12, "variants": ["klub udon", "komunitas udon"] },
+  { "ja": "風紀委員", "en": "Komisi Disiplin", "kind": "term", "count": 46, "variants": ["komisi disiplin"] },
+  { "ja": "図書委員", "en": "Pengurus Perpustakaan", "kind": "term", "count": 44, "variants": ["pengurus perpustakaan"] },
+  { "ja": "保健体育委員", "en": "Komite Kesehatan dan Olahraga", "kind": "term", "count": 7 },
+  { "ja": "補導員", "en": "petugas bimbingan", "kind": "term", "count": 2, "variants": ["petugas patroli", "Petugas"] },
+  { "ja": "校則", "en": "tata tertib sekolah", "kind": "term", "count": 74, "variants": ["aturan sekolah", "tata tertib"] },
+  { "ja": "制服", "en": "seragam", "kind": "term", "count": 91 },
+  { "ja": "体操服", "en": "baju olahraga", "kind": "term", "count": 62, "variants": ["seragam olahraga"] },
+  { "ja": "ブルマ", "en": "celana olahraga", "kind": "term", "count": 32, "variants": ["celana pendek olahraga", "bloomers"] },
+  { "ja": "スクール水着", "en": "baju renang sekolah", "kind": "term", "count": 59 },
+  { "ja": "水着", "en": "baju renang", "kind": "term", "count": 163 },
+  { "ja": "先輩", "en": "Senpai", "kind": "honorific", "count": 797, "variants": ["senpai"] },
+  { "ja": "先生", "en": "guru", "kind": "honorific", "count": 314, "variants": ["Sensei", "sensei", "Guru", "Pak", "Bu"] },
+  { "ja": "現代文", "en": "pelajaran Bahasa Jepang Modern", "kind": "term", "count": 6, "variants": ["Bahasa Jepang Modern", "sastra modern"] },
+  { "ja": "宿題", "en": "PR", "kind": "term", "count": 40, "variants": ["pekerjaan rumah"] },
+  { "ja": "補習", "en": "kelas tambahan", "kind": "term", "count": 7, "variants": ["remedial"] },
+  { "ja": "赤点", "en": "nilai merah", "kind": "term", "count": 7, "variants": ["nilai gagal"] },
+  { "ja": "転校", "en": "pindah sekolah", "kind": "term", "count": 90, "variants": ["Pindah Sekolah"] },
+  { "ja": "受験", "en": "ujian masuk", "kind": "term", "count": 65, "variants": ["ujian"] },
+  { "ja": "話題", "en": "topik", "kind": "term", "count": 27, "variants": ["Topik"] },
+  { "ja": "話題袋", "en": "Kantong Topik", "kind": "term", "count": 4 },
+  { "ja": "マッチング会話", "en": "Obrolan Topik", "kind": "term", "count": 10, "variants": ["kecocokan topik"] },
+  { "ja": "アタック", "en": "Serang", "kind": "term", "count": 1, "variants": ["serang", "Attack"] },
+  { "ja": "リアクション", "en": "reaksi", "kind": "term", "count": 8 },
+  { "ja": "好感度", "en": "kedekatan", "kind": "term", "count": 3, "variants": ["Kedekatan", "rasa suka"] },
+  { "ja": "テンション", "en": "Semangat", "kind": "term", "count": 1, "variants": ["semangat", "gairah"] },
+  { "ja": "ドキドキ", "en": "debaran", "kind": "term", "count": 60, "variants": ["deg-degan"] },
+  { "ja": "フリーイベント", "en": "Acara Bebas", "kind": "term", "count": 27 },
+  { "ja": "キス", "en": "ciuman", "kind": "term", "count": 308, "variants": ["Ciuman", "cium"] },
+  { "ja": "デート", "en": "kencan", "kind": "term", "count": 44 },
+  { "ja": "告白", "en": "pernyataan cinta", "kind": "term", "count": 22, "variants": ["menyatakan cinta", "nembak"] },
+  { "ja": "主人公", "en": "protagonis", "kind": "term", "count": 116, "variants": ["Protagonis"] },
+  { "ja": "摩央チェック", "en": "Cek Mao", "kind": "term", "count": 14, "variants": ["Cek Mao"] },
+  { "ja": "アスカターン", "en": "Putaran Asuka", "kind": "term", "count": 29, "variants": ["Asuka Turn"] },
+  { "ja": "勉強アレルギー", "en": "alergi belajar", "kind": "term", "count": 26, "variants": ["Alergi Belajar"] },
+  { "ja": "ジンマシン", "en": "biduran", "kind": "term", "count": 9, "variants": ["gatal-gatal"] },
+  { "ja": "ご主人様", "en": "Tuan", "kind": "term", "count": 242, "variants": ["tuan"] },
+  { "ja": "お嬢様", "en": "nona muda", "kind": "term", "count": 33, "variants": ["tuan putri"] },
+  { "ja": "婚約者", "en": "tunangan", "kind": "term", "count": 21 },
+  { "ja": "讃岐うどん", "en": "udon Sanuki", "kind": "term", "count": 9 },
+  { "ja": "出汁", "en": "kaldu dashi", "kind": "term", "count": 20, "variants": ["kaldu", "dashi"] },
+  { "ja": "知恵の輪", "en": "teka-teki cincin", "kind": "term", "count": 18, "variants": ["puzzle cincin"] },
+  { "ja": "紙芝居", "en": "kamishibai", "kind": "term", "count": 12, "variants": ["dongeng bergambar"] },
+  { "ja": "デコちゅー", "en": "kecup kening", "kind": "term", "count": 8, "variants": ["cium kening"] },
+  { "ja": "ロジ", "en": "Roji", "kind": "term", "count": 12 },
+  { "ja": "リンゴ", "en": "Ringo", "kind": "term", "count": 1 },
+  { "ja": "摩央姉ちゃん", "en": "Mao", "kind": "name", "count": 621, "variants": ["Kak Mao"] },
+  { "ja": "姉ちゃん", "en": "Kak", "kind": "honorific", "variants": ["kakak"] },
+  { "ja": "なるみちゃん", "en": "Narumi", "kind": "name", "count": 538 },
+  { "ja": "なるちゃん", "en": "Naru", "kind": "name", "count": 47 },
+  { "ja": "菜々ちゃん", "en": "Nana", "kind": "name", "count": 75 },
+  { "ja": "トモちゃん", "en": "Tomo", "kind": "name", "count": 6 },
+  { "ja": "まなちゃん", "en": "Mana", "kind": "name", "count": 12 },
+  { "ja": "るっこちゃん", "en": "Rukko", "kind": "name", "count": 12 },
+  { "ja": "瑛理ちゃん", "en": "Eri", "kind": "name", "count": 3 },
+  { "ja": "川田先生", "en": "Bu Kawada", "kind": "name", "count": 123 },
+  { "ja": "お兄ちゃん", "en": "Kak", "kind": "name", "count": 405, "variants": ["kakak", "Kakak"] },
+  { "ja": "{Nm}君", "en": "{Nm}", "kind": "name" },
+  { "ja": "{Nm}さん", "en": "{Nm}", "kind": "name" },
+  { "ja": "{Nm}先輩", "en": "{Nm}", "kind": "name" },
+  { "ja": "明日夏先輩", "en": "Asuka", "kind": "name", "count": 12 },
+  { "ja": "栗生先輩", "en": "Kuryuu", "kind": "name", "count": 2 },
+  { "ja": "キミキス", "en": "KimiKiss", "kind": "term", "count": 27 },
+  { "ja": "キミキスＰＬＵＳ", "en": "KimiKiss PLUS", "kind": "term", "count": 17 },
+  { "ja": "メモリーカード", "en": "kartu memori", "kind": "term", "count": 128, "variants": ["memory card"] },
+  { "ja": "セーブデータ", "en": "data simpanan", "kind": "term", "count": 44, "variants": ["save data"] },
+  { "ja": "ひきつぎ", "en": "Lanjutkan Data", "kind": "term", "count": 0 },
+  { "ja": "うどん", "en": "udon", "kind": "term", "count": 234 },
+  { "ja": "サッカー", "en": "sepak bola", "kind": "term", "count": 222 },
+  { "ja": "海", "en": "pantai", "kind": "term", "weak": true, "count": 114, "variants": ["laut"] },
+  { "ja": "イタリア", "en": "Italia", "kind": "term", "count": 75 },
+  { "ja": "ラーメン", "en": "ramen", "kind": "term", "count": 65 },
+  { "ja": "ダンス", "en": "dansa", "kind": "term", "count": 61, "variants": ["tari"] },
+  { "ja": "テレビ", "en": "TV", "kind": "term", "count": 56 },
+  { "ja": "おじいちゃん", "en": "Kakek", "kind": "term", "count": 51 },
+  { "ja": "イタリア語", "en": "bahasa Italia", "kind": "term", "count": 51 },
+  { "ja": "お父様", "en": "Ayah", "kind": "term", "count": 45 },
+  { "ja": "ピアノ", "en": "piano", "kind": "term", "count": 41 },
+  { "ja": "ダイエット", "en": "diet", "kind": "term", "count": 41 },
+  { "ja": "ケーキ", "en": "kue", "kind": "term", "count": 36 },
+  { "ja": "山", "en": "gunung", "kind": "term", "weak": true, "count": 36 },
+  { "ja": "コーヒー", "en": "kopi", "kind": "term", "count": 33 },
+  { "ja": "カレー", "en": "kari", "kind": "term", "count": 33 },
+  { "ja": "夕日", "en": "matahari terbenam", "kind": "term", "count": 33, "variants": ["senja"] },
+  { "ja": "跳び箱", "en": "peti lompat", "kind": "term", "count": 33 },
+  { "ja": "アイス", "en": "es krim", "kind": "term", "count": 32 },
+  { "ja": "アレルギー", "en": "alergi", "kind": "term", "count": 29 },
+  { "ja": "映画", "en": "film", "kind": "term", "count": 29 },
+  { "ja": "ゴルフ", "en": "golf", "kind": "term", "count": 28 },
+  { "ja": "麻雀", "en": "mahjong", "kind": "term", "count": 27 },
+  { "ja": "クラシックバレエ", "en": "balet klasik", "kind": "term", "count": 27 },
+  { "ja": "バレーボール", "en": "bola voli", "kind": "term", "count": 26, "variants": ["voli"] },
+  { "ja": "チョコ", "en": "cokelat", "kind": "term", "count": 26 },
+  { "ja": "紅茶", "en": "teh", "kind": "term", "count": 24, "variants": ["teh hitam"] },
+  { "ja": "参考書", "en": "buku panduan belajar", "kind": "term", "count": 23, "variants": ["buku referensi"] },
+  { "ja": "チアガール", "en": "pemandu sorak", "kind": "term", "count": 23 },
+  { "ja": "監督", "en": "pelatih", "kind": "term", "count": 23 },
+  { "ja": "手料理", "en": "masakan rumahan", "kind": "term", "count": 22 },
+  { "ja": "屋敷", "en": "kediaman", "kind": "term", "count": 21, "variants": ["rumah besar", "rumah mewah"] },
+  { "ja": "花火", "en": "kembang api", "kind": "term", "count": 20 },
+  { "ja": "ラブレター", "en": "surat cinta", "kind": "term", "count": 20 },
+  { "ja": "ママ", "en": "Mama", "kind": "term", "count": 20 },
+  { "ja": "洋食", "en": "makanan Barat", "kind": "term", "count": 19 },
+  { "ja": "テニス", "en": "tenis", "kind": "term", "count": 19 },
+  { "ja": "スナック菓子", "en": "camilan", "kind": "term", "count": 19, "variants": ["makanan ringan"] },
+  { "ja": "コンタクト", "en": "lensa kontak", "kind": "term", "count": 19 },
+  { "ja": "弁当", "en": "bekal", "kind": "term", "count": 18, "variants": ["bento"] },
+  { "ja": "占い", "en": "ramalan", "kind": "term", "count": 18 },
+  { "ja": "ハンバーグ", "en": "stik hamburg", "kind": "term", "count": 17 },
+  { "ja": "コロッケパン", "en": "roti kroket", "kind": "term", "count": 17 },
+  { "ja": "カップラーメン", "en": "ramen instan", "kind": "term", "count": 17, "variants": ["mi instan"] },
+  { "ja": "フランス", "en": "Prancis", "kind": "term", "count": 16 },
+  { "ja": "ジャンクフード", "en": "makanan cepat saji", "kind": "term", "count": 15, "variants": ["junk food"] },
+  { "ja": "逆上がり", "en": "salto palang", "kind": "term", "count": 15, "variants": ["ayunan palang"] },
+  { "ja": "おじさん", "en": "paman", "kind": "term", "count": 13 },
+  { "ja": "カラオケ", "en": "karaoke", "kind": "term", "count": 12 },
+  { "ja": "味噌汁", "en": "sup miso", "kind": "term", "count": 11 },
+  { "ja": "ブランコ", "en": "ayunan", "kind": "term", "count": 11 },
+  { "ja": "紙飛行機", "en": "pesawat kertas", "kind": "term", "count": 10 },
+  { "ja": "ジョギング", "en": "joging", "kind": "term", "count": 10 },
+  { "ja": "柔道", "en": "judo", "kind": "term", "count": 10 },
+  { "ja": "道場", "en": "dojo", "kind": "term", "count": 6 },
+  { "ja": "ディフェンダー", "en": "bek", "kind": "term", "count": 13, "variants": ["pemain bertahan"] },
+  { "ja": "顧問", "en": "pembina", "kind": "term", "count": 13 },
+  { "ja": "ビーチバレー", "en": "voli pantai", "kind": "term", "count": 10 },
+  { "ja": "フォークダンス", "en": "tari rakyat", "kind": "term", "count": 10 },
+  { "ja": "プレゼント", "en": "hadiah", "kind": "term", "count": 9, "variants": ["kado"] },
+  { "ja": "リフティング", "en": "juggling bola", "kind": "term", "count": 8, "variants": ["menimang bola"] },
+  { "ja": "リムジン", "en": "limusin", "kind": "term", "count": 7 },
+  { "ja": "ユニフォーム", "en": "seragam tim", "kind": "term", "count": 6, "variants": ["kostum tim"] },
+  { "ja": "マネージャー", "en": "manajer", "kind": "term", "count": 6 },
+  { "ja": "キャプテン", "en": "kapten", "kind": "term", "count": 6 },
+  { "ja": "ワールドカップ", "en": "Piala Dunia", "kind": "term", "count": 5 },
+  { "ja": "ソフトボール", "en": "sofbol", "kind": "term", "count": 5 },
+  { "ja": "ソフトテニス", "en": "tenis lunak", "kind": "term", "count": 6 },
+  { "ja": "ハムカツパン", "en": "roti katsu ham", "kind": "term", "count": 6 },
+  { "ja": "サンドウィッチ", "en": "roti lapis", "kind": "term", "count": 7, "variants": ["sandwich"] },
+  { "ja": "ピザ", "en": "piza", "kind": "term", "count": 7, "variants": ["pizza"] },
+  { "ja": "メイド", "en": "pelayan", "kind": "term", "count": 5, "variants": ["maid"] },
+  { "ja": "ベンチ", "en": "bangku", "kind": "term", "count": 7 }
  ]
 }
