@@ -1,4 +1,4 @@
-# K2_Script -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# K2_Script -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @K2_Script:13 - 2f79f990
@@ -47,40 +47,40 @@ Yuzuki
 Michi
 
 @K2_Script:48 - 6493e45d
-Officer
+Petugas
 
 @K2_Script:50 - 6d2e25d8
-Extra 1
+Figuran 1
 
 @K2_Script:52 - 1fdd7689
-Extra 2
+Figuran 2
 
 @K2_Script:54 - 48ba681f
-Boy
+Siswa
 
 @K2_Script:56 - 63858b4d
-Girl
+Siswi
 
 @K2_Script:58 - b7488b6c
 ???
 
 @K2_Script:75 SYS 1d18b56a
-Text is normally entered inside double quotes.
+Teks biasanya dimasukkan di dalam tanda kutip ganda.
 
 @K2_Script:77 SYS 7bfa607c
-"System message: is it appearing one character at a time?"
+"Pesan sistem: apakah muncul satu karakter demi satu karakter?"
 
 @K2_Script:78 SYS 8dc11826
-(Full-width brackets and quotation marks can be used too.)
+(Tanda kurung dan tanda kutip lebar penuh juga bisa digunakan.)
 
 @K2_Script:191 - 191bf140
 "......"
 
 @K2_Script:192 PLY 4f1aad89
-"Huh...? No reaction...?"
+"Hah...? Tidak ada reaksi...?"
 
 @K2_Script:240 - 95ede7d0
-{Ti1}Obtained the topic "
+{Ti1}Memperoleh topik "
 
 @K2_Script:241 - d3e3a8b3
 ".
