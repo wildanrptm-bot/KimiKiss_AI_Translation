@@ -1,281 +1,281 @@
-# PLY_PRO -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# PLY_PRO -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @PLY_PRO:39 SYS 32aadf2b
-Summer vacation of my second year of high school is over...{W15}
+Liburan musim panas kelas dua SMA-ku sudah berakhir...{W15}
 
 @PLY_PRO:42 SYS 73275884
-It was just over a month with no encounters and nothing else to speak of...{W15}
+Sebulan lebih berlalu tanpa pertemuan maupun kejadian yang berkesan...{W15}
 
 @PLY_PRO:43 SYS e55de1c7
-...I've never been in love.{W15}
+...Aku belum pernah jatuh cinta.{W15}
 
 @PLY_PRO:44 SYS 2446c43f
-There's a girl I admire, but I've hardly even talked to her.{W15}
+Ada gadis yang kukagumi, tapi aku hampir tidak pernah bicara dengannya.{W15}
 
 @PLY_PRO:45 SYS 45ec108b
-...Is time just going to keep passing me by like this?{W15}
+...Apa waktu akan terus berlalu begitu saja tanpa ada yang berubah?{W15}
 
 @PLY_PRO:54 SYS b7107f0b
-A kiss... What does a kiss even feel like?
+Ciuman... Seperti apa rasanya berciuman itu?
 
 @PLY_PRO:55 SYS e0bfe5fe
-Am I going to finish high school without ever knowing what a kiss is like...?
+Apa aku akan lulus SMA tanpa pernah tahu rasanya berciuman...?
 
 @PLY_PRO:56 SYS 117d9eaa
-I can't go on like this! I have to be more proactive...
+Aku tidak bisa terus begini! Aku harus lebih berani bertindak...
 
 @PLY_PRO:57 SYS 11d24000
-The new term starts tomorrow. I want a high school life with no regrets.
+Semester baru dimulai besok. Aku ingin menjalani masa SMA tanpa penyesalan.
 
 @PLY_PRO:64 NAN d4c62635
-"{V0000}Big Bro,{W3}{W55} wake up~! {W40}It's morning~!"
+"{V0000}Kak,{W3}{W55} bangun~! {W40}Sudah pagi~!"
 
 @PLY_PRO:66 PLY 0b2519d5
 "Mm..."
 
 @PLY_PRO:67 NAN 0d4c7961
-"{V0001}Big Bro!{W15}{W65} You're going to be late~!"
+"{V0001}Kak!{W15}{W65} Nanti kesiangan, lho~!"
 
 @PLY_PRO:70 PLY 846338bd
-"Ugh{W8}...{W8} {W30}Is it morning already..."
+"Ugh{W8}...{W8} {W30}Sudah pagi, ya..."
 
 @PLY_PRO:84 NAN f80c190b
-"{V0002}Heave-ho,{W35} heave-ho."
+"{V0002}Hup,{W35} hup."
 
 @PLY_PRO:90 NAN 927e5869
-"{V0003}Being late on the very first day of the new term,{W10} that's not okay, you know."
+"{V0003}Terlambat di hari pertama semester baru,{W10} itu tidak boleh, lho."
 
 @PLY_PRO:91 PLY 545353fa
-"I know... I stayed up late last night, so I'm sleepy..."
+"Iya, aku tahu... Semalam aku begadang, jadi masih mengantuk..."
 
 @PLY_PRO:92 NAN bea7eac2
-"{V0004}Geez,{W40} still half asleep?{W5}{F9}{m4} Oh, what am I going to do with you..."
+"{V0004}Ih,{W40} masih setengah tidur begitu?{W5}{F9}{m4} Aduh, harus kuapakan sih..."
 
 @PLY_PRO:93 NAN 4f6659c5
-"{V0005}Here,{W25} Nana will give you{W10} a wake-up{W3} {Ec}kiss!{W15}{F3}{m4}"
+"{V0005}Sini,{W25} Nana kasih{W10} ciuman{W3} {Ec}selamat pagi!{W15}{F3}{m4}"
 
 @PLY_PRO:106 PLY d618d051
-"{Ts4}What?! A kiss?!"
+"{Ts4}Apa?! Ciuman?!"
 
 @PLY_PRO:110 NAN 982c1cba
-"{V0006}Huh?! {W15}Eek!"
+"{V0006}Hah?! {W15}Eek!"
 
 @PLY_PRO:126 SYS e5df7a8d
-{Ti0}{Ts1}{Ts1}{Ts2}{Ts4}Thud!!
+{Ti0}{Ts1}{Ts1}{Ts2}{Ts4}Bruak!!
 
 @PLY_PRO:127 PLY 02268725
-"A-are you okay?! Nana!"
+"K-kamu tidak apa-apa?! Nana!"
 
 @PLY_PRO:128 NAN f491a437
-"{V0007}Ow,{W10} that hurts,{W45} I hit my{W3} butt~!"
+"{V0007}Aduh,{W10} sakit,{W45} pantatku{W3} terbentur~!"
 
 @PLY_PRO:129 PLY 7ccdc01c
-"Oh good, it's only your butt that took the hit? Then you're fine."
+"Syukurlah kalau cuma pantatmu yang kena. Berarti aman."
 
 @PLY_PRO:130 NAN fcde7cfe
-"{V0008}{W5}It's {W5}not{E}{5} okay,{W50} it really {W10}{Ec}hurts!"
+"{V0008}{W5}Mana {W5}ada{E}{5} aman,{W50} ini beneran {W10}{Ec}sakit!"
 
 @PLY_PRO:131 PLY b0c61c8f
-"Hahaha, well, it woke me up. Come on, let's go."
+"Hahaha, yah, yang penting aku jadi melek. Ayo berangkat."
 
 @PLY_PRO:132 NAN dcebdbb6
-"{V0009}Ugh...{W50} I wanted to wake you up in a more{W3} {Ti2}romantic way~!"
+"{V0009}Ugh...{W50} Padahal aku mau membangunkanmu dengan cara yang lebih{W3} {Ti2}romantis~!"
 
 @PLY_PRO:134 NAN d0f3291a
-"{V0010}I'm{W5} off~!"
+"{V0010}Aku{W5} berangkat~!"
 
 @PLY_PRO:135 PLY 91f6971d
-"I'm off."
+"Aku berangkat."
 
 @PLY_PRO:138 NAN 8aa3795b
-"{V0011}Ugh...{W65} {Ec}{Sp}my butt{W5} hurts..."
+"{V0011}Aduh...{W65} {Ec}{Sp}pantatku{W5} sakit..."
 
 @PLY_PRO:139 PLY b6e2a0b8
-"You're overreacting. It was just a little fall off the ladder."
+"Jangan berlebihan, ah. Cuma jatuh sedikit dari tangga lipat begitu."
 
 @PLY_PRO:140 NAN 3a052832
-"{V0012}It wasn't a little fall!{W10} {F6}I slid down really, really fast!"
+"{V0012}Bukan jatuh sedikit!{W10} {F6}Tadi aku melorot kencang sekali, tahu!"
 
 @PLY_PRO:141 NAN 52ca4631
-"{V0013}If you hadn't yelled like that,{W15} Big Bro,{W5} I wouldn't have fallen..."
+"{V0013}Coba tadi{W15} Kakak{W5} tidak teriak begitu, aku pasti tidak akan jatuh..."
 
 @PLY_PRO:142 PLY 50d07d4d
-"Uh... well, that's..."
+"Eh... yah, itu..."
 
 @PLY_PRO:143 PLY 09cf0cb2
-"It's because you said you'd wake me up with a kiss..."
+"Habisnya kamu bilang mau membangunkanku pakai ciuman..."
 
 @PLY_PRO:144 NAN 01764509
-"{V0014}Is it wrong to wake you up with a kiss?"
+"{V0014}Memangnya salah membangunkan Kakak dengan ciuman?"
 
 @PLY_PRO:145 PLY 85bd805d
-"O-of course it is! We're brother and sister!"
+"J-jelas salah, dong! Kita ini kakak adik!"
 
 @PLY_PRO:146 NAN 0318965b
-"{V0015}{W5}But we used to, even though we're siblings."
+"{V0015}{W5}Tapi dulu kita sering melakukannya, walau kakak adik."
 
 @PLY_PRO:147 PLY 1a7e93ed
-"That was when we were little! And only somewhere harmless, like the forehead..."
+"Itu kan waktu kita masih kecil! Lagi pula cuma di tempat yang wajar, seperti kening..."
 
 @PLY_PRO:148 NAN 14b6316c
-"{V0016}Ehehe,{W25} you're right.{W30} {F7}We're too old now{W5} for siblings to {F3}{Ec}kiss, right?"
+"{V0016}Ehehe,{W25} benar juga.{W30} {F7}Sekarang kita sudah terlalu besar{W5} untuk ciuman {F3}{Ec}kakak adik, ya?"
 
 @PLY_PRO:149 PLY d26de510
-"Y-yeah, right."
+"I-iya, benar."
 
 @PLY_PRO:150 PLY fb2c8cee
-(Ugh... why am I talking about kissing my sister first thing in the morning?)
+(Aduh... kenapa pagi-pagi begini aku malah membahas ciuman dengan adik sendiri?)
 
 @PLY_PRO:152 NAN 6ef7b15e
-"{V0017}We got to school{W25} on time, thank goodness."
+"{V0017}Syukurlah kita sampai di sekolah{W25} tepat waktu."
 
 @PLY_PRO:153 PLY d4568368
-"Honestly, you hobbled along like that, so it took longer than I expected."
+"Sungguh deh, gara-gara kamu jalan terpincang-pincang begitu, waktunya jadi lebih lama dari perkiraan."
 
 @PLY_PRO:154 NAN 0b8ece9e
-"{V0018}But,{W65} my butt...{W40} {F6}{Ec}it hurts!"
+"{V0018}Habisnya,{W65} pantatku...{W40} {F6}{Ec}masih sakit!"
 
 @PLY_PRO:155 PLY cc30b2d5
-"...A girl going on and on about her butt is so unladylike."
+"...Anak perempuan terus-terusan bahas pantat itu tidak sopan, tahu."
 
 @PLY_PRO:156 NAN baf97b50
-"{V0019}Ehehe,{W30} {Eo}sorry,{W30} I won't say it again."
+"{V0019}Ehehe,{W30} {Eo}maaf,{W30} tidak kuulang lagi, deh."
 
 @PLY_PRO:157 NAN f1f1b542
-"{V0020}See you, Big Bro.{W20} If you're free,{W10} come peek into the Year 1 classrooms{W5} too, okay?"
+"{V0020}Sampai nanti, Kak.{W20} Kalau ada waktu luang,{W10} mampir ke kelas 1{W5} juga, ya?"
 
 @PLY_PRO:158 PLY 7c45f8d0
-"Yeah, I'll do that."
+"Iya, nanti aku mampir."
 
 @PLY_PRO:160 NAN 9028d6f2
-"{V0021}See you~!"
+"{V0021}Dadah~!"
 
 @PLY_PRO:161 PLY 0fc6a5dd
-(Look at that, Nana's walking just fine. Honestly...)
+(Lihat itu, jalannya Nana sudah normal lagi. Dasar...)
 
 @PLY_PRO:162 - f3d3e0e4
-Boy
+Siswa
 
 @PLY_PRO:164 AKI 64cf36cf
-"{V5000}Hey, {Nm}.{W10} Morning."
+"{V5000}Hei, {Nm}.{W10} Pagi."
 
 @PLY_PRO:165 PLY 31c6ba98
-"Ah... who are you again?"
+"Eh... kamu siapa, ya?"
 
 @PLY_PRO:166 AKI e5dba02b
-"{V5001}It's Hiiragi{W6} Akira.{W55} We're classmates. That's cold."
+"{V5001}Ini Hiiragi{W6} Akira.{W55} Kita teman sekelas. Dingin sekali, sih."
 
 @PLY_PRO:168 PLY 71be7936
-"Hahaha, sorry, sorry. Just kidding, Hiiragi. Morning."
+"Hahaha, maaf, maaf. Cuma bercanda, Hiiragi. Pagi."
 
 @PLY_PRO:169 AKI 7f26508a
-"{V0000}Honestly...{W60} you never change,{Eo} do you?"
+"{V0000}Dasar...{W60} kamu tidak pernah berubah,{Eo} ya?"
 
 @PLY_PRO:170 PLY 2cab2315
-"Nothing happened over summer vacation. How could I have changed?"
+"Tidak ada kejadian apa-apa selama libur musim panas. Mana bisa aku berubah?"
 
 @PLY_PRO:171 AKI 01269f0f
-"{V0001}I see...{W50} so it was a lonely summer vacation,{W5} then."
+"{V0001}Begitu, ya...{W50} jadi liburan musim panasmu sepi,{W5} nih."
 
 @PLY_PRO:172 PLY f4656714
-"Ugh... yeah, it was. So how about you?"
+"Ugh... iya, begitulah. Memangnya kamu sendiri bagaimana?"
 
 @PLY_PRO:173 AKI d0349056
-"{V0002}Same here, pretty much.{W30} No bites at the beach,{W10} in town,{W30} or at the festivals.{W30} {Ec}Wasted effort."
+"{V0002}Sama saja, kurang lebih.{W30} Tidak dapat kenalan di pantai,{W10} di kota,{W30} maupun di festival.{W30} {Ec}Usaha sia-sia."
 
 @PLY_PRO:174 PLY dbf0f501
-"I see..."
+"Oh, begitu..."
 
 @PLY_PRO:175 PLY df0bb209
-(That's right... Hiiragi can walk right up and talk to girls. I'm so jealous...)
+(Benar juga... Hiiragi kan bisa langsung menghampiri dan mengobrol dengan cewek. Bikin iri saja...)
 
 @PLY_PRO:176 PLY 2cf14e1b
-(...Wait a second... that's it!)
+(...Tunggu sebentar... itu dia!)
 
 @PLY_PRO:177 PLY ca673132
-"Hey, Hiiragi, if you don't mind, could you teach me how to talk to girls?"
+"Hei, Hiiragi, kalau kamu tidak keberatan, bisa ajari aku cara mengobrol dengan cewek?"
 
 @PLY_PRO:178 AKI dc18f8e8
-"{V0003}Tips for talking to girls?{W40} You, of all people?{W65} What brought this on?"
+"{V0003}Tips mengobrol dengan cewek?{W40} Kamu, dari sekian banyak orang?{W65} Ada angin apa ini?"
 
 @PLY_PRO:179 PLY e8ae208b
-"No... it's just... I figured you'd know all sorts of things."
+"Bukan apa-apa... cuma... kupikir kamu pasti tahu banyak soal begituan."
 
 @PLY_PRO:180 AKI b5c5e432
 "{V0004}{W3}Hmm{W3}...{W3}"
 
 @PLY_PRO:181 AKI f9061ee4
-"{V0005}A new term starts today,{W65} so you're going for a fresh start{W5} too, is that it..."
+"{V0005}Hari ini semester baru dimulai,{W65} jadi kamu juga ingin lembaran baru,{W5} begitu..."
 
 @PLY_PRO:182 PLY 6c17b4dc
-"Yes, yes! Exactly!"
+"Iya, iya! Tepat sekali!"
 
 @PLY_PRO:183 AKI ebc01351
-"{V0006}I see...{W40} Sure thing.{W40} {Eo}If I'll do, I'll show you the ropes."
+"{V0006}Begitu, ya...{W40} Baiklah.{W40} {Eo}Kalau sekadar dariku, akan kuajari triknya."
 
 @PLY_PRO:184 PLY be724ff3
-"Thanks, Hiiragi."
+"Terima kasih, Hiiragi."
 
 @PLY_PRO:185 AKI 2194803d
-"{V0007}Then{W30} meet me behind the school{W5} at lunch."
+"{V0007}Kalau begitu,{W30} temui aku di belakang sekolah{W5} saat istirahat siang."
 
 @PLY_PRO:186 PLY 924a7dda
-"B-behind the school?! Why?!"
+"B-belakang sekolah?! Kenapa di sana?!"
 
 @PLY_PRO:187 AKI 5fb1b967
-"{V0008}Better if no one's around, right?{W50} {Ec}It's probably going to get embarrassing."
+"{V0008}Lebih baik kalau tidak ada orang lain, kan?{W50} {Ec}Soalnya ini mungkin bakal agak memalukan."
 
 @PLY_PRO:188 PLY 6c6b1e77
-"R-right..."
+"B-benar juga..."
 
 @PLY_PRO:189 AKI dc06f1f7
-"{V0009}Later.{W20} {Ec}I'll be waiting."
+"{V0009}Sampai nanti.{W20} {Ec}Kutunggu."
 
 @PLY_PRO:190 PLY fad09d0a
-"Ah... Hiiragi..."
+"Eh... Hiiragi..."
 
 @PLY_PRO:191 PLY 14d4d254
-(He's gone... Classes are about to start, so where did he go?)
+(Dia sudah pergi... Pelajaran sebentar lagi mulai, ke mana dia pergi?)
 
 @PLY_PRO:192 PLY a455e29d
-(Oh well. For now, I'll head to class.)
+(Sudahlah. Untuk sekarang, aku ke kelas dulu.)
 
 @PLY_PRO:193 PLY a2eadfe9
-(Ah... isn't that...)
+(Eh... bukankah itu...)
 
 @PLY_PRO:198 TOM 691a47b5
-"{V0000}Well then,{W15} I'm counting on you,{W25} Hoshino."
+"{V0000}Kalau begitu,{W15} Ibu serahkan padamu, ya,{W25} Hoshino."
 
 @PLY_PRO:199 YUM d99b7619
-"{V0000}Yes,{W55} I understand."
+"{V0000}Iya,{W55} saya mengerti."
 
 @PLY_PRO:200 PLY 9a3ff432
-(Isn't that Ms. Kawada and Hoshino? What are they talking about...?)
+(Bukankah itu Bu Kawada dan Hoshino? Apa yang sedang mereka bicarakan...?)
 
 @PLY_PRO:201 TOM fd38c350
-"{V0001}You're a lifesaver.{W65} Hoshino,{W25} you're so dependable,{W25} I know I can count on you."
+"{V0001}Ibu sangat terbantu.{W65} Hoshino,{W25} kamu memang bisa diandalkan,{W25} Ibu percaya padamu."
 
 @PLY_PRO:202 YUM 17d28259
-"{V0001}Th-{W40}that's not{W10} true."
+"{V0001}T-{W40}tidak juga,{W10} kok."
 
 @PLY_PRO:203 PLY 9b2569f5
-(Looks like she's asking for a favor...)
+(Sepertinya Bu Kawada sedang meminta bantuan...)
 
 @PLY_PRO:204 PLY 1e0d79e1
-(Sigh... Hoshino Yuumi, huh... She's so cute...)
+(Huh... Hoshino Yuumi, ya... Dia manis sekali...)
 
 @PLY_PRO:205 PLY 2879302c
-(I'd like to be friends, but I can never find a chance to talk to her...)
+(Aku ingin berteman dengannya, tapi tidak pernah menemukan kesempatan untuk menyapanya...)
 
 @PLY_PRO:206 TOM de6f97ac
-"{V0002}Well, see you."
+"{V0002}Baiklah, sampai nanti."
 
 @PLY_PRO:207 YUM 06c8f69e
-"{V0002}Yes.{W30} Excuse me."
+"{V0002}Iya.{W30} Permisi."
 
 @PLY_PRO:208 PLY 65e9bbe7
-(Ah! She's coming this way!)
+(Ah! Dia berjalan ke arah sini!)
 
 @PLY_PRO:210 YUM f262fd64
 "{V0003}Ah..."
@@ -290,10 +290,10 @@ Boy
 "Ha... hahaha..."
 
 @PLY_PRO:215 PLY b476898c
-(She's gone... That was my chance to talk to her...)
+(Dia sudah lewat... Padahal tadi kesempatanku untuk mengajaknya bicara...)
 
 @PLY_PRO:216 PLY 67ae0f02
-(I can't go on like this. I have to be more proactive...)
+(Aku tidak bisa begini terus. Aku harus lebih berani bertindak...)
 
 @PLY_PRO:217 PLY 41c66459
-(Anyway, behind the school at lunch break... Okay.)
+(Pokoknya, di belakang sekolah saat istirahat siang nanti... Oke.)
