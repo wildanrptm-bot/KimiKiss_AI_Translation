@@ -1,80 +1,80 @@
-# Succession -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# Succession -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @Succession:18 - bb8baa06
-Transfer save data from "KimiKiss"?\nIs that okay?
+Transfer data simpanan dari "KimiKiss"?\nLanjutkan?
 
 @Succession:26.1 - 8874353d
-No memory card (8MB) is inserted\nin MEMORY CARD slot 1.
+Tidak ada memory card (8MB) yang terpasang\ndi slot MEMORY CARD 1.
 
 @Succession:26.2 - bd8f7857
-The memory card in MEMORY CARD slot 1\nis not formatted.
+Memory card di slot MEMORY CARD 1\nbelum diformat.
 
 @Succession:26.3 - 88111472
-The memory card in MEMORY CARD slot 1\nis out of free space.
+Ruang kosong memory card di slot MEMORY CARD 1\ntidak mencukupi.
 
 @Succession:26.4 - 8df6b1ac
-Not enough free space on the memory card\nin MEMORY CARD slot 1. Save data needs 240KB.
+Ruang kosong pada memory card di slot MEMORY CARD 1\ntidak cukup. Data simpanan butuh 240KB.
 
 @Succession:26.5 - 6fb42231
-The memory card in MEMORY CARD slot 1\nhas no KimiKiss PLUS save data.
+Memory card di slot MEMORY CARD 1\ntidak memiliki data simpanan KimiKiss PLUS.
 
 @Succession:26.6 - 848671ce
-The memory card in MEMORY CARD slot 1\nhas no KimiKiss save data.
+Memory card di slot MEMORY CARD 1\ntidak memiliki data simpanan KimiKiss.
 
 @Succession:26.7 - 9c37465c
-The memory card in MEMORY CARD slot 1\nis not formatted. Format it now?
+Memory card di slot MEMORY CARD 1\nbelum diformat. Format sekarang?
 
 @Succession:26.8 - a9bf9417
-Formatting the memory card in MEMORY CARD slot 1.\nDo not turn off the console or remove the memory card.
+Memformat memory card di slot MEMORY CARD 1.\nJangan matikan konsol atau mencabut memory card.
 
 @Succession:26.9 - 9e0d1d59
-Format failed.
+Gagal memformat.
 
 @Succession:26.10 - 871af71c
-Creating save data in MEMORY CARD slot 1.\nDo not turn off the console or remove the memory card.
+Membuat data simpanan di slot MEMORY CARD 1.\nJangan matikan konsol atau mencabut memory card.
 
 @Succession:26.11 - 5f17fb05
-Saved data already exists.\nOverwrite it?
+Data simpanan sudah ada.\nTimpa data tersebut?
 
 @Succession:26.12 - 329b32ed
-Save complete.
+Penyimpanan selesai.
 
 @Succession:26.13 - dcf537f5
-Save failed.
+Penyimpanan gagal.
 
 @Succession:26.14 - 221b3703
-Load data from the memory card\nin MEMORY CARD slot 1?\nUnsaved progress will be lost.
+Muat data dari memory card\ndi slot MEMORY CARD 1?\nProgres yang belum disimpan akan hilang.
 
 @Succession:26.15 - 99a2c169
-Loading.\nDo not turn off the console or remove the memory card.
+Memuat data.\nJangan matikan konsol atau mencabut memory card.
 
 @Succession:26.16 - 365f9690
-Load complete.
+Pemuatan selesai.
 
 @Succession:26.17 - de8efd75
-Load failed.
+Pemuatan gagal.
 
 @Succession:26.18 - ef688be2
-Checking save data in MEMORY CARD slot 1.\nDo not turn off the console or remove the memory card.
+Memeriksa data simpanan di slot MEMORY CARD 1.\nJangan matikan konsol atau mencabut memory card.
 
 @Succession:26.19 - f00cd9c5
-KimiKiss PLUS needs a memory card\nwith at least 240KB free to save.\nStart without saving?
+KimiKiss PLUS memerlukan memory card\ndengan ruang kosong minimal 240KB untuk menyimpan.\nMulai tanpa menyimpan?
 
 @Succession:26.20 - 80ad7f36
-Settings have been changed.\nSave them?
+Pengaturan telah diubah.\nSimpan perubahan?
 
 @Succession:26.21 - 1e842499
-Save clear data?
+Simpan data tamat?
 
 @Succession:26.22 - 01cce3f7
-System data loaded.
+Data sistem berhasil dimuat.
 
 @Succession:43 - b17957df
-Save data transfer complete.
+Transfer data simpanan selesai.
 
 @Succession:44 - 4dd618a5
-Save data transfer failed.
+Transfer data simpanan gagal.
 
 @Succession:46 - e597ea03
-"KimiKiss PLUS" save data already exists.\nTransferring will overwrite the current save data.\nIs that okay?
+Data simpanan "KimiKiss PLUS" sudah ada.\nProses transfer akan menimpa data saat ini.\nLanjutkan?
