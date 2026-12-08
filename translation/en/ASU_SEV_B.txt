@@ -1,4 +1,4 @@
-# ASU_SEV_B -- Indonesian (in progress: entries 1-200 of 307).
+# ASU_SEV_B -- Indonesian (in progress: entries 1-300 of 307).
 # Format: docs/translation-format.md
 
 @ASU_SEV_B:42 AKI 9a019e20
@@ -602,43 +602,43 @@ Dengan belajar sebanyak ini, hasilnya pasti bagus...
 "{V0173}Baiklah{W20}, aku pergi ke kegiatan klub."
 
 @ASU_SEV_B:285 ASU 7b117637
-"{V0174}See ya!"
+"{V0174}Sampai nanti!"
 
 @ASU_SEV_B:286 PLY 354de1ca
-(...So she cleared the quiz. Good, good.)
+(...Jadi dia lulus kuis. Bagus, bagus.)
 
 @ASU_SEV_B:287 PLY ead054b3
-(...Ah, but... that means I won't be studying with Sakino anymore...)
+(...Ah, tapi... berarti aku tidak akan belajar bersama Sakino lagi...)
 
 @ASU_SEV_B:288 PLY f4430663
-(I never even thought about that...)
+(Aku sama sekali tidak pernah memikirkan itu...)
 
 @ASU_SEV_B:289 PLY bbe934d6
-(We finally got close... and now we may not be together much anymore...)
+(Akhirnya kami menjadi dekat... tapi sekarang mungkin kami tidak akan sering bersama lagi...)
 
 @ASU_SEV_B:290 PLY 64d64fc1
-(...If she gets absorbed in soccer, she might forget about me. Hahaha... no, that won't happen.)
+(...Kalau dia sibuk bermain sepak bola, mungkin dia akan melupakanku. Hahaha... tidak, itu tidak mungkin.)
 
 @ASU_SEV_B:291 PLY dc96611c
-(The Library, huh...)
+(Perpustakaan, ya...)
 
 @ASU_SEV_B:292 PLY 97ca73e7
-(Sakino and I studied here a lot...)
+(Aku dan Sakino sering belajar di sini...)
 
 @ASU_SEV_B:293 PLY 268c2265
-(It was fun... I'd never studied that hard in my life...)
+(Menyenangkan... seumur hidupku, aku belum pernah belajar sekeras itu...)
 
 @ASU_SEV_B:294 PLY 26a22050
-(Since then, we chat happily whenever we meet, but it feels somehow different from back then...)
+(Sejak saat itu, kami mengobrol dengan gembira setiap kali bertemu, tapi rasanya berbeda dari dulu...)
 
 @ASU_SEV_B:296 PLY 8e5983cd
-(Sitting side by side... studying shoulder to shoulder... Compared to then, now...)
+(Duduk berdampingan... belajar bahu-membahu... dibandingkan dengan dulu, sekarang...)
 
 @ASU_SEV_B:297 PLY c1fa993a
-(It's so sunny outside, but my heart is cloudy. No, it's pouring...)
+(Di luar cerah sekali, tapi hatiku mendung. Tidak, malah hujan deras...)
 
 @ASU_SEV_B:298 PLY 6f1416d2
-(No use thinking about it... I'll sleep. That's best...)
+(Percuma dipikirkan... Aku tidur saja. Itu yang terbaik...)
 
 @ASU_SEV_B:299 PLY af23a378
 "Zzz..."
@@ -647,10 +647,10 @@ Dengan belajar sebanyak ini, hasilnya pasti bagus...
 "{V0175}{Nm}..."
 
 @ASU_SEV_B:301 PLY fddc52ca
-(...Huh?)
+(...Hah?)
 
 @ASU_SEV_B:302 ASU 918b1609
-"{V0176}*Smooch*..."
+"{V0176}*Cup*..."
 
 @ASU_SEV_B:303 PLY de71cdd6
 (Ah...)
@@ -659,247 +659,247 @@ Dengan belajar sebanyak ini, hasilnya pasti bagus...
 "Sakino."
 
 @ASU_SEV_B:305 ASU dc9a9c72
-"{V0177}Ah,{W50} did I wake you?{W45} Ehehe,{W30} sorry..."
+"{V0177}Ah,{W50} apa aku membangunkanmu?{W45} Ehehe,{W30} maaf..."
 
 @ASU_SEV_B:306 PLY 60d0a15e
-"No, that's fine. More importantly, just now, on my cheek..."
+"Tidak apa-apa. Yang lebih penting, tadi di pipiku..."
 
 @ASU_SEV_B:307 ASU 8828f9c6
-"{V0178}...{W80}{Ec}I meant to do it{W5} secretly.{W30} {Eo}Failed,{W10} failed."
+"{V0178}...{W80}{Ec}Tadinya aku mau melakukannya{W5} diam-diam.{W30} {Eo}Gagal,{W10} gagal."
 
 @ASU_SEV_B:308 PLY 29fed1e6
-(Sakino hasn't changed at all. ...I see, I was just being lonely on my own.)
+(Sakino sama sekali tidak berubah. ...Begitu, ternyata aku saja yang merasa kesepian.)
 
 @ASU_SEV_B:309 ASU 9a1c320c
-"{V0179}Hehe,{W85} you know,{W65} thanks to studying with {Nm},{W50} {Fe2}my soccer style{W10} has changed a little."
+"{V0179}Hehe,{W85} tahu tidak,{W65} berkat belajar bersama {Nm},{W50} {Fe2}gaya bermain sepak bolaku{W10} sedikit berubah."
 
 @ASU_SEV_B:310 PLY f596f20c
-"Huh? Really?"
+"Hah? Benarkah?"
 
 @ASU_SEV_B:311 ASU 4cfbee2d
-"{V0180}...Until now,{W40} I just ran around the pitch{W15} on instinct,{W55} leaving it to my gut{W20} and nothing else..."
+"{V0180}...Dulu,{W40} aku hanya berlari ke sana kemari di lapangan{W15} mengikuti naluri,{W55} mengandalkan insting{W20} dan tidak memikirkan hal lain..."
 
 @ASU_SEV_B:312 ASU a7056110
-"{V0181}But now{W60} I take a breath,{W50} look calmly around,{W60} {Ec}and{W10} then decide."
+"{V0181}Tapi sekarang{W60} aku menarik napas,{W50} melihat sekeliling dengan tenang,{W60} {Ec}lalu{W10} mengambil keputusan."
 
 @ASU_SEV_B:313 PLY 83d7f3e5
-"Ah, that's..."
+"Ah, begitu..."
 
 @ASU_SEV_B:314 ASU 732e099e
-"{V0182}Yeah,{W75} it's the same{W70} test mindset {Nm} taught me.{W125} {Ec}Take a breath,{W65} calmly{W10} look at the problem..."
+"{V0182}Iya,{W75} pola pikirnya sama{W70} seperti saat ujian yang diajarkan {Nm} kepadaku.{W125} {Ec}Tarik napas,{W65} lalu dengan tenang{W10} perhatikan soalnya..."
 
 @ASU_SEV_B:315 ASU e8ca4a76
-"{V0183}When I'm on the pitch,{W50} remembering {Nm}'s words{W60} {F3}somehow{W20} feels{W10} really reassuring."
+"{V0183}Saat berada di lapangan,{W50} mengingat kata-kata {Nm}{W60} {F3}entah kenapa{W20} membuatku{W10} merasa sangat tenang."
 
 @ASU_SEV_B:316 PLY 454d783a
-(...I helped Sakino without even knowing it...)
+(...Tanpa sadar, aku ternyata membantu Sakino...)
 
 @ASU_SEV_B:317 PLY 3a647390
-(I see... even if I can't play soccer, I can still support Sakino.)
+(Begitu... walau aku tidak bisa bermain sepak bola, aku tetap bisa mendukung Sakino.)
 
 @ASU_SEV_B:318 PLY a0e0a637
-(Talking nonsense with Hiiragi made it pretty late...)
+(Obrolan tidak penting bersama Hiiragi membuat hari sudah larut...)
 
 @ASU_SEV_B:319 PLY 54454e1d
-(I wanted to peek at the soccer club's practice... They must be done by now, of course...)
+(Aku ingin mengintip latihan klub sepak bola... Tentu saja, pasti sudah selesai sekarang...)
 
 @ASU_SEV_B:320 PLY b643cc9e
-(Ah... they're still going...)
+(Ah... ternyata mereka masih latihan...)
 
 @ASU_SEV_B:321 ASU 9a76734a
 "{V0184}Ah, {Nm}!"
 
 @ASU_SEV_B:322 PLY f8ec1ea0
-"You're still practicing."
+"Kamu masih latihan."
 
 @ASU_SEV_B:323 ASU 15644682
-"{V0185}Yeah.{W40} There's a match soon."
+"{V0185}Iya.{W40} Sebentar lagi ada pertandingan."
 
 @ASU_SEV_B:324 ASU c7201f33
-"{V0186}Personally,{W30} I'd like to polish the Asuka Turn more..."
+"{V0186}Sebenarnya,{W30} aku masih ingin menyempurnakan Putaran Asuka..."
 
 @ASU_SEV_B:325 ASU ad4fb620
-"{V0187}But if we play, I want us to win,{W40} {Fm3}{Eo}so right now{W10} I'm focusing on the starters."
+"{V0187}Tapi kalau bertanding, aku ingin kita menang,{W40} {Fm3}{Eo}jadi untuk sekarang{W10} aku fokus pada pemain inti."
 
 @ASU_SEV_B:326 PLY 423400f1
-"Sakino, you really..."
+"Sakino, kamu benar-benar..."
 
 @ASU_SEV_B:327 ASU 66f77cd0
-"{V0188}Huh?"
+"{V0188}Hm?"
 
 @ASU_SEV_B:328 PLY 08a8d519
-"You're at your best playing soccer, not studying. You look so alive."
+"Kamu paling bersinar saat bermain sepak bola, bukan belajar. Kamu terlihat begitu bersemangat."
 
 @ASU_SEV_B:329 ASU c0fb6a72
-"{V0189}Ah,{W55} {Ec}{W5}{Fe9m3}{Eo}thanks..."
+"{V0189}Ah,{W55} {Ec}{W5}{Fe9m3}{Eo}terima kasih..."
 
 @ASU_SEV_B:330 ASU 5a588488
-"{V0190}{Ec}Saying that so suddenly...{W30} {Fe6}{Eo}Geez..."
+"{V0190}{Ec}Tiba-tiba berkata begitu...{W30} {Fe6}{Eo}Aduh..."
 
 @ASU_SEV_B:331 ASU d054565f
-"{V0191}I-{W40}I'm going{W30} back to practice!"
+"{V0191}A-{W40}aku kembali{W30} latihan!"
 
 @ASU_SEV_B:332 PLY f81f82e3
-"Do your best!"
+"Semangat!"
 
 @ASU_SEV_B:333 ASU 3e6982bc
-"{V0192}Yeah!"
+"{V0192}Iya!"
 
 @ASU_SEV_B:334 PLY f44eaf63
-(The Rooftop in the evening is cool and nice...)
+(Atap sekolah saat senja terasa sejuk dan menyenangkan...)
 
 @ASU_SEV_B:335 PLY 12f1a25a
-(Huh? Isn't that...)
+(Hah? Bukankah itu...)
 
 @ASU_SEV_B:336 PLY edbf73b4
-"Sakino, what are you doing here?"
+"Sakino, sedang apa kamu di sini?"
 
 @ASU_SEV_B:337 ASU 58832bf7
-"{V0193}Ah, {Nm}.{W100} {F3}...I was watching the sunset{W30} and thinking."
+"{V0193}Ah, {Nm}.{W100} {F3}...Aku sedang melihat matahari terbenam{W30} sambil berpikir."
 
 @ASU_SEV_B:338.1 - 82b1819d
-{Ti0}- Sometimes you want to be alone／- Is something troubling you?／- Huh? You, Sakino?
+{Ti0}- Kadang kita ingin sendirian／- Apa ada yang mengganggumu?／- Hah? Kamu, Sakino?
 
 @ASU_SEV_B:339 PLY 3a9a13e5
-"Sometimes you want to be alone, right?"
+"Kadang kita ingin sendirian, kan?"
 
 @ASU_SEV_B:340 ASU 661bfd33
-"{V0194}Yeah."
+"{V0194}Iya."
 
 @ASU_SEV_B:341 ASU 3fb5d0d0
-"{Ec}{Nm}, {V0195}there's something I want you to hear."
+"{Ec}{Nm}, {V0195}ada sesuatu yang ingin kusampaikan kepadamu."
 
 @ASU_SEV_B:342 PLY 2de6f849
-"Me?"
+"Aku?"
 
 @ASU_SEV_B:343 ASU be8a4357
-"{V0196}Yeah.{W80} Will you listen?"
+"{V0196}Iya.{W80} Maukah kamu mendengarkanku?"
 
 @ASU_SEV_B:344 PLY f9f275c0
-"Is something troubling you?"
+"Apa ada yang mengganggumu?"
 
 @ASU_SEV_B:345 ASU b5caf60e
-"{V0197}No,{W30} it's not really a worry..."
+"{V0197}Tidak,{W30} bukan benar-benar masalah..."
 
 @ASU_SEV_B:346 ASU 6b11741d
-"{V0198}...Huh? Maybe{W50} it is a worry after all?{W20} Ahaha,{W35} which is it?"
+"{V0198}...Hah? Mungkin{W50} ternyata memang ada yang menggangguku?{W20} Ahaha,{W35} yang mana, ya?"
 
 @ASU_SEV_B:347 PLY 04733997
 "Hahaha."
 
 @ASU_SEV_B:348 ASU c3ae2bf3
-"{V0199}Um,{W95} there's something{W20} I want you to hear, {Nm}.{W35} {F2}Will you listen?"
+"{V0199}Begini,{W95} ada sesuatu{W20} yang ingin kusampaikan kepadamu, {Nm}.{W35} {F2}Maukah kamu mendengarkan?"
 
 @ASU_SEV_B:349 PLY ede5f493
-"Huh? You, Sakino?"
+"Hah? Kamu, Sakino?"
 
 @ASU_SEV_B:350 ASU cc7f5380
-"{V0200}Hey!{W35} Even I{W10} think about things sometimes!"
+"{V0200}Hei!{W35} Aku juga{W10} kadang memikirkan banyak hal!"
 
 @ASU_SEV_B:351 PLY 4b4973e8
-"Haha, I'm kidding. Sorry, sorry."
+"Haha, aku hanya bercanda. Maaf, maaf."
 
 @ASU_SEV_B:352 ASU 0b0d37a7
-"{V0201}{Ec}Geez..."
+"{V0201}{Ec}Aduh..."
 
 @ASU_SEV_B:353 PLY be464baa
-"So, what were you thinking about? Tell me, if you want."
+"Jadi, apa yang kamu pikirkan? Ceritakan kalau kamu mau."
 
 @ASU_SEV_B:354 ASU a4dd610f
-"{V0202}Yeah..."
+"{V0202}Iya..."
 
 @ASU_SEV_B:355 ASU e63d1dd1
-"{V0203}...Lately,{W80} everyone{W30} on the soccer team praises me.{W70} {F3}They say I see the field well,{W45} so my passes{W10} are accurate."
+"{V0203}...Akhir-akhir ini,{W80} semua orang{W30} di tim sepak bola memujiku.{W70} {F3}Katanya aku pandai membaca permainan,{W45} jadi umpanku{W10} akurat."
 
 @ASU_SEV_B:356 PLY 2dd9ec52
-"I see, that's great."
+"Begitu, bagus sekali."
 
 @ASU_SEV_B:357 ASU db674d62
-"{V0204}Yeah."
+"{V0204}Iya."
 
 @ASU_SEV_B:358 ASU ca0dfcb2
-"{V0205}And nobody's stopped the Asuka Turn{W40} one-on-one yet..."
+"{V0205}Dan belum ada yang bisa menghentikan Putaran Asuka{W40} dalam duel satu lawan satu..."
 
 @ASU_SEV_B:359 PLY 8c22a3f6
-"It's so amazing that someone like me can't even follow it."
+"Hebat sekali, aku saja bahkan tidak bisa mengikutinya."
 
 @ASU_SEV_B:360 ASU 6e38bab1
-"{Nm}...{V0206}thanks..."
+"{Nm}...{V0206}terima kasih..."
 
 @ASU_SEV_B:361 ASU bc4e525e
-"{V0207}Hey,{W55} I...{W70} told you about{W10} my dream{W50} for the future, right?"
+"{V0207}Hei,{W55} aku...{W70} pernah bercerita tentang{W10} impianku{W50} di masa depan, kan?"
 
 @ASU_SEV_B:362 PLY 56b0fab5
-"That you want to be a pro soccer player?"
+"Kamu ingin menjadi pemain sepak bola profesional?"
 
 @ASU_SEV_B:363 ASU f59c083c
-"{V0864}Right."
+"{V0864}Benar."
 
 @ASU_SEV_B:364 PLY 17608dcd
-"Yeah, I remember. You'll definitely make it, Sakino."
+"Iya, aku ingat. Kamu pasti bisa, Sakino."
 
 @ASU_SEV_B:365 ASU c744481b
-"{V0865}Thanks."
+"{V0865}Terima kasih."
 
 @ASU_SEV_B:366 ASU 74cb9d7c
-"{V0866}Um...{W60} {F7}actually,{W40} {Ec}{W5}{F9}{Eo}there's more{W10} to that story."
+"{V0866}Hmm...{W60} {F7}sebenarnya,{W40} {Ec}{W5}{F9}{Eo}masih ada lanjutannya{W10} dari cerita itu."
 
 @ASU_SEV_B:367 PLY 535a1c32
-"Huh? More?"
+"Hah? Masih ada?"
 
 @ASU_SEV_B:368 ASU 15214ad0
-"{V0867}Yeah...{W60} It's such a huge dream,{W40} {Ec}I'm too embarrassed{W20} to tell anyone, but..."
+"{V0867}Iya...{W60} Impiannya besar sekali,{W40} {Ec}aku malu menceritakannya{W20} kepada siapa pun, tapi..."
 
 @ASU_SEV_B:369 ASU ae16dba0
-"{V0868}I want {Nm}{W40} to hear it."
+"{V0868}Aku ingin {Nm}{W40} mendengarnya."
 
 @ASU_SEV_B:370 ASU 55e81e0e
-"{V0869}Will you listen?"
+"{V0869}Maukah kamu mendengarkan?"
 
 @ASU_SEV_B:371 ASU 0a34f1a2
-"{V0870}I said I want to be a pro,{W70} but{W50} {E}{C}{W5}{Fe9}{Eo}the league I'm aiming for{W40} isn't in Japan."
+"{V0870}Kataku aku ingin menjadi pemain profesional,{W70} tapi{W50} {E}{C}{W5}{Fe9}{Eo}liga yang kuincar{W40} bukan di Jepang."
 
 @ASU_SEV_B:372 ASU 37b3af76
-"{V0872}Someday...{W60} someday...{W50} it might be an impossible dream,{W65} {Eo}{F8}{m6}but I want to stand on the pitch in Italy's league."
+"{V0872}Suatu hari...{W60} suatu hari nanti...{W50} mungkin ini impian yang mustahil,{W65} {Eo}{F8}{m6}tapi aku ingin bermain di lapangan liga Italia."
 
 @ASU_SEV_B:373 PLY e65ccc9b
-"What?! Italy's league?! Even I know that one. It's the best league in the world, right?"
+"Apa?! Liga Italia?! Bahkan aku tahu liga itu. Itu liga terbaik di dunia, kan?"
 
 @ASU_SEV_B:374 ASU 2fcc9232
-"{V0873}Yeah.{W40} I want to stand on that pitch."
+"{V0873}Iya.{W40} Aku ingin bermain di lapangan itu."
 
 @ASU_SEV_B:375 PLY 8001be83
-"Even though you're a girl?"
+"Walaupun kamu perempuan?"
 
 @ASU_SEV_B:376 ASU cffb83f6
-"{V0874}Right,{W65} even though I'm a girl."
+"{V0874}Benar,{W65} walaupun aku perempuan."
 
 @ASU_SEV_B:377 PLY bd9c58ef
-"Ah... sorry, that's not what I meant..."
+"Ah... maaf, bukan itu maksudku..."
 
 @ASU_SEV_B:378 ASU 2a2da4b6
-"{V0875}Hehe,{W30} you don't have to say it. I know."
+"{V0875}Hehe,{W30} kamu tidak perlu mengatakannya. Aku tahu."
 
 @ASU_SEV_B:379 ASU 8a354ea9
-"{V0876}...Do you think it's{W10} stupid?"
+"{V0876}...Menurutmu itu{W10} bodoh?"
 
 @ASU_SEV_B:380 PLY d2e9ccc4
-"...No, I don't. But..."
+"...Tidak, menurutku tidak. Tapi..."
 
 @ASU_SEV_B:381 ASU 8a533279
-"{V0877}But?"
+"{V0877}Tapi?"
 
 @ASU_SEV_B:382 PLY 5acf7b51
-"You'll have to work much, much harder than now."
+"Kamu harus berusaha jauh lebih keras dari sekarang."
 
 @ASU_SEV_B:383 ASU 7b219718
-"{V0878}Yeah!{W30} {Eo}I'll do my best!"
+"{V0878}Iya!{W30} {Eo}Aku akan berusaha sebaik mungkin!"
 
 @ASU_SEV_B:384 ASU 743ca58a
-"{V0879}...Will you keep{W50} {Ec}{W5}{F9}{Eo}watching over me{W65} from now on, too?"
+"{V0879}...Maukah kamu terus{W50} {Ec}{W5}{F9}{Eo}menjagaku{W65} mulai sekarang juga?"
 
 @ASU_SEV_B:385 ASU f2bf1ea6
-"{V0880}No matter what happens?"
+"{V0880}Apa pun yang terjadi?"
 
 @ASU_SEV_B:386 PLY 2069dbbf
 "Remember? I said I'm Player Sakino's number one fan."
