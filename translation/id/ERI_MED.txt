@@ -1,0 +1,197 @@
+# ERI_MED -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_MED:41 ERI 374b595b
+"{V1455}Sudah beberapa lama, {Eh}topiknya{W2} itu-itu saja{W6} terus."
+
+@ERI_MED:44 PLY f125d3df
+"I-iya. Maaf."
+
+@ERI_MED:45 ERI 116e13b6
+"{V1457}{Nm}, ceritamu{W4} semua {Eo}seru{W3}."
+
+@ERI_MED:47 ERI 4b147b46
+"{V1458}{Nm}, ceritamu{W6} semuanya terasa{W3} enak."
+
+@ERI_MED:48 ERI 08f750d0
+"{V1459}Kamu tahu beberapa cerita{W6} yang cukup seru{W6}, kan?{Ec}"
+
+@ERI_MED:49 ERI dfc68092
+"{V1460}Kamu tahu beberapa cerita{W6} yang bagus{W6} {Eo}untuk diceritakan, kan."
+
+@ERI_MED:50 ERI f488d44d
+"{V1469}{Nm}..., kita ngobrol{W3} sedikit lagi{W5}, mau?"
+
+@ERI_MED:51 PLY ce26e0aa
+"Kedengaran bagus, ayo."
+
+@ERI_MED:52 SYS abf93941
+{Ti0}　　　　　　　　　　　　.{W15}／　　　　　　　　　　　　.{W15}／　　　　　　　　　　　　.　　　　　　　　　
+
+@ERI_MED:53 SYS a1c6df68
+Dan begitulah, kami berdua menghabiskan waktu yang menyenangkan bersama.
+
+@ERI_MED:56 ERI cc6c8398
+"{V1461}{Nm}, kamu nggak akan mengatakan apa pun yang berharga, kan?"
+
+@ERI_MED:57 PLY 9966d0bf
+"Hah? B-begitu? Dari mana kamu tahu?"
+
+@ERI_MED:58 ERI c3d86f78
+"{V1462}Bisa kutebak dari suasananya.{Eh}"
+
+@ERI_MED:59 ERI e30d16dd
+"{V1463}Kusukamu memikirkan topik yang lebih cocok untukku.{Ec}"
+
+@ERI_MED:60 PLY eb4f502b
+(Baiklah! Saatnya ganti topik dan pikirkan yang lain!)
+
+@ERI_MED:61 ERI 68b3db4c
+"{V1464}{Nm}, {Eh}mau cium?"
+
+@ERI_MED:62 PLY c0e712d5
+"E-eh?! T-tiba-tiba bilang apa itu?!"
+
+@ERI_MED:63 ERI 38b60dc7
+"{V1465}Fufu, aku bercanda.{Ec}"
+
+@ERI_MED:64 PLY 6c6b1e77
+"I-iya..."
+
+@ERI_MED:65 PLY 8268d37b
+(Bersama Futami, nggak pernah terdengar seperti bercanda...)
+
+@ERI_MED:66 PLY 5d891df5
+(Yah, sekarang aku nggak tahu mau bahas apa.)
+
+@ERI_MED:67 ERI 5522b360
+"{V1466}Menatap......"
+
+@ERI_MED:68 PLY 0a48d01e
+"K-kenapa? Kenapa menatapku tiba-tiba?"
+
+@ERI_MED:69 ERI 39fff4c9
+"{V1467}Fufu, {Eh}bukan apa-apa."
+
+@ERI_MED:70 PLY b5ff89ff
+"Bukan apa-apa katanya... Sekarang jadi penasaran."
+
+@ERI_MED:71 ERI 8fe40f37
+"{V1468}Hehe..."
+
+@ERI_MED:72 PLY e145471d
+(Tawa itu kenapa... seperti sedang merencanakan sesuatu...)
+
+@ERI_MED:73 PLY bebf2eeb
+(Ah... tadi mau bahas apa? Ugh... hilang jelek.)
+
+@ERI_MED:74 ERI 1dbe551b
+"{Nm},{W15} {V2319}{W10}aku permisi sekarang."
+
+@ERI_MED:75 PLY d9393b35
+"Hah? B-begitu?"
+
+@ERI_MED:76 ERI 7f4afa29
+"{V2320}{W10}Percakapan seperti ini,{W33} pemborosan{W3} waktu."
+
+@ERI_MED:77 PLY 1f144e40
+(Ah... dia sudah pergi. Percakapannya memang nggak jalan...)
+
+@ERI_MED:80 ERI 40e2597d
+"{V2321}{W10}{E}Ugh...{E}"
+
+@ERI_MED:81 PLY c0bdaccc
+"Ada apa?"
+
+@ERI_MED:83 ERI d0ac73f1
+"{V2322}{W10}Sejak{W5} tadi{W60} kamu hanya{W5} membicarakan hal{W8} aneh,{W60} {Eo}dan aku nggak akan menoleransinya!"
+
+@ERI_MED:84 PLY 8eb25093
+"Ah... Futami..."
+
+@ERI_MED:85 PLY 3d796206
+(Dia pergi... Kuberbicara terlalu banyak hal memalukan, ya?)
+
+@ERI_MED:86 ERI ee480ddf
+"{V2323}{W5}Ah,{W45} waktunya sudah{W3} tiba.{W55} Itu seru,{W10} {Nm}."
+
+@ERI_MED:87 PLY 472ecf34
+"Iya? Syukurlah."
+
+@ERI_MED:88 ERI b635f3b1
+"{V2324}{W10}Sampai jumpa."
+
+@ERI_MED:89 ERI e5673115
+"{V2325}{W5}Sampai jumpa."
+
+@ERI_MED:90 PLY e03a6130
+"Iya, sampai jumpa."
+
+@ERI_MED:92 ERI f886b9ec
+"{V2326}{W5}Ah,{W40} yah,{W30} aku sebaiknya jalan."
+
+@ERI_MED:93 PLY 62336c0f
+"Hah? Sudah?"
+
+@ERI_MED:94 ERI aba2879a
+"{V2327}{W5}Itu seru,{W15} {Eo}{Nm}."
+
+@ERI_MED:95 PLY b627f6d6
+"Oke, bagus."
+
+@ERI_MED:97 ERI cec03519
+"{V2328}{W10}Sampai jumpa."
+
+@ERI_MED:98 ERI efe18f8d
+"{V2329}{W10}Sampai jumpa."
+
+@ERI_MED:99 ERI eccfc390
+"{V2330}{W8}Waktunya sudah{W3} tiba.{Ec}"
+
+@ERI_MED:100 PLY 876a2929
+"Begitu..."
+
+@ERI_MED:101 ERI 467b61c1
+"{V2331}{W5}Sampai jumpa."
+
+@ERI_MED:102 ERI 902b0eb6
+"{V2332}{W5}Sampai jumpa."
+
+@ERI_MED:103 ERI 29de80c8
+"{V2333}{W5}Aku permisi sekarang."
+
+@ERI_MED:104 ERI 65d6992a
+"{V2334}{W5}Sampai jumpa."
+
+@ERI_MED:105 ERI 5ae00d7c
+"{V2335}{W5}Sampai jumpa."
+
+@ERI_MED:106 PLY d587063b
+"Maaf, Futami. Aku harus jalan..."
+
+@ERI_MED:107 ERI 84bc197c
+"{V2336}{W5}Eh?{W30}{F6} Begitu ya?"
+
+@ERI_MED:108 ERI 0087b412
+"{V2337}{W5}...{W45}Sayang{W3} sekali{W3}.{Ec}"
+
+@ERI_MED:109 PLY a002148c
+"Maaf. Kita lanjutkan percakapannya lain waktu."
+
+@ERI_MED:110 ERI a17084ed
+"{V2338}{W5}Iya."
+
+@ERI_MED:111 PLY 9ed9249c
+"Sampai jumpa, ya, Futami."
+
+@ERI_MED:112 ERI 8751e76f
+"{V2339}{W5}Iya."
+
+@ERI_MED:113 ERI 12ae2ee8
+"{V2340}{W5}Iya,{W30} sampai jumpa."
+
+@ERI_MED:114 ERI ed01d6af
+"{V2341}{W5}Begitu,{W30} dah.{Ec}"
+
+@ERI_MED:115 ERI 7a23a1cb
+"{V2342}{W5}Begitu,{W40} sampai jumpa.{Ec}"
