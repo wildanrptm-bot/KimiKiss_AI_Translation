@@ -1,4 +1,4 @@
-# ASU_SEV_B -- Indonesian (in progress: entries 1-100 of 307).
+# ASU_SEV_B -- Indonesian (in progress: entries 1-200 of 307).
 # Format: docs/translation-format.md
 
 @ASU_SEV_B:42 AKI 9a019e20
@@ -302,10 +302,10 @@
 "Tidak, aku datang lain kali saja."
 
 @ASU_SEV_B:174 TOM aee450b7
-"{V0044}Really?{W40} Well, see you, {Nm}."
+"{V0044}Benarkah?{W40} Kalau begitu, sampai jumpa, {Nm}."
 
 @ASU_SEV_B:175 PLY 5234ac07
-"Yes, excuse me."
+"Iya, permisi."
 
 @ASU_SEV_B:178 ASU 70df8348
 "{V0126}{Nm}..."
@@ -314,163 +314,163 @@
 "Ah, Sakino."
 
 @ASU_SEV_B:180 ASU e6131e27
-"{V0127}{Nm}...{W90} No,{W90} Mr. {Nm},{W15} help me..."
+"{V0127}{Nm}... {W90}bukan{W90}, Pak {Nm},{W15} tolong aku..."
 
 @ASU_SEV_B:181 PLY 2baf4599
-"Huh? W-what's wrong?!"
+"Hah? A-ada apa?!"
 
 @ASU_SEV_B:182 ASU c3f121f5
-"{V0128}It's just...{W80} my quiz results after summer vacation{W10} were{W10} {Ec}a disaster..."
+"{V0128}Begini... nilai{W80} kuisku setelah liburan musim panas{W10} sangat{W10}{Ec} buruk..."
 
 @ASU_SEV_B:183 ASU 3467d3ed
-"{V0129}There's going to be another quiz,{W55}{Ec}{W5}{Fe6}{Eo} and depending on the result,{W30} the coach says he'll ban me from club activities..."
+"{V0129}Sebentar lagi ada kuis lagi, dan{W55}{Ec}{W5}{Fe6}{Eo} pelatih bilang kalau hasilnya{W30} buruk, aku dilarang ikut kegiatan klub..."
 
 @ASU_SEV_B:184 PLY ce300a05
-"...I see, that's rough."
+"...Begitu, berat juga."
 
 @ASU_SEV_B:185 ASU da57523c
-"{V0130}Yeah."
+"{V0130}Iya."
 
 @ASU_SEV_B:186 ASU 191f933b
-"{V0131}I was{W90} never good at{W10} studying{W5} to begin with,{W75} {Fe8}and I exercise a lot,{W60} {Fe6}so when I get home{W20} {Eh}I get sleepy right away..."
+"{V0131}Dari awal{W90} aku memang {W10}tidak pandai{W5} belajar, dan {W75}aku{Fe8} banyak berolahraga. {W60}Jadi{Fe6} begitu sampai rumah{W20}{Eh}, aku langsung mengantuk..."
 
 @ASU_SEV_B:187 ASU 1d97219b
-"{V0132}I just{W20} can't{W3} study at all..."
+"{V0132}Aku benar{W20}-benar {W3}tidak bisa belajar..."
 
 @ASU_SEV_B:188 PLY 876a2929
-"I see..."
+"Begitu..."
 
 @ASU_SEV_B:189 ASU 2434dd15
-"{Nm}{V0133} Sensei,{W50} is there{W5} any good{W3} way?"
+"{Nm}{V0133} Sensei, adakah cara{W50} yang{W5} bagus{W3}?"
 
 @ASU_SEV_B:190 PLY 0d80b9d5
 "......"
 
 @ASU_SEV_B:191 PLY 1c20128c
-"Sakino, why not take a break from the club for a while?"
+"Sakino, bagaimana kalau berhenti dulu dari kegiatan klub?"
 
 @ASU_SEV_B:192 ASU a0540abf
-"{V0134}What?!"
+"{V0134}Apa?!"
 
 @ASU_SEV_B:193 PLY af44a5aa
-"Skip practice, study, and catch up all at once. That'd be better."
+"Lewati latihan, belajar, lalu mengejar ketertinggalan sekaligus. Itu lebih baik."
 
 @ASU_SEV_B:194 PLY 61552626
-"Otherwise you'll end up half-doing both, won't you?"
+"Kalau tidak, kamu malah setengah-setengah melakukan keduanya, kan?"
 
 @ASU_SEV_B:196 ASU 276cdd26
-"{V0135}That's...{W20} maybe true, but...{W60}{Ec} taking a break{W10} from the club..."
+"{V0135}Itu... mungkin{W20} benar, tapi{W60}{Ec}... berhenti dulu{W10} dari klub..."
 
 @ASU_SEV_B:197 PLY c394f513
-"I only mean until the quiz. Then you can work hard at the club again, right?"
+"Maksudku hanya sampai kuisnya selesai. Setelah itu kamu bisa kembali berusaha keras di klub, kan?"
 
 @ASU_SEV_B:198 ASU e1af7200
 "{V0136}......"
 
 @ASU_SEV_B:199 PLY 0eaf45d0
-"I think it beats getting banned..."
+"Kurasa itu lebih baik daripada dilarang ikut klub..."
 
 @ASU_SEV_B:200 ASU 028f6e62
-"{V0137}Y-{W50}yeah..."
+"{V0137}I-{W50}iya..."
 
 @ASU_SEV_B:202 ASU ff24f271
-"{V0138}Will you, Sensei..."
+"{V0138}Sensei..."
 
 @ASU_SEV_B:204 ASU 8dc2b4bb
-"{Nm}{V0139} Sensei, will you{W25} {Eh}help me too?"
+"{Nm}{V0139} Sensei, bisakah kamu membantuku{W25}{Eh} juga?"
 
 @ASU_SEV_B:205 PLY 21e4acd1
-"What?!"
+"Apa?!"
 
 @ASU_SEV_B:206.1 - bb976325
-{Ti0}- Of course!／- Maybe ask someone smarter...／- ...You should do it on your own
+{Ti0}- Tentu saja!／- Mungkin minta bantuan orang yang lebih pintar...／- ...Sebaiknya kamu kerjakan sendiri
 
 @ASU_SEV_B:207 PLY 0ab3d007
-"Of course!"
+"Tentu saja!"
 
 @ASU_SEV_B:208 PLY a974969d
-"It was my idea, and since you call me Sensei, I have to live up to it."
+"Ini usulku, dan karena kamu memanggilku Sensei, aku harus bertanggung jawab."
 
 @ASU_SEV_B:209 ASU 4d6d0723
-"{V0140}Really?{W40} Thank you,{Ec} Mr. {Nm}!"
+"{V0140}Benarkah?{W40} Terima kasih{Ec}, Pak {Nm}!"
 
 @ASU_SEV_B:210 PLY 77a1d143
-"Maybe you should ask someone smarter..."
+"Mungkin kamu sebaiknya meminta bantuan orang yang lebih pintar..."
 
 @ASU_SEV_B:211 ASU 7f5224cf
-"{V0141}No,{W30} I want Mr. {Nm}!"
+"{V0141}Tidak,{W30} aku ingin Pak {Nm}!"
 
 @ASU_SEV_B:212 PLY d9372ba1
-"Why?"
+"Kenapa?"
 
 @ASU_SEV_B:213 ASU 3aa3a8bb
-"{V0142}...Just because."
+"{V0142}...Pokoknya begitu."
 
 @ASU_SEV_B:214 PLY 595d7cf2
-"Just because?"
+"Pokoknya begitu?"
 
 @ASU_SEV_B:215 ASU 7d3f68b2
-"{V0143}Yeah...{W30} just because..."
+"{V0143}Iya... pokoknya{W30} begitu..."
 
 @ASU_SEV_B:216 PLY 6c6b1e77
-"R-right..."
+"B-begitu..."
 
 @ASU_SEV_B:217 PLY d0b61489
-"...Okay, I'll give it a try."
+"...Baiklah, akan kucoba."
 
 @ASU_SEV_B:218 ASU 0af66e8e
-"{V0144}Really?!{W40} {Ec}Thanks!"
+"{V0144}Benarkah?!{W40} {Ec}Terima kasih!"
 
 @ASU_SEV_B:219 PLY cde026b0
-"...You should do it on your own."
+"...Kamu harus melakukannya sendiri."
 
 @ASU_SEV_B:220 ASU 3d916cee
-"{V0145}I can't alone...{W80}{Eo} I don't like{W30} studying..."
+"{V0145}Aku tidak bisa sendiri{W80}{Eo}... Aku tidak {W30}suka belajar..."
 
 @ASU_SEV_B:221 ASU 44a82951
-"{V0146}Mr. {Nm},{W15} {Ec}please...!"
+"{V0146}Pak {Nm},{W15} {Ec}kumohon...!"
 
 @ASU_SEV_B:222 PLY 98d86410
 "Sakino..."
 
 @ASU_SEV_B:223 ASU ed209e7a
-"{V0147}Really?!{W20} Thanks!"
+"{V0147}Benarkah?! Terima{W20} kasih!"
 
 @ASU_SEV_B:224 PLY 44601fb2
-"But my grades aren't great either, so can we just study together? More like a study group than me teaching?"
+"Nilai-nilaiku juga tidak bagus, jadi bagaimana kalau kita belajar bersama? Anggap saja kelompok belajar, bukan aku yang mengajarimu."
 
 @ASU_SEV_B:225 ASU c810ae8c
-"{V0148}Yeah!{W30} That's fine!{W20} {F2}Please!"
+"{V0148}Iya! {W30}Tidak masalah!{W20} {F2}Kumohon!"
 
 @ASU_SEV_B:226 PLY 5a7215ba
-"Then let's head to the Library right away."
+"Kalau begitu, ayo segera ke perpustakaan."
 
 @ASU_SEV_B:227 ASU 4d4ccd74
-"{V0149}What?!{W20} Right now?!"
+"{V0149}Apa?! Sekarang{W20} juga?!"
 
 @ASU_SEV_B:228 PLY b81065be
-"Of course."
+"Tentu."
 
 @ASU_SEV_B:229 ASU 034eece3
-"{V0150}But... I{W60} haven't{W20} prepared myself...
+"{V0150}Tapi... aku{W60} belum{W20} siap..."
 
 @ASU_SEV_B:230 SYS 5be04907
-...And so I led a flustered Sakino to the Library, and we studied together.
+...Begitulah aku mengajak Sakino yang kebingungan ke perpustakaan, lalu kami belajar bersama.
 
 @ASU_SEV_B:231 SYS 76a49939
-...Studying can actually be fun with a girl. ...Wait, what am I doing having fun? Good luck, Sakino.
+...Belajar bersama seorang gadis ternyata menyenangkan. ...Tunggu, kenapa aku malah bersenang-senang? Semangat, Sakino.
 
 @ASU_SEV_B:232 SYS 7438ce7c
-Good luck, Sakino.
+Semangat, Sakino.
 
 @ASU_SEV_B:233 PLY 2549dff7
-"Okay then, Sakino, shall we study together today too?"
+"Baiklah, Sakino, hari ini kita belajar bersama lagi?"
 
 @ASU_SEV_B:234 PLY 88b99ba7
-"Huh? Sakino isn't here."
+"Hah? Sakino tidak ada di sini."
 
 @ASU_SEV_B:235 PLY ab57b64e
-"...Don't tell me!"
+"...Jangan-jangan!"
 
 @ASU_SEV_B:236 ASU 29ece9d5
 "{V0151}Ah!"
@@ -479,127 +479,127 @@ Good luck, Sakino.
 "Ah!"
 
 @ASU_SEV_B:238 PLY d8cc5c14
-"I knew it, you're here... Sakino, you can't. You promised to skip club activities..."
+"Kuduga kamu di sini... Sakino, kamu tidak boleh. Kamu berjanji tidak ikut kegiatan klub..."
 
 @ASU_SEV_B:240 ASU 0ec2e365
-"{V0152}S-{W35}sorry.{W70} ...I haven't played in a while,{W30} {Ec}so I wanted to play soccer..."
+"{V0152}M-{W35}maaf. Sudah{W70} lama aku tidak bermain, jadi{W30} {Ec}aku ingin bermain sepak bola..."
 
 @ASU_SEV_B:241 PLY fdd09dc3
-"The quiz is coming up soon, so you have to hang in there now..."
+"Kuisnya sebentar lagi, jadi kamu harus bertahan dulu..."
 
 @ASU_SEV_B:242 ASU fedf608a
-"{V0153}Yeah...{W20} I know.{W40} But..."
+"{V0153}Iya... aku{W20} tahu.{W40} Tapi..."
 
 @ASU_SEV_B:243 PLY 32a7410e
-"Besides, breaking your promise to me..."
+"Lagi pula, kamu melanggar janjimu kepadaku..."
 
 @ASU_SEV_B:244 ASU f7a9b9ef
-"{V0154}Sorry..."
+"{V0154}Maaf..."
 
 @ASU_SEV_B:245 ASU 207241d4
-"{V0155}I went to tell you{W10} I really wanted to play soccer today,{W45} {Fe8}{Eo}but I couldn't{W10} see {Nm}{W10}anywhere..."
+"{V0155}Aku ingin memberitahumu bahwa{W10} hari ini aku benar-benar ingin bermain sepak bola{W45},{Fe8}{Eo} tapi aku tidak menemukanmu{W10}{Nm}{W10} di mana pun..."
 
 @ASU_SEV_B:246 PLY 7f5b46a2
-"I see... Maybe we just missed each other."
+"Begitu... mungkin kita memang tidak bertemu."
 
 @ASU_SEV_B:247 ASU f84e8b9d
-"{V0156}Yeah..."
+"{V0156}Iya..."
 
 @ASU_SEV_B:248 PLY 7911fbcd
-"...What do you want to do? Just play soccer today? Or... study?"
+"...Kamu mau bagaimana? Hari ini bermain sepak bola saja? Atau... belajar?"
 
 @ASU_SEV_B:249 ASU de53e2ca
 "{V0157}......"
 
 @ASU_SEV_B:250 ASU 87999093
-"{V0158}...Sorry."
+"{V0158}...Maaf."
 
 @ASU_SEV_B:251 PLY 233aa4d8
-"...I see."
+"...Begitu."
 
 @ASU_SEV_B:252 ASU 98bdec93
-"{V0159}Ah! That's not what I meant!{W60} I'm sorry...{W40} for making you{W5} worry."
+"{V0159}Ah! Bukan itu maksudku! Maaf{W60}... sudah{W40} membuatmu khawatir{W5}."
 
 @ASU_SEV_B:253 ASU 27183fb7
-"{V0160}I'll{W15} go change.{W35} I'll study with{W5} Mr. {Nm}!"
+"{V0160}Aku akan{W15} ganti baju.{W35} Aku akan belajar dengan{W5} Pak{Nm} !"
 
 @ASU_SEV_B:254 PLY c9918b04
-"Really?"
+"Benarkah?"
 
 @ASU_SEV_B:255 ASU 512c1f97
-"{V0161}{Ec}Yeah.{W80} {Eo}It's not that I hate studying together."
+"{V0161}{Ec}Iya. Bukan{W80}{Eo} berarti aku tidak suka belajar bersama."
 
 @ASU_SEV_B:256 ASU 3b5ca728
-"{V0162}No...{W60} if anything,{W60} I{W5} enjoy studying together."
+"{V0162}Tidak{W60}... malah, aku{W60}{W5} senang belajar bersama."
 
 @ASU_SEV_B:257 PLY 86ab5394
-"I feel the same way."
+"Aku juga merasa begitu."
 
 @ASU_SEV_B:258 PLY 86311dca
-"...Thanks to that, my grades might go up a little on the next midterms."
+"...Berkat itu, mungkin nilaiku sedikit meningkat saat ujian tengah semester nanti."
 
 @ASU_SEV_B:259 ASU f110c44a
-"{V0163}Hehe,{W75} {Eo}I hope both of us improve."
+"{V0163}Hehe, {W75}semoga{Eo} nilai kita berdua membaik."
 
 @ASU_SEV_B:260 ASU 62af5bb8
-"{V0164}Well,{W10} go ahead to the Library.{W20} I'll change and come right over."
+"{V0164}Kalau {W10}begitu, pergilah dulu ke perpustakaan{W20}. Aku akan ganti baju lalu menyusul."
 
 @ASU_SEV_B:261 PLY 648df0a2
-"Got it. See you later, then."
+"Mengerti. Sampai nanti."
 
 @ASU_SEV_B:262 ASU 0b509f8c
-"{V0165}Okay!"
+"{V0165}Oke!"
 
 @ASU_SEV_B:263 SYS 70045d86
-...And so we met up in the Library and studied together.
+...Begitulah kami bertemu di perpustakaan dan belajar bersama.
 
 @ASU_SEV_B:264 SYS 6f7a7f32
-With this much studying, there will surely be good results...
+Dengan belajar sebanyak ini, hasilnya pasti bagus...
 
 @ASU_SEV_B:265 PLY 55d5972d
-(Ah... come to think of it, Sakino's quiz was today at lunch break, wasn't it...)
+(Ah... kalau dipikir-pikir, kuis Sakino tadi saat istirahat makan siang, kan...)
 
 @ASU_SEV_B:266 PLY 6056b029
-(I wonder how it went... She studied so hard, so I think she'll be fine...)
+(Bagaimana hasilnya, ya... Dia sudah belajar keras, jadi seharusnya baik-baik saja...)
 
 @ASU_SEV_B:267 ASU 7aaf27e4
-"{V0166}Sen{W5}sei!{W25} Sensei~!"
+"{V0166}Sensei{W5}!{W25} Sensei~!"
 
 @ASU_SEV_B:271 ASU e791c136
-"{V0167}Listen, listen!{W10} {Eo}My quiz results are in!"
+"{V0167}Dengar, dengar! {W10}Nilai{Eo} kuisku sudah keluar!"
 
 @ASU_SEV_B:272 PLY 1beee9df
-"H-how did it go?"
+"B-bagaimana hasilnya?"
 
 @ASU_SEV_B:273 ASU ac365c0b
-"{V0168}Hehe! {W50}{Eo}Perfect!{W55} The coach{W30} said I studied well!"
+"{V0168}Hehe! Sempurna{W50}{Eo}! Pelatih{W55} bilang aku{W30} sudah belajar dengan baik!"
 
 @ASU_SEV_B:274 PLY 5ded9fb7
-"Great! I'm glad!"
+"Bagus! Syukurlah!"
 
 @ASU_SEV_B:275 ASU 36aeb308
-"{V0169}Yeah! {W20}{Ec}Yaaay!{W40} {Eo}If you try,{W25} you{W5} can do it!"
+"{V0169}Iya! Hore{W20}{Ec}! Kalau{W40}{Eo} berusaha{W25}, {W5}pasti bisa!"
 
 @ASU_SEV_B:276 PLY 77186e18
-(Sakino is so happy. Somehow I'm as happy as if it were me...)
+(Sakino bahagia sekali. Entah kenapa aku ikut senang seolah-olah itu hasilku...)
 
 @ASU_SEV_B:277 ASU 1b8af14d
-"{V0170}Now I{W10} don't have to worry{W5} about a club ban,{W25} so I'm{W10} starting{W10} practice again right away!"
+"{V0170}Sekarang{W10} aku tidak perlu khawatir{W5} dilarang ikut{W25} klub{W10}, jadi aku{W10} langsung kembali latihan!"
 
 @ASU_SEV_B:278 PLY 260ff6b6
-"I see. Do your best!"
+"Begitu. Semangat!"
 
 @ASU_SEV_B:279 ASU 8032bd4e
-"{V0171}Yeah! {W50}Mr. {Nm},{W40} {Ec}thank you so much!"
+"{V0171}Iya! Pak {W50} {Nm},{W40} {Ec}terima kasih banyak!"
 
 @ASU_SEV_B:280 PLY b1aaddb2
-"It's because you worked hard, Sakino."
+"Itu karena kamu berusaha keras, Sakino."
 
 @ASU_SEV_B:281 ASU c05dcd38
-"{V0172}No,{W45} {F3}it's because Mr. {Nm}{W40} taught me so patiently.{W60} {B80}{Ec}{W5}{Fe6}{Eo}I'm really grateful."
+"{V0172}Tidak{W45}{F3}, itu karena Pak  mengajariku{Nm}{W40} dengan sabar. Aku{W60} sungguh{B80}{Ec}{W5}{Fe6}{Eo} berterima kasih."
 
 @ASU_SEV_B:282 ASU 137fab36
-"{V0173}Well,{W20} I'm off to club activities."
+"{V0173}Baiklah{W20}, aku pergi ke kegiatan klub."
 
 @ASU_SEV_B:285 ASU 7b117637
 "{V0174}See ya!"
