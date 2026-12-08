@@ -1,0 +1,92 @@
+# ERI_GKE -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_GKE:25 SYS 1b192009
+Lawan karakter yang sama?! Nggak mungkin!
+
+@ERI_GKE:53 PLY 74b7bdc5
+"Oh, Futami, mau ke gerbang sekolah?"
+
+@ERI_GKE:54 ERI 3e884bd4
+"{V0630}{W12}Iya."
+
+@ERI_GKE:56 PLY e3d28766
+"Begitu. Pas banget, ya."
+
+@ERI_GKE:57 PLY bd541034
+"Futami, maaf, bikin nunggu?"
+
+@ERI_GKE:58 ERI 821ed892
+"{V0632}{W8}Nggak juga..."
+
+@ERI_GKE:59 PLY c51d6bad
+"Begitu. Syukurlah."
+
+@ERI_GKE:61 PLY 98280538
+"Kalau begitu, pulang yuk?"
+
+@ERI_GKE:64 ERI 706a6ae6
+"{V0631}{W12}Betul..."
+
+@ERI_GKE:65 ERI 70d59a94
+"{V0633}{W8}Iya."
+
+@ERI_GKE:68 ERI 0ec16aed
+"{V0634}{W12}Iya,{W18} betul."
+
+@ERI_GKE:70 ERI 9ebe657a
+"{V0636}{W15}Nggak juga,{W63} aku barusan datang."
+
+@ERI_GKE:72 ERI c49e7c6a
+"{V0635}{W15}Betul..."
+
+@ERI_GKE:74 ERI d31f9023
+"{V0637}{W12}Iya."
+
+@ERI_GKE:75 ERI e445065b
+"{V0638}{W12}Iya, betul.{W24} Kebetulan{W3} sekali{W4}."
+
+@ERI_GKE:76 PLY 1b758669
+"Hahaha, iya juga ya."
+
+@ERI_GKE:77 ERI 08eb867b
+"{V0640}{W12}Oh,{W15} {Nm}.{W30} Tidak{W3} apa-apa.{W33} Aku{W3} barusan{W1} datang."
+
+@ERI_GKE:79 ERI f890d83f
+"{V0639}{W12}Iya."
+
+@ERI_GKE:80 ERI 1c1db515
+"{V0641}{W12}Iya."
+
+@ERI_GKE:82 ERI e4104f9d
+"{V0642}{W12}Oh,{W60} {Nm}.{W30} Mau ke gerbang{W3}{W3} sekolah?"
+
+@ERI_GKE:83 PLY 117943ea
+"Oh, Futami, iya. Kebetulan sekali."
+
+@ERI_GKE:85 ERI 67f78c28
+"{V0643}{W12}{F2}{Ec}Fufu,{W36} {Eo}memangnya."
+
+@ERI_GKE:86 ERI f3541d06
+"{V0645}{W8}Oh, {Nm}"
+
+@ERI_GKE:87 ERI 1d15d2b7
+"{V0646}{W12}Tidak{W3} apa-apa.{W30} Aku{W4} barusan datang."
+
+@ERI_GKE:88 ERI 6f5c5a53
+"{V0644}{W8}{Ec}Iya."
+
+@ERI_GKE:89 ERI a1d4788c
+"{V0647}{W12}{Ec}Iya."
+
+@ERI_GKE:93 ERI 303d05b9
+"{V0654}{W8}Ada yang salah?"
+
+@ERI_GKE:94 PLY c51f6ca1
+"Ah, bukan... B-bukan apa-apa."
+
+@ERI_GKE:95 PLY 3850afdd
+"Ayo, kita jalan!"
+
+@ERI_GKE:96 ERI 9c678d10
+"{V0655}{W8}{Ec}Iya."
