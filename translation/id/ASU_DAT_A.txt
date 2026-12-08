@@ -143,12 +143,15 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 "{V0840}Hah?!"
 
 @ASU_DAT_A:117 ASU c94434d8
-"{V0841}I-{W40}itu nggak...{W30} Makhluk seperti aku..."
+"{V0841}I-{W40}itu nggak...{W30} Orang sepertiku nggak mungkin..."
 
 @ASU_DAT_A:118 PLY 26a8276d
 "...Nggak, kuduga itu beneran bagus. ...Iya."
 
-@ASU_DATA_A:120 PLY 3b980227
+@ASU_DAT_A:119 ASU 01df39f7
+"{V0842}B-{W33}beneran?{W45} {F9}Makasih..."
+
+@ASU_DAT_A:120 PLY 3b980227
 "Omong-omong, kamu sudah daftar voli pantai belum?"
 
 @ASU_DAT_A:121 ASU 42c645c5
@@ -221,7 +224,7 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 "Iya..."
 
 @ASU_DAT_A:147 ASU 3f55a87e
-"{V0861}Musim panas ini,{W55} aku latihan di sini{W5} selalu{W3} banget."
+"{V0861}Musim panas ini,{W55} aku latihan di sini{W5} terus{W3}."
 
 @ASU_DAT_A:148 ASU 20b4b5e5
 "{V0862}Makasih udah nemenin, {Nm}."
@@ -269,10 +272,10 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 "Hah?"
 
 @ASU_DAT_A:164 ASU 37b3af76
-"{V0872}Someday...{W60} someday...{W50} it may be a dream that can't come true,{W65} {Eo}{F8}{m6}tapi aku ingin berdiri di lapangan di liga Italia."
+"{V0872}Someday...{W60} someday...{W50} mungkin itu mimpi yang tak bisa terwujud,{W65} {Eo}{F8}{m6}tapi aku ingin berdiri di lapangan liga Italia."
 
-@ASU_DAT_A:164 PLY e65ccc9b
-"Eeh?! Liga Italia?! Bahkan aku tahu itu. Liga terbaik di dunia, kan?"
+@ASU_DAT_A:165 PLY e65ccc9b
+"Eeh?! Liga Italia?! Aku saja tahu itu. Liga terbaik di dunia, kan?"
 
 @ASU_DAT_A:166 ASU 2fcc9232
 "{V0873}Iya.{W40} Aku ingin berdiri di lapangan itu."
@@ -289,10 +292,8 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 @ASU_DAT_A:170 ASU 2a2da4b6
 "{V0875}Hehe,{W30} kamu nggak perlu bilang, aku tahu."
 
-@ASU_datA:171 ASU 8a354ea9
-"...Kamu pikir itu konyol?"
-
-{V0876}
+@ASU_DAT_A:171 ASU 8a354ea9
+"{V0876}...Kamu{W10} pikir itu konyol?"
 
 @ASU_DAT_A:172 PLY d2e9ccc4
 "...Nggak. Tapi..."
@@ -307,7 +308,7 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 "{V0878}Iya!{W30} Aku akan berusaha!"
 
 @ASU_DAT_A:176 ASU f8303b0b
-"{V0879}...Aku,{W55} dari sekarang juga...{W65} mau kamu terus mengawasiku?"
+"{V0879}...Aku,{W55} mulai sekarang juga...{W65} mau kamu terus menontonku?"
 
 @ASU_DAT_A:177 PLY f57edbd8
 "Tentu!"
@@ -328,12 +329,7 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 "{V0882}Aku,{W120} kalau kamu di sisiku, {Nm},{W30} {Ec}nggak peduli seberapa susah operannya,{W50} {Eo}atau seberapa besar tekanan tembakannya..."
 
 @ASU_DAT_A:183 ASU 520d1218
-"Aku merasa bisa menaklukkannya."
-
-{V0883}
-
-@ASU_DAT_A:183 PLY e65ccc9b
-(Huh?! Liga Italia?! Bahkan aku tahu itu.)
+"{V0883}Aku merasa bisa menaklukkannya."
 
 @ASU_DAT_A:184 ASU ea3bb05b
 "{V0884}Karena sudah mendengarkan{W5} mimpiku,{W50} {F2}{Ec}{B6}makasih..."
@@ -342,7 +338,7 @@ Ah... selamat tinggal, perjalanan ke Okinawa...
 ...Dan begitulah, hari itu kuhabiskan bersama Sakino.
 
 @ASU_DAT_A:187 PLY ba518efe
-(Liga Italia... Mimpi yang sangat besar sekali.)
+(Liga Italia... Mimpi yang besar sekali.)
 
 @ASU_DAT_A:188 PLY 370754ce
 (Apa yang bisa kulakukan untuk Sakino...? Apa ya...?)
