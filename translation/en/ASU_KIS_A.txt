@@ -593,7 +593,7 @@
 "Tidak, tidak apa-apa... Yang kulakukan cuma hal kecil, jadi kamu tidak perlu bilang apa-apa..."
 
 @ASU_KIS_A:272 ASU 3641c1c8
-"{V0310}{W12}Tidak{W2}...{W2}.{W42} {Eo}Aku ingin bilang kepada semua orang{W40} bahwa Putaran Asuka lahir{W6} dari{W6} aku dan {Nm},{W28} {Fe2}kami{W3} berdua{W5} bekerja{W6} bersama,{W35} terus{W5}
+"{V0310}{W12}Tidak{W2}...{W2}.{W42} {Eo}Aku ingin bilang kepada semua orang{W40} bahwa Putaran Asuka lahir{W6} dari{W6} aku dan {Nm},{W28} {Fe2}kami{W3} berdua{W5} bekerja{W6} bersama-sama,{W35} {W5}
 
 @ASU_KIS_A:273 PLY 72c54e75
 "Tidak, aku senang."
