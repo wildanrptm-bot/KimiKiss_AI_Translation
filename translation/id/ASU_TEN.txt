@@ -1,0 +1,65 @@
+# ASU_TEN -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_TEN:37 ASU eb4c308a
+"{Nm}! {V0003}{Ec}Pagiku!"
+
+@ASU_TEN:39 PLY 2bffe542
+"Selamat pagi, Sakino."
+
+@ASU_TEN:42 PLY daa6e99c
+"Oh, selamat pagi, Sakino."
+
+@ASU_TEN:43 ASU 236db5ea
+"{V0004}Oh, {F3}pagi, {Nm}!"
+
+@ASU_TEN:45 ASU 2c0ee6c2
+"{V0005}Ayo semangat lagi hari ini!"
+
+@ASU_TEN:48 ASU de6e6f04
+"{V0006}Dah!"
+
+@ASU_TEN:50 ASU b6c1b329
+"{V0007}Oh, {Nm}! {F3}Pagi!"
+
+@ASU_TEN:51 PLY 36a89d32
+"Selamat pagi, Sakino."
+
+@ASU_TEN:53 ASU 5736976d
+"{V0008}Mmm,{W10}{W50} {F2}hari ini langitnya cerah juga!{Ec}"
+
+@ASU_TEN:54 PLY 851b6dc4
+"Iya, iya."
+
+@ASU_TEN:55 ASU 22dc1a2c
+"{Nm}, {V0009}pagi!"
+
+@ASU_TEN:57 ASU 5f434c51
+"{V0010}Oh,{W1} ayo{W1} dong,{W30}{W2} muka{W2} ngantuk{W1} begitu{W2} pagi-pagi.{W50} {F2}Ayo!{W10} Semangatkan dirimu{Ti0}!"
+
+@ASU_TEN:58 PLY 1b758669
+"Hahaha, kamu benar."
+
+@ASU_TEN:59 ASU a8e70929
+"{V0011}Dah!"
+
+@ASU_TEN:60 ASU c65aa84b
+"{Nm}, {V0012}pagi!"
+
+@ASU_TEN:61 PLY 9b5bacff
+"Oh, selamat pagi, Sakino!"
+
+@ASU_TEN:63 ASU fca1691f
+"{V0013}Sampai nanti!"
+
+@ASU_TEN:64 PLY 537cd13c
+"Ah... dia sudah pergi..."
+
+@ASU_TEN:65 ASU 4f1df5c9
+"{V0014}Oh, {Nm},{W10} selamat pagi."
+
+@ASU_TEN:66 ASU 5bbfc90d
+"{V0015}Semoga hari ini...{W30} jadi hari yang baik lagi."
+
+@ASU_TEN:67 ASU 8dc80203
+"{V0016}W-wah, sampai jumpa."
