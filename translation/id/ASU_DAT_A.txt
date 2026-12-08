@@ -1,0 +1,351 @@
+# ASU_DAT_A -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_DAT_A:16 SYS 101eca04
+...Dan begitulah, setelah pendaftaran kita selesai dengan selamat, turnamen voli pantai dimulai.
+
+@ASU_DAT_A:24 SYS 10076335
+Sepuluh pasang ikut serta.
+
+@ASU_DAT_A:25 SYS 857283a7
+Berkat permainan Sakino yang hebat, kita melaju dengan mantap.
+
+@ASU_DAT_A:26 SYS 3e436758
+...Dan lalu, akhirnya, babak semifinal!
+
+@ASU_DAT_A:28 ASU e87c647b
+"{V0846}Receive yang bagus!"
+
+@ASU_DAT_A:29 PLY bc144b3d
+"Kubawa ke sana!"
+
+@ASU_DAT_A:30 ASU bd4204f5
+"{V0847}Serahkan padaku!"
+
+@ASU_DAT_A:52 ASU e555a69b
+"{V0848}Nih!"
+
+@ASU_DAT_A:54 ASU 70502b68
+"{V0849}Yaaah!"
+
+@ASU_DAT_A:55 ASU 93b47a87
+"{V0850}Okinawa{W8}aa!"
+
+@ASU_DAT_A:57 PLY ab0aa6e4
+"Spike yang bagus!"
+
+@ASU_DAT_A:61 SYS 8bd16851
+Kita melaju ke babak final.
+
+@ASU_DAT_A:62 SYS 3b580365
+...Tapi kita bukan tandingan lawan di final, dan kalah telak...
+
+@ASU_DAT_A:63 SYS 87e4071e
+Ah... selamat tinggal, perjalanan ke Okinawa...
+
+@ASU_DAT_A:66 PLY 2990d23c
+(Tepat jam sembilan. Sekarang, mana Sakino...)
+
+@ASU_DAT_A:75 ASU bd371cb8
+"{V0824}Oh, {Nm}."
+
+@ASU_DAT_A:76 PLY a5ece806
+"Sakino."
+
+@ASU_DAT_A:78 ASU 8c589958
+"{V0825}Maaf!{W3} Kamu nunggu lama?"
+
+@ASU_DAT_A:79 PLY 658248e3
+"Nggak, aku barusan datang."
+
+@ASU_DAT_A:81 ASU 71fc731f
+"{V0826}Oh, bagus,{W20} syukurlah."
+
+@ASU_DAT_A:82 PLY 1de2ab51
+(Sakino pakai baju santai... Celana, ya. Yah, itu cocok dengan kepribadiannya.)
+
+@ASU_DAT_A:84 ASU 42e1941a
+"{V0827}Ayo kita berjuang hari ini."
+
+@ASU_DAT_A:85 PLY 739a8119
+"Tentu! Kita pasti menang ini!"
+
+@ASU_DAT_A:86 ASU c97b25ca
+"{V0828}Hehe,{W20} Okinawa,{W15} Okinawa."
+
+@ASU_DAT_A:87 PLY b3376227
+"Kalau begitu, jalan yuk?"
+
+@ASU_DAT_A:88 ASU d0bbdc67
+"{V0829}Iya! Ayo!"
+
+@ASU_DAT_A:92 ASU c1a58239
+"{V0830}Kita sampai,{W3} kita sampai!{W60} {F3}{Ec}Wow,{W30} bau{W10} lautnya!"
+
+@ASU_DAT_A:93 ASU 636b38d5
+"{V0831}Untung cuacanya bagus.{W35} {Ec}Hari{W5} yang sempurna{W5} buat voli pantai!"
+
+@ASU_DAT_A:94 ASU 5cb8d30d
+"{V0832}Coba lihat...{W13}{W45} kita{W3} ganti baju di mana ya..."
+
+@ASU_DAT_A:95 PLY 7c03edf1
+"Di sana tadi."
+
+@ASU_DAT_A:96 PLY 06a44adf
+"Kalau begitu, ganti baju dan ketemu di pasir, yuk?"
+
+@ASU_DAT_A:97 ASU 57329c3a
+"{V0833}Iya!"
+
+@ASU_DAT_A:98 PLY b3e5483d
+(Sakino... belum datang ya. Cewek lama sih ganti baju...)
+
+@ASU_DAT_A:99 ASU a3160eb5
+"{Nm}, {V0834}maaf bikin nunggu!"
+
+@ASU_DAT_A:101 PLY 634f9920
+"Ah..."
+
+@ASU_DAT_A:102 ASU 9f23dee2
+"{V0835}Hm?{W35} Ada apa?"
+
+@ASU_DAT_A:103.1 - ccfd0ed1
+{Ti0}- Baju renang sporty／- Baju renangmu bagus banget／- Sakino, posturmu bagus banget
+
+@ASU_DAT_A:104 PLY 374ac3dd
+"Baju renang yang sporty."
+
+@ASU_DAT_A:106 ASU 83e151e1
+"{V0836}Iya!{W20} Kan bakal banyak lompat-lompat."
+
+@ASU_DAT_A:107 PLY d905bbbf
+"Oalah."
+
+@ASU_DAT_A:108 PLY 86ff5b8d
+"Baju renangmu bagus banget."
+
+@ASU_DAT_A:111 ASU 48f9ea3b
+"{V0837}Hehe,{W30} makasih."
+
+@ASU_DAT_A:112 ASU f5613d90
+"{V0838}Kan bakal banyak{W20} lompat-lompat, jadi kupilih yang sporty."
+
+@ASU_DAT_A:113 PLY 6dc409ce
+"Semangatmu penuh, ya."
+
+@ASU_DAT_A:114 ASU 2ed0ede9
+"{V0839}Tentu saja!"
+
+@ASU_DAT_A:115 PLY 0951750b
+"Sakino, posturmu bagus banget."
+
+@ASU_DAT_A:116 ASU 3994e878
+"{V0840}Hah?!"
+
+@ASU_DAT_A:117 ASU c94434d8
+"{V0841}I-{W40}itu nggak...{W30} Makhluk seperti aku..."
+
+@ASU_DAT_A:118 PLY 26a8276d
+"...Nggak, kuduga itu beneran bagus. ...Iya."
+
+@ASU_DATA_A:120 PLY 3b980227
+"Omong-omong, kamu sudah daftar voli pantai belum?"
+
+@ASU_DAT_A:121 ASU 42c645c5
+"{V0843}Belum,{W10} kita daftar sekarang."
+
+@ASU_DAT_A:122 ASU 9e1e5904
+"{V0844}Semoga kita{W5} bisa juara{W3} satu."
+
+@ASU_DAT_A:123 PLY 656e611c
+"Nggak, kita pasti menang dan pergi ke Okinawa!"
+
+@ASU_DAT_A:124 ASU 0a4f8560
+"{V0845}Iya!{W20} {Ec}Ayo kita berjuang!"
+
+@ASU_DAT_A:126 ASU 8c0fd7fd
+"{V0851}Yaaah,{W5} gimana,{W20} sayang banget.{W80} Lawan kita{W10} kekuat banget.{W80} {Ec}Hanya pasangan itu{W35} yang rasanya{W35} beda{W5} kelas."
+
+@ASU_DAT_A:127 PLY 11d5569b
+"Kamu nggak kalah permainan sama sekali, Sakino. Aku yang menghambat..."
+
+@ASU_DAT_A:128 ASU fb885178
+"{V0852}Nggak,{W10} bukan gitu."
+
+@ASU_DAT_A:130 ASU 0cae208c
+"{V0853}Soalnya kamu dan aku{W80} lebih{W20} nyambung daripada mereka."
+
+@ASU_DAT_A:131 PLY 98d86410
+"Sakino..."
+
+@ASU_DAT_A:132 PLY 37487707
+"Iya, kamu benar. Kita nyambung."
+
+@ASU_DAT_A:133 ASU 78ce9d73
+"{V0854}Hehe."
+
+@ASU_DAT_A:134 ASU 0d11f638
+"{V0855}Kita kalah,{W20} tapi seru."
+
+@ASU_DAT_A:135 PLY 851b6dc4
+"Iya."
+
+@ASU_DAT_A:136 PLY 125ff97d
+"...Pulang yuk?"
+
+@ASU_DAT_A:137 ASU 89e53489
+"{V0856}Iya."
+
+@ASU_DAT_A:139 ASU 887ae42c
+"{Nm}, {V0857}makasih banyak hari ini.{W20} Aku senang{W3} banget."
+
+@ASU_DAT_A:140 PLY a6edfb5d
+"Aku juga."
+
+@ASU_DAT_A:141 PLY 59a3d269
+"...Sakino, kalau kamu mau, bagaimana kalau kita ke tepi sungai? Rasanya aneh kalau berpisah cuma begitu saja..."
+
+@ASU_DAT_A:142 ASU 337104fc
+"{V0858}Ah..."
+
+@ASU_DAT_A:143 ASU 699c3797
+"{V0859}Iya.{W60} Aku juga,{W70} {F7}{Ec}{B60}masih mau bareng kamu sedikit{W40} lagi, {Nm}."
+
+@ASU_DAT_A:144 PLY 057b5c4b
+"Anginnya enak pas sore."
+
+@ASU_DAT_A:145 ASU 00f50695
+"{V0860}Iya...{W55} Yah,{W15} musim panas hampir habis, ya."
+
+@ASU_DAT_A:146 PLY a9bebc32
+"Iya..."
+
+@ASU_DAT_A:147 ASU 3f55a87e
+"{V0861}Musim panas ini,{W55} aku latihan di sini{W5} selalu{W3} banget."
+
+@ASU_DAT_A:148 ASU 20b4b5e5
+"{V0862}Makasih udah nemenin, {Nm}."
+
+@ASU_DAT_A:149 PLY e7c3e7ec
+"Nggak masalah."
+
+@ASU_DAT_A:150 ASU e9aa5c92
+"{V0863}Hei, {Nm}...{W45} aku{W60} {Ec}udah cerita soal mimpiku{W10} buat masa depan...{W50} nggak?"
+
+@ASU_DAT_A:151 PLY 56b0fab5
+"Maksudmu jadi pemain sepak bola profesional?"
+
+@ASU_DAT_A:152 ASU f59c083c
+"{V0864}Betul."
+
+@ASU_DAT_A:153 PLY 17608dcd
+"Iya, kuingat. Kalau itu kamu, Sakino, aku yakin pasti bisa."
+
+@ASU_DAT_A:154 ASU c744481b
+"{V0865}Makasih."
+
+@ASU_DAT_A:155 ASU ca230a53
+"{V0866}Dengar...{W60} sebenarnya,{W45} {F9}ada{W10} lanjutannya."
+
+@ASU_DAT_A:156 PLY d1a871fd
+"Lanjutan?"
+
+@ASU_DAT_A:157 ASU 15214ad0
+"{V0867}Iya...{W60} Mimpinya besar banget,{W40} {Ec}jadi aku malu{W20} cerita ke siapa pun, tapi..."
+
+@ASU_DAT_A:158 ASU ae16dba0
+"{V0868}{Nm},{W40} aku ingin kamu mendengarnya."
+
+@ASU_DAT_A:159 ASU 55e81e0e
+"{V0869}Mau dengar?"
+
+@ASU_DAT_A:160 PLY b81065be
+"Tentu."
+
+@ASU_DAT_A:161 ASU fdad81d9
+"{V0870}Aku,{W70} bilang mau jadi pemain profesional,{W55} tapi liga yang kuituju{W40} bukan di Jepang."
+
+@ASU_DAT_A:162 PLY 122df4f6
+"Hah?"
+
+@ASU_DAT_A:164 ASU 37b3af76
+"{V0872}Someday...{W60} someday...{W50} it may be a dream that can't come true,{W65} {Eo}{F8}{m6}tapi aku ingin berdiri di lapangan di liga Italia."
+
+@ASU_DAT_A:164 PLY e65ccc9b
+"Eeh?! Liga Italia?! Bahkan aku tahu itu. Liga terbaik di dunia, kan?"
+
+@ASU_DAT_A:166 ASU 2fcc9232
+"{V0873}Iya.{W40} Aku ingin berdiri di lapangan itu."
+
+@ASU_DAT_A:167 PLY 8001be83
+"Padahal kamu cewek?"
+
+@ASU_DAT_A:168 ASU cffb83f6
+"{V0874}Iya,{W65} padahal aku cewek."
+
+@ASU_DAT_A:169 PLY 9a39d6ce
+"Maaf, maksudku bukan gitu..."
+
+@ASU_DAT_A:170 ASU 2a2da4b6
+"{V0875}Hehe,{W30} kamu nggak perlu bilang, aku tahu."
+
+@ASU_datA:171 ASU 8a354ea9
+"...Kamu pikir itu konyol?"
+
+{V0876}
+
+@ASU_DAT_A:172 PLY d2e9ccc4
+"...Nggak. Tapi..."
+
+@ASU_DAT_A:173 ASU 8a533279
+"{V0877}Tapi?"
+
+@ASU_DAT_A:174 PLY 5acf7b51
+"Kamu harus kerja lebih keras dari sekarang."
+
+@ASU_DAT_A:175 ASU eb82b13b
+"{V0878}Iya!{W30} Aku akan berusaha!"
+
+@ASU_DAT_A:176 ASU f8303b0b
+"{V0879}...Aku,{W55} dari sekarang juga...{W65} mau kamu terus mengawasiku?"
+
+@ASU_DAT_A:177 PLY f57edbd8
+"Tentu!"
+
+@ASU_DAT_A:178 ASU f2bf1ea6
+"{V0880}Apa pun yang terjadi?"
+
+@ASU_DAT_A:179 PLY f16d57c0
+"Tentu!!"
+
+@ASU_DAT_A:180 PLY 2069dbbf
+"Inget? Aku bilang aku penggemar nomor satu pemain Sakino."
+
+@ASU_DAT_A:181 ASU 4fb971c5
+"{V0881}{Nm}..."
+
+@ASU_DAT_A:182 ASU c7a8f3ec
+"{V0882}Aku,{W120} kalau kamu di sisiku, {Nm},{W30} {Ec}nggak peduli seberapa susah operannya,{W50} {Eo}atau seberapa besar tekanan tembakannya..."
+
+@ASU_DAT_A:183 ASU 520d1218
+"Aku merasa bisa menaklukkannya."
+
+{V0883}
+
+@ASU_DAT_A:183 PLY e65ccc9b
+(Huh?! Liga Italia?! Bahkan aku tahu itu.)
+
+@ASU_DAT_A:184 ASU ea3bb05b
+"{V0884}Karena sudah mendengarkan{W5} mimpiku,{W50} {F2}{Ec}{B6}makasih..."
+
+@ASU_DAT_A:186 SYS de5a0d7e
+...Dan begitulah, hari itu kuhabiskan bersama Sakino.
+
+@ASU_DAT_A:187 PLY ba518efe
+(Liga Italia... Mimpi yang sangat besar sekali.)
+
+@ASU_DAT_A:188 PLY 370754ce
+(Apa yang bisa kulakukan untuk Sakino...? Apa ya...?)
+
+@ASU_DAT_A:190 SYS 712172d7
+"!?" ...Satu saja belum cukup, sial!
