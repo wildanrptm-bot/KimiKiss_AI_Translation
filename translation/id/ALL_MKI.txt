@@ -1,0 +1,236 @@
+# ALL_MKI -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ALL_MKI:3 PLY fa0af360
+"Kalau dipikir-pikir, waktu itu..."
+
+@ALL_MKI:5 PLY 035711b0
+"Kegiatan klub kita..."
+
+@ALL_MKI:6 PLY fcae64ea
+"Seragam sekolah kita..."
+
+@ALL_MKI:7 PLY b83452d6
+"Kerja panitia..."
+
+@ALL_MKI:8 PLY 2a86fdf8
+"Peraturan sekolah kita..."
+
+@ALL_MKI:9 PLY f3ac2102
+"Guru-guru di sekolah kita..."
+
+@ALL_MKI:10 PLY c5e8e879
+"Soal pindah sekolah, mungkin..."
+
+@ALL_MKI:11 PLY dba15c21
+"Belajar setiap hari, persiapan dan ulangan..."
+
+@ALL_MKI:12 PLY 6fd166b7
+"Nilai sekolah..."
+
+@ALL_MKI:13 PLY 58937a97
+"Ujian masuk..."
+
+@ALL_MKI:14 PLY 47dcf14d
+"Bahasa Italia..."
+
+@ALL_MKI:15 PLY 89a9c4a8
+"Pelajaran olahraga..."
+
+@ALL_MKI:16 PLY 7be60acf
+"Renang..."
+
+@ALL_MKI:17 PLY c39f2784
+"Kalau soal olahraga..."
+
+@ALL_MKI:18 PLY 7b556cc8
+"Menari..."
+
+@ALL_MKI:19 PLY 2de06c77
+"Musik..."
+
+@ALL_MKI:20 PLY d1a2eb2d
+"Aku lihat di TV kemarin..."
+
+@ALL_MKI:21 PLY 1fc52982
+"Kalau soal membaca..."
+
+@ALL_MKI:22 PLY 2762ca82
+"Belanja..."
+
+@ALL_MKI:23 PLY 25315087
+"Mode..."
+
+@ALL_MKI:24 PLY 98c31404
+"Aksesoris..."
+
+@ALL_MKI:25 PLY 469ef48d
+"Rias wajah..."
+
+@ALL_MKI:26 PLY 2f7d4b87
+"Baju renang..."
+
+@ALL_MKI:27 PLY dbe3a72d
+"Aku makan sesuatu waktu itu..."
+
+@ALL_MKI:28 PLY d256f6a2
+"Camilan..."
+
+@ALL_MKI:29 PLY 3a414ec2
+"Kalau soal minuman..."
+
+@ALL_MKI:30 PLY b5957922
+"Masakan rumahan..."
+
+@ALL_MKI:31 PLY 942b9a23
+"Udon..."
+
+@ALL_MKI:32 PLY 86ca9e87
+"Makanan cepat saji..."
+
+@ALL_MKI:33 PLY c621d57f
+"Kesehatan..."
+
+@ALL_MKI:34 PLY c7080522
+"Diet..."
+
+@ALL_MKI:35 PLY 789947ac
+"Badan..."
+
+@ALL_MKI:36 PLY f4cfdd77
+"Cinta..."
+
+@ALL_MKI:37 PLY 9f3ff6fa
+"Kehidupan pribadi..."
+
+@ALL_MKI:38 PLY 25f1729f
+"Ini agak topik kurang sopan sih, tapi..."
+
+@ALL_MKI:39 PLY 6f294ba6
+"Masa depan..."
+
+@ALL_MKI:40 PLY a89c495d
+"Masa kecil..."
+
+@ALL_MKI:42 PLY e3bde0a6
+(Sepertinya dia tidak tertarik...)
+
+@ALL_MKI:43 PLY 9d1c8d5e
+(Sepertinya dia belum sepenuhnya tidak tertarik...)
+
+@ALL_MKI:44 PLY cdd65816
+(Mungkin itu terlalu mendadak, bagaimanapun juga...)
+
+@ALL_MKI:45 PLY fa2b8ab6
+"T-tidak, bukan begitu..."
+
+@ALL_MKI:46 - cf3a2302
+Hoshino
+
+@ALL_MKI:47 - a6a0b189
+Narumi
+
+@ALL_MKI:48 - 0e688034
+Mao
+
+@ALL_MKI:49 - 1b734b38
+Sakino
+
+@ALL_MKI:50 - 79f76ab3
+Futami
+
+@ALL_MKI:51 - 5c0ee812
+Shijou
+
+@ALL_MKI:52 - 97ea3ba4
+Nana
+
+@ALL_MKI:53 - 5e2c14c8
+Kuryuu
+
+@ALL_MKI:55 - f2aaf3b1
+"
+
+@ALL_MKI:56 - 2d08cb9e
+, kuduga..."
+
+@ALL_MKI:57 - 364b1e99
+ punya kelebihan, seperti..."
+
+@ALL_MKI:58 - 2954d35f
+..."
+
+@ALL_MKI:65 SYS 9b3cbf89
+{Ti0}{Ti2}Menatap......
+
+@ALL_MKI:66 SYS a77d0776
+{Ti0}Senyum!
+
+@ALL_MKI:67 PLY 7bcaa667
+(Oke, kupasang wajah keren dan kuhabisi ini!)
+
+@ALL_MKI:71 - 4c02bd05
+"
+
+@ALL_MKI:72 SYS c2ab9f12
+{Ti0}Tajam!
+
+@ALL_MKI:73 PLY 6a0ce4d0
+(Oke, ini dia, kupegang tangannya...)
+
+@ALL_MKI:74 SYS 1ffe4b9d
+{T0.0}Merapat
+
+@ALL_MKI:75 - e16ac32a
+Percakapannya tidak jalan, ya...
+
+@ALL_MKI:76 - 93a2cb41
+ bisa membicarakan...
+
+@ALL_MKI:77 - 8e540769
+ ingin membicarakan...)
+
+@ALL_MKI:78 - 51706724
+(
+
+@ALL_MKI:79 - 467d7ded
+ lebih
+
+@ALL_MKI:80 - fabce914
+
+
+@ALL_MKI:81 - d07a4ccb
+(Ugh...
+
+@ALL_MKI:82 - d1134aa6
+ ingin membicarakan...)
+
+@ALL_MKI:84 - a1ec2f3c
+Kehidupan Sekolah
+
+@ALL_MKI:86 - a709b05c
+Pelajaran
+
+@ALL_MKI:88 - d5d3ea28
+Olahraga
+
+@ALL_MKI:90 - ba2ff14d
+Hiburan
+
+@ALL_MKI:92 - c27a843c
+Mode
+
+@ALL_MKI:94 - caf1f189
+Makanan
+
+@ALL_MKI:96 - 62c1ad78
+Kecantikan & Kesehatan
+
+@ALL_MKI:98 - e2a0ced1
+Romansa
+
+@ALL_MKI:99 - 99966bab
+(Oke! 
+
+@ALL_MKI:100 - c0383a06
+ topik atau semacamnya...)
