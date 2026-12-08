@@ -1,0 +1,239 @@
+# ASU_TFO -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_TFO:41 ASU 77a759ee
+"{V0639}Pagi, {Nm}..."
+
+@ASU_TFO:43 PLY b681e81b
+"Ah! S-Sakino!"
+
+@ASU_TFO:46 ASU 06282cd2
+"{V7001}{W5}Sebenarnya{W5} ada apa?{W80} Kita ada janji,{W50} tapi kamu tidak muncul..."
+
+@ASU_TFO:47 PLY 2f6431a9
+"Maaf... Sakino."
+
+@ASU_TFO:48 PLY b8491b67
+"Um... ada urusan mendadak, dan akhirnya aku terpaksa ke sana."
+
+@ASU_TFO:49 PLY a6046099
+"Aku berniat kabari kamu, Sakino, tapi nggak berhasil menemukanmu..."
+
+@ASU_TFO:50 ASU 2e9053d3
+"{V0641}Ah...{W70} begitu,{W35} {Ec}{W5}{Fe9}{Eo}jadi itu yang terjadi."
+
+@ASU_TFO:53 ASU 4dc43f43
+"{V0642}Oh, begitu,{W25} kalau begitu mau bagaimana lagi.{W80} {Ec}Syukurlah.{W70} {Eo}Kukira terjadi sesuatu,{W30} jadi agak khawatir."
+
+@ASU_TFO:54 PLY ababb9b9
+"Maaf sudah bikin khawatir..."
+
+@ASU_TFO:55 ASU 41d97a25
+"{V0643}Bukan.{W30} Aku sendiri,{W50} mengatakan hal aneh{W5} pagi-pagi begini,{W20} maafkan aku."
+
+@ASU_TFO:58 ASU e957a40f
+"{V0644}Yuk, ayo jalan, {Nm}."
+
+@ASU_TFO:59 PLY bad3355d
+"Iya..."
+
+@ASU_TFO:63 PLY 870f0120
+(Ini berbahaya, begini terus nggak bisa...)
+
+@ASU_TFO:64 ASU 90f169d6
+"{V0591}Pagi, {Nm}..."
+
+@ASU_TFO:68 ASU 54f770ca
+"{V7000}...Kita{W5} janji{W5} mau{W5} pulang{W5} bareng,{W86} tapi kamu pulang dengan cewek lain,{W60}{Ec} kupercaya apa."
+
+@ASU_TFO:69 PLY 0927a4d2
+"Maaf, Sakino..."
+
+@ASU_TFO:70 ASU 31d70e12
+"{V0593}Apa{W3} penjelasanmu{W3} soal ini?"
+
+@ASU_TFO:71 PLY 7e59bca6
+"Maaf. Aku... lupa janji kita, Sakino..."
+
+@ASU_TFO:72 ASU 5575d7e4
+"{V0594}Hah?{W52} Lupa?"
+
+@ASU_TFO:73 PLY ea8f8c15
+"Iya... aku lupa..."
+
+@ASU_TFO:74 ASU 6da362d5
+"{V0595}Ah..."
+
+@ASU_TFO:75 ASU bb626b0c
+"{V0596}B-begitu...{W52} kamu lupa.{W65} {Ec}Yah,{W35}{W3} kalau begitu mau{W3} bagaimana lagi."
+
+@ASU_TFO:76 ASU ee1369b2
+"{V0597}Siapa pun bisa lupa sesekali..."
+
+@ASU_TFO:77 PLY 44a3429a
+"...Maaf, Sakino. Aku nggak akan berbuat begitu lagi. Jadi tolong, kali ini saja maafkan aku."
+
+@ASU_TFO:78 ASU 884fa947
+"{Nm}..."
+
+@ASU_TFO:79 ASU 48fd6bce
+"{V0599}Jangan minta maaf terus.{W25} {Ec}{W5}{F3}{Eo}Kamu nggak berniat jahat, kan?{W32} {Fe2}Aku{W2} nggak masalah lagi."
+
+@ASU_TFO:80 ASU 6124714b
+"{V0600}Ayo, jalan, {Nm}.{W25} {Ec}{W5}{Fe9}{Eo}Maaf sudah membahas ini pagi-pagi,{W10} bicara seperti ini."
+
+@ASU_TFO:81 PLY 98d86410
+"Sakino..."
+
+@ASU_TFO:82 SYS d0786ee7
+...Dan begitulah, Sakino memaafkanku.
+
+@ASU_TFO:83 SYS 7b9b407d
+Betapa bodohnya aku, menjanjikan pulang bareng dengan dua cewek...
+
+@ASU_TFO:84 ASU 159846fc
+"{V0632}Pagi, {Nm}..."
+
+@ASU_TFO:85 ASU 22fff361
+"{V0633}Seharusnya aku nggak{W50} percaya padamu,{W50} {Nm}..."
+
+@ASU_TFO:86 PLY f725dd6d
+"Kenapa..."
+
+@ASU_TFO:89 ASU 9407ab8c
+"{V0634}Kamu orang yang menyedihkan,{W10} {Nm}.{W95} {Ec}{W5}{F6}{Eo}Hanya karena{W15} aku{W5} buta{W5} soal cinta...{W40} {Ec}{W5}{F8}{Eo}ternyata kamu bisa menipuku."
+
+@ASU_TFO:90 ASU 81e7a151
+"{V0604}Cewek itu benar-benar cantik.{W50} {Eh}Dan,{W35} dia terlihat begitu kalem,{W35} dan penyayang..."
+
+@ASU_TFO:91 ASU acabec78
+"{V0605}Aku{W3} nggak ada apa-apanya dibanding dia..."
+
+@ASU_TFO:92 ASU 117dc9de
+"{V0606}Cewek itu,{W40}{W2} dia{W2} anak{W3} kelas 1, kan?{W75} {Ec}{W5}{Fe6}{Eo}Mungil,{W30} dan imut sekali..."
+
+@ASU_TFO:93 ASU 73f60e94
+"{V0607}Aku nggak ada apa-apanya dibanding dia..."
+
+@ASU_TFO:94 ASU ea9b6940
+"{V0608}Orang itu,{W50} dia Mizusawa{W5} dari kelas 3, kan?{W65} Dia cantik{W10} dan terkenal, kan?"
+
+@ASU_TFO:95 ASU 95676faa
+"{V0609}Kulitnya putih,{W50} posturnya bagus,{W40} {Eh}begitu feminin..."
+
+@ASU_TFO:96 ASU 867acc71
+"{V0610}Aku nggak ada apa-apanya dibanding dia..."
+
+@ASU_TFO:97 ASU 09f89b9f
+"{V0611}Cewek itu,{W30} dia Futami, kan?{W60} {Ec}Dia benar-benar{W5} pintar,{W40} dan terkenal{W10}, kan?"
+
+@ASU_TFO:98 ASU d9bd6939
+"{V0612}...Ternyata benar. {Nm}, kamu{W20} suka cewek{W10} yang pintar, ya?"
+
+@ASU_TFO:99 ASU 049ea094
+"{V0613}Orang sepertiku,{W40} dari awal{W10} memang nggak punya peluang..."
+
+@ASU_TFO:100 ASU 4883c2f7
+"{V0614}Cewek itu,{W45} dia nona terkenal itu,{W10} Shijou, kan?"
+
+@ASU_TFO:101 ASU 80f8614e
+"{V0615}Rapi dan elegan,{W5} anggun,{W20} begitu lembut...{W30} {Ec}Aku nggak ada apa-apanya dibanding dia{W10}..."
+
+@ASU_TFO:102 ASU 4e54fffa
+"{V0617}Cewek itu,{W60} dia dari Komite Disiplin,{W10} Kuryuu, kan?"
+
+@ASU_TFO:103 ASU 9ceb7f65
+"{V0618}Serius,{W10} dan imut,{W65} dan lagi,{W5} sabuk{W5} hitam judo..."
+
+@ASU_TFO:104 ASU 092314c7
+"{V0619}Aku{W5} nggak ada apa-apanya dibanding dia..."
+
+@ASU_TFO:105 PLY f9e80cfe
+"Sakino, maaf. Aku..."
+
+@ASU_TFO:107 ASU 2572ab64
+"{V0620}Jangan buat alasan!"
+
+@ASU_TFO:108 ASU 7ebf16b6
+"{V0621}Bagaimanapun{W5} lambatnya aku menyadari hal-hal begituan...{W80} {Ec}aku nggak{W10} akan tertipu lagi!"
+
+@ASU_TFO:109 ASU eb6bc824
+"{V0622}Jangan{W2} pernah{W2} bicara padaku lagi!{Eo}"
+
+@ASU_TFO:110 ASU d07149f4
+"{V0623}Selamat tinggal!"
+
+@ASU_TFO:111 PLY 34bde391
+"Ah... Sakino...!"
+
+@ASU_TFO:112 PLY 471fac2d
+(...Kulakukan hal yang nggak bisa ditarik kembali...)
+
+@ASU_TFO:113 PLY 60f1a751
+(Sakino... maaf...)
+
+@ASU_TFO:114 ASU 772b21d6
+"{V0635}Pagi, {Nm}..."
+
+@ASU_TFO:115 ASU a48f08bd
+"{V0636}Seharusnya aku nggak percaya padamu,{W30} {Nm}..."
+
+@ASU_TFO:116 ASU 8e3c91f5
+"{V0637}Kamu orang yang menyedihkan,{W3}{W5} {Nm}.{W75} {Ec}{W5}{F6}{Eo}Hanya karena{W10} aku{W2} buta{W2} soal cinta...{W25} {Ec}ternyata kamu bisa menipuku."
+
+@ASU_TFO:117 ASU e13a2cf6
+"{V0638}Lalu di atas itu,{W35} cewek yang beda dari kemarin...{W45} {Ec}{W5}{Fe9}{Eo}Aku nggak bisa mempercayainya!"
+
+@ASU_TFO:118 PLY 0ceaf3ba
+"Sakino... aku..."
+
+@ASU_TFO:119 ASU 47de43fb
+"{V0523}Bagaimanapun{W3} lambatnya aku menyadari hal-hal begituan...{W75} aku nggak{W5} akan tertipu lagi!"
+
+@ASU_TFO:120 ASU 462c591f
+"{V0524}Aku...{W50} {Nm}, aku nggak bisa{W60} jadi teman baikmu{W5} lagi..."
+
+@ASU_TFO:121 ASU ad186d44
+"{V0525}Jangan{W5} pernah bicara padaku lagi!"
+
+@ASU_TFO:122 ASU e7057b40
+"{V0526}Selamat tinggal!"
+
+@ASU_TFO:123 PLY aa968cf8
+"Ah! Sakino!"
+
+@ASU_TFO:124 PLY e0164981
+(Aku... aku tak ada harapan. Tidak bisa memilih satu saja, ragu-ragu, menunda sampai sekarang...)
+
+@ASU_TFO:125 PLY 4de7c50b
+(Aku... aku...)
+
+@ASU_TFO:126 ASU 912e7d01
+"{V0601}Pagi, {Nm}..."
+
+@ASU_TFO:127 ASU 80f486bf
+"{V0602}Jangan-jangan,{W20} kamu mau bilang kamu lupa janji kita,{W25} ya?"
+
+@ASU_TFO:128 ASU 59b75bd3
+"{V0603}Kamu orang yang menyedihkan,{W15}{W5} {Nm}.{W95} {Ec}{W5}{F6}{Eo}Hanya karena{W5} aku{W3} buta{W3} soal cinta...{W45} pergi dengan cewek{W3} lain..."
+
+@ASU_TFO:129 ASU ebed44fa
+"{V0624}Pagi, {Nm}..."
+
+@ASU_TFO:130 ASU 320809bb
+"{V0625}Jangan-jangan,{W5} kamu mau bilang kamu lupa janji kita,{W10} ya?"
+
+@ASU_TFO:131 ASU a5541915
+"{V0626}Kamu orang yang menyedihkan,{W5} {Nm}.{W85} {Ec}{W5}{F6}{Eo}Hanya karena{W5} aku{W3} buta soal cinta...{W60} {Ec}pergi dengan cewek{W3} lain..."
+
+@ASU_TFO:132 ASU 82beb072
+"{V0627}Lalu di atas itu,{W65} cewek yang beda{W5} dari kemarin...{W38} {Ec}{W5}{Fe9}{Eo}Aku nggak{W2} bisa mempercayainya!"
+
+@ASU_TFO:133 ASU 65a05a39
+"{V0628}Aku sudah muak!{W40} Aku nggak mau dengar alasan apa pun!"
+
+@ASU_TFO:134 ASU 49fedf21
+"{V0630}Jangan pernah bicara padaku lagi!"
+
+@ASU_TFO:135 ASU 19911a49
+"{V0631}Selamat tinggal!"
