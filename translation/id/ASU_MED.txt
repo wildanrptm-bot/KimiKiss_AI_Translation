@@ -1,0 +1,179 @@
+# ASU_MED -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_MED:40 ASU 30c9deb3
+"{Nm}, {V1372}{F9}itu semua yang kamu ceritakan selama ini, ya."
+
+@ASU_MED:42 PLY f125d3df
+"I-iya. Maaf."
+
+@ASU_MED:45 ASU b99e4d7c
+"{V1374}Ahahaha,{W40} {Eo}{Nm}, ceritamu seru semua."
+
+@ASU_MED:46 ASU 40fe9c02
+"{V1375}Hehe,{W35} {Nm}, {Eo}{W20}ceritamu bagus semua, tahu."
+
+@ASU_MED:47 ASU d4d9ada1
+"{V1376}Ahaha,{W30} {Eo}{Nm}, kamu{W10} tahu banyak cerita lucu."
+
+@ASU_MED:48 ASU 328527ea
+"{V1377}{Ec}Hehe,{W30} {Eo}{Nm}, kamu{W10} tahu banyak cerita yang bagus."
+
+@ASU_MED:49 ASU 0fedc2f5
+"{V1386}Hei, {Nm}. Terus? Terus?{W10} {F3}Ayo ngobrol sedikit lagi!{Ec}"
+
+@ASU_MED:50 PLY 9b3f27c9
+"Boleh. Kalau begitu..."
+
+@ASU_MED:51 SYS abf93941
+{Ti0}.{W15} .{W15} .
+
+@ASU_MED:52 SYS a1c6df68
+Dan begitulah, kami berdua menghabiskan waktu yang menyenangkan bersama.
+
+@ASU_MED:54 ASU f804b9c5
+"{V1378}Hmm...{W80}{Sp}{Nm}, ceritamu{W30} {Eo}sering{W10} nggak terlalu kupahami, tahu.{Sd}"
+
+@ASU_MED:55 PLY fec6c656
+"K-kamu rasa?"
+
+@ASU_MED:56 ASU 0dafeaa3
+"{V1379}Iya.{W20} Kita bahas hal yang benar-benar beda, yuk?{F2}{Ec}"
+
+@ASU_MED:57 PLY eb4f502b
+(Baiklah! Saatnya ganti topik dan pikirkan yang lain!)
+
+@ASU_MED:58 ASU d1d1ac4a
+"{V1380}Hei,{W5} hei,{W10} {Ec}habis ini mau cerita apa?{Eo}"
+
+@ASU_MED:59 PLY 122df4f6
+"Hah?"
+
+@ASU_MED:61 ASU 99dacab4
+"{V1381}{Nm}, ceritamu seru banget,{W5} bikinku semangat!{F2}{Ec}"
+
+@ASU_MED:62 PLY 499877e1
+"B-beneran?"
+
+@ASU_MED:63 PLY 197de44a
+(Ugh... ekspektasinya tinggi. Harus bahas apa? Jadi bingung...)
+
+@ASU_MED:64 ASU 35aa29ee
+"{V1382}{Nm}."
+
+@ASU_MED:65 PLY 3150f24e
+"Apa?"
+
+@ASU_MED:66 ASU 5aef9a3a
+"{V1383}Kena!"
+
+@ASU_MED:69 PLY e8e77cd4
+"Whoa! K-kenapa tiba-tiba begini?"
+
+@ASU_MED:70 ASU 4002136b
+"{V1384}{Ec}Ehehe,{W30} {Eo}kupikir ngobrol sejauh ini{W5} mungkin juga enak."
+
+@ASU_MED:71 PLY 42114c7d
+"I-ini terlalu dekat."
+
+@ASU_MED:72 ASU 4b0f8f77
+"{V1385}Ahaha,{W12} kamu benar."
+
+@ASU_MED:73 PLY b38c5433
+(Ugh, Sakino tiba-tiba merapat terlalu dekat sampai aku nggak tahu harus bilang apa.)
+
+@ASU_MED:74 ASU 0a561fa1
+"{V2545}Oh,{W5} aduh!{W25} Tiba-tiba kuingat ada urusan yang harus kulakukan!"
+
+@ASU_MED:75 PLY f596f20c
+"Hah? Ada?"
+
+@ASU_MED:77 ASU 92d4d8ad
+"{V2546}Maaf.{W15} Sampai nanti."
+
+@ASU_MED:78 PLY 1f144e40
+(Ah... dia sudah pergi... Percakapannya memang nggak kemana-mana, ya...)
+
+@ASU_MED:79 ASU d2dd652a
+"{V2547}Tadi...{W40} Ugh...{Ec}"
+
+@ASU_MED:80 PLY 09f57218
+"Sakino, kenapa?"
+
+@ASU_MED:81 ASU 0e9bb62a
+"{V2548}Aku baru saja{W15} merasa agak malu.{Ec}"
+
+@ASU_MED:82 ASU 4188cee4
+"{V2549}Soalnya...{W40} {Ec}{Nm}, kamu terus{Eo} bilang hal-hal aneh."
+
+@ASU_MED:83 PLY 1bd57c25
+"K-kamu rasa...?"
+
+@ASU_MED:85 ASU a12c9feb
+"{V2550}W-wah, sampai nanti!"
+
+@ASU_MED:86 PLY 5eb864ba
+"Ah... Sakino..."
+
+@ASU_MED:87 PLY 3d796206
+(Dia pergi... Kuberbicara terlalu banyak hal memalukan, ya?)
+
+@ASU_MED:88 ASU 40c30fa8
+"{V2551}Ah...{W35} Pelajaran hampir mulai, ya.{W75} {F8}Masih mau ngobrol denganmu..."
+
+@ASU_MED:89 ASU 61b52218
+"{V2552}Tapi mau bagaimana lagi.{W35} {F2}Yah, {Ec}sampai nanti!"
+
+@ASU_MED:90 PLY d725b6b3
+"Iya, sampai nanti, Sakino."
+
+@ASU_MED:91 ASU 28e19741
+"{V2553}Ah...{W50} Sebaiknya aku jalan.{W60} {F3}{Eo}Masih mau ngobrol denganmu..."
+
+@ASU_MED:92 ASU ee891ae4
+"{V2554}Tapi mau bagaimana lagi.{W40} {F2}Yah, {Ec}sampai nanti!"
+
+@ASU_MED:93 ASU aa644c84
+"{V2555}Oh, {Nm}, pelajaran hampir mulai."
+
+@ASU_MED:94 PLY afe559bc
+"Ah... iya."
+
+@ASU_MED:95 ASU 32eb34b8
+"{V2556}Sampai nanti."
+
+@ASU_MED:96 PLY e03a6130
+"Iya, sampai nanti."
+
+@ASU_MED:97 ASU 81e7a573
+"{V2557}Oh, {Nm},{W22} aku harus jalan sebentar lagi.{F9}"
+
+@ASU_MED:98 ASU e1b3d6aa
+"{V2558}Iya.{W22} Yah, sampai nanti."
+
+@ASU_MED:99 PLY 7f41533f
+"Sakino, maaf. Aku harus jalan sebentar lagi..."
+
+@ASU_MED:100 ASU efe490c0
+"{V2559}Hah?{W10} Harus?{W20} Kenapa?"
+
+@ASU_MED:101 PLY edad0425
+"Ada urusan..."
+
+@ASU_MED:102 ASU b5fe6cf5
+"{V2560}Oh...{W30} Sayang sekali.{W48} {E}{0}{F9}Padahal kita lagi seru."
+
+@ASU_MED:103 PLY 5603bf05
+"Kita lanjut ngobrolnya lain kali."
+
+@ASU_MED:104 ASU 6ace8b31
+"{V2561}Iya.{W40} Sampai nanti."
+
+@ASU_MED:105 PLY f32b1faf
+"Sakino, maaf. Aku harus jalan sebentar lagi."
+
+@ASU_MED:106 ASU 683cf0f9
+"{V2562}Oh, begitu."
+
+@ASU_MED:107 ASU 9a21ab71
+"{V2563}Sampai nanti."
