@@ -1,0 +1,173 @@
+# ERI_MST -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_MST:15 - 961bdeb8
+Kartu tersisa di tangan protagonis:
+
+@ERI_MST:27 PLY 3b458d39
+(Ah... itu Futami...)
+
+@ERI_MST:30.1 - ed24038e
+{Ti0}- Bicara dengan Futami／- Jangan bicara dulu sekarang
+
+@ERI_MST:31 PLY 2a5f4b13
+"Futami, ada waktu?"
+
+@ERI_MST:45 ERI feff31a6
+"{V1402}{W10}Ada keperluan?"
+
+@ERI_MST:46 PLY 40e06530
+"Kalau nggak ada kegiatan, mau ngobrol sebentar?"
+
+@ERI_MST:47 ERI 6150facd
+"{V1403}{E}{W5}Eh..."
+
+@ERI_MST:50 ERI 4514d7b7
+"{V1404}{W10}Aku{W5} tidak{W3} keberatan{W3}."
+
+@ERI_MST:53 ERI 1354c992
+"{V1405}{W5}Lain{W3} waktu{W3} saja{W3}."
+
+@ERI_MST:54 PLY 13ab91b0
+"Begitu... yah, sampai nanti."
+
+@ERI_MST:56 ERI 060347d1
+"{V1406}{W5}Iya."
+
+@ERI_MST:57 ERI d9fb9455
+"{V1407}{W5}Aku mau kembali ke ruang ganti{W3} sekarang."
+
+@ERI_MST:58 ERI 0c42f153
+"{V1408}{W5}Iya."
+
+@ERI_MST:59 PLY 2caf7dfa
+(Kubisa ngobrol dengan Futami lain kali...)
+
+@ERI_MST:71 ERI ed6ea20c
+"{Nm}, {V1409}{W10}ada waktu sebentar?"
+
+@ERI_MST:72 PLY e3b6b378
+"Oh, Futami."
+
+@ERI_MST:74.1 - ebc8ac86
+{Ti0}- Tentu／- Maaf, sekarang belum bisa
+
+@ERI_MST:75 PLY cf543578
+"Tentu."
+
+@ERI_MST:76 ERI d0199c25
+"{V1410}{W10}Kalau begitu,{W15} ayo kita bahas sesuatu?"
+
+@ERI_MST:77 PLY 2daf8dad
+"Kedengaran bagus. Mau bahas apa..."
+
+@ERI_MST:78 PLY 66aff371
+"Maaf, sekarang belum bisa."
+
+@ERI_MST:80 ERI 85fb2f87
+"{V1411}{W10}Begitu.{W45} Kalau begitu, sudahlah."
+
+@ERI_MST:83 PLY 39f7653b
+"Ah, Futami. Dia sudah pergi..."
+
+@ERI_MST:84 ERI 3e697d4e
+"{V1412}Oh,{W15} {Nm}"
+
+@ERI_MST:85 PLY 8fab94c5
+"Kalau nggak ada kegiatan, mau ngobrol sebentar?"
+
+@ERI_MST:86 ERI ce40e516
+"{V1413}{W10}Iya,{W30} tidak masalah."
+
+@ERI_MST:87 ERI f0d0fd1b
+"{V1414}{W10}Maaf,{W20} aku sedang sibuk."
+
+@ERI_MST:88 PLY 542af83a
+"Begitu..."
+
+@ERI_MST:89 PLY 9ed9249c
+"Sampai jumpa, ya, Futami."
+
+@ERI_MST:90 ERI a7462889
+"{V1415}{W5}Iya."
+
+@ERI_MST:92 ERI 4c5f28c9
+"{V1416}{W10}Aku sedang sibuk.{W28} Sebentar lagi aku ganti baju."
+
+@ERI_MST:93 PLY 67919fb4
+"I-iya."
+
+@ERI_MST:94 ERI 906a9860
+"{V1417}{W5}Sampai jumpa,{W15} {Nm}."
+
+@ERI_MST:95 PLY e03a6130
+"Iya, sampai jumpa."
+
+@ERI_MST:99 ERI d615bbe9
+"{V1418}{W10}Kamu kelihatan nganggur,{W15} {Nm}."
+
+@ERI_MST:100 ERI d4207467
+"{V1419}{W10}Mau{W3} membahas{W3} sesuatu?"
+
+@ERI_MST:101.1 - 4a90b521
+{Ti0}- Tentu／- Maaf, sekarang nggak bisa
+
+@ERI_MST:102 PLY 9130a981
+"Maaf, sekarang nggak bisa."
+
+@ERI_MST:103 ERI 38ebb9d8
+"{V1421}{W10}Begitu...{W40} Dah."
+
+@ERI_MST:104 PLY 0bb330f8
+"Ah... Futami... Dia sudah pergi..."
+
+@ERI_MST:105 PLY f2fdc86a
+"Futami."
+
+@ERI_MST:106 ERI 0e821be6
+"{V1422}{W10}Oh,{W15} {Nm}"
+
+@ERI_MST:107 PLY 4c2b3add
+"Kamu nggak sibuk sekarang? Kalau begitu, mau ngobrol sebentar?"
+
+@ERI_MST:109 ERI bef95252
+"{V1423}{W10}Iya,{W30} {Ec}tidak masalah."
+
+@ERI_MST:110 ERI 7fd7685a
+"{V1424}{W10}Ah...{W45} sayang sekali.{W33} Aku ada urusan."
+
+@ERI_MST:111 ERI cc4c49f8
+"{V1425}{W3}Bicara denganku lagi{W2} nanti."
+
+@ERI_MST:112 PLY 14a743d7
+"Iya. Pasti."
+
+@ERI_MST:113 ERI 857d3855
+"{V1426}{W3}Kalau begitu,{W38} sampai jumpa."
+
+@ERI_MST:114 ERI 38054b78
+"{V1427}{W10}Sayang{W2} sekali{W2}...{W60} Aku{W8} harus balik ganti baju..."
+
+@ERI_MST:115 PLY 876a2929
+"Begitu..."
+
+@ERI_MST:116 ERI c0d7c07f
+"{V1428}{W5}Sampai jumpa,{W15} {Nm}."
+
+@ERI_MST:121 ERI eaf00e72
+"{V1429}{W10}{Nm},{W30} sedang apa?"
+
+@ERI_MST:122 ERI 259649c1
+"{V1430}{W10}Kalau kamu nggak sibuk,{W30} ayo kita ngobrol sebentar?"
+
+@ERI_MST:123.1 - 4a90b521
+{Ti0}- Tentu／- Maaf, sekarang nggak bisa
+
+@ERI_MST:124 ERI 55192a03
+"{V1431}{Ec}{W10}Fufu,{W30} itu yang ingin kudengar."
+
+@ERI_MST:125 ERI a44040a1
+"{V1432}{W10}Begitu...{W38} sayang{W2} sekali{W2}."
+
+@ERI_MST:126 ERI b67d2bbd
+"{V1433}{W10}Kalau begitu,{W30} sampai jumpa."
