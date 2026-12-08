@@ -1,0 +1,176 @@
+# MAO_TEL -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@MAO_TEL:10 PLY 31318805
+"Halo, ini rumah {Nm}."
+
+@MAO_TEL:12 MAO 46e26492
+"{V1352}{W4}Oh, {W8}{Nn}? {W10}Ini aku{W3}..."
+
+@MAO_TEL:13 PLY da55c070
+"Oh, Mao?"
+
+@MAO_TEL:16 MAO 98a863bb
+"{V1353}{W8}Maaf menelepon{W4}{W5} selarut{W5}{W5} ini{W2}{W2}{W2}."
+
+@MAO_TEL:17 PLY d07175ed
+"Bukan, nggak masalah, tapi ada apa?"
+
+@MAO_TEL:20 MAO 36061419
+"{V1354}{W20}Yah...{W84} um, {W45}soal{W5} kencan{W5}{W4} akhir{W4}{W4} pekan ini,{W41} ternyata aku{W1} nggak{W1} bisa{W1} datang{W1}, kamu{W1} tahu{W1}..."
+
+@MAO_TEL:21 PLY 96724a2a
+"Apa? Kenapa?"
+
+@MAO_TEL:23 MAO 8b3edf1d
+"{V1355}{W7}Ada{W2}{W1} hal{W2}{W1} yang benar-benar{W2}{W1} nggak{W2}{W1} bisa{W2}{W1} kubatalkan{W1}{W1}{W1}{W1}{W1}{W1},{W25} jadi..."
+
+@MAO_TEL:24 PLY 6c6b1e77
+"Oh... begitu..."
+
+@MAO_TEL:25 MAO f98d7740
+"{V1356}{W5}Maaf{W1} sekali{W1} ya{W1}{W1}..."
+
+@MAO_TEL:27 MAO bf58fe17
+"{Nn}, {V1357}{W12}Tanyakan{W5} lagi{W5} padaku{W5}{W4}. {W36}Mungkin {W16}aku bisa{W1} datang{W1} waktu itu{W1}{W1}{W1}{W1}{W1}, siapa{W1} tahu{W1}."
+
+@MAO_TEL:29 PLY 541c3cfd
+"Oke."
+
+@MAO_TEL:30 MAO 46bf2cea
+"{V1358}{W5}Sampai jumpa...{W55} Selamat malam."
+
+@MAO_TEL:31 PLY 41903989
+"Iya. Selamat malam."
+
+@MAO_TEL:34 PLY f75d6b6c
+(Sungguh kecewa...)
+
+@MAO_TEL:36 MAO ed6f75c8
+"{Nn}, {V1359}{W8}ini{W10} aku!"
+
+@MAO_TEL:37 PLY b7cef269
+"Oh, Mao. Ada apa?"
+
+@MAO_TEL:38 MAO ba83a9b6
+"{V1360}{W14}Jangan tanya 'Ada apa?' begitu! {W14}Kenapa{W1} kamu{W1} nggak datang{W4} hari{W1}{W1} ini?!"
+
+@MAO_TEL:39 PLY 6a228046
+"Ah!"
+
+@MAO_TEL:40 PLY c7d5a02f
+(Betul juga... Aku janjian dengan Mao...)
+
+@MAO_TEL:41 PLY 394c1f5d
+"S-sorry, Mao."
+
+@MAO_TEL:43 MAO f8f52120
+"{V1361}{W7}Sebelum{W4}{W3} minta maaf,{W4}{W3} sampaikan alasannya! Alasannya!"
+
+@MAO_TEL:44 PLY 3cd512cb
+"Maaf... Mao. Apa pun yang kukatakan cuma alasan belaka..."
+
+@MAO_TEL:45 MAO 153a7d96
+"{V1362}{W3}...Jujur{W1}{W1}, {W38}tahu{W3} nggak{W4} kamu{W2} sudah{W1} berapa{W4} lama{W2} aku menunggu{W1}{W1}{W1}{W2}{W1}{W1}{W2}{W2}?"
+
+@MAO_TEL:46 PLY 4f8d5470
+"Maaf! Maaf banget! Lain kali akan kuajak lagi. Tolong maafkan aku!"
+
+@MAO_TEL:47 MAO f4d1de63
+"{W2}...{W2}...{W2}"
+
+@MAO_TEL:49 MAO 14939577
+"{V1364}{W7}Kalau kamu ulangi lagi{W19}, kamu akan kena masalah besar."
+
+@MAO_TEL:50 PLY b7f60c52
+"Dimaafkan?"
+
+@MAO_TEL:52 MAO a190fb74
+"{V1365}{W6}...{W1}Kumaafkan{1} kamu{W1}{W1}."
+
+@MAO_TEL:53 PLY 8e394929
+"Makasih, Mao."
+
+@MAO_TEL:54 MAO a820f482
+"{V1366}{W6}Fiuh{W1}{W1}...{W95} Berteriak{W2}{W3}{W3}{W2} membuatku{W2} sedikit{W2} lega{W2}."
+
+@MAO_TEL:56 MAO 90e20bfd
+"{V1367}{W3}Selamat malam, {Nn}."
+
+@MAO_TEL:57 PLY 0906e9dc
+"Selamat malam, Mao..."
+
+@MAO_TEL:58 PLY 3c27ee02
+(Aku sebaiknya tidak mengulanginya lagi...)
+
+@MAO_TEL:59 MAO 73564d51
+"{V1368}{W6}Oh, {W10}{Nn}? {W20}Ini{W4} aku{W4},{W4} ini{W4} aku{W2}~"
+
+@MAO_TEL:60 PLY 3c4dc00a
+"Mao? Ada apa? Menelepon selarut ini."
+
+@MAO_TEL:61 MAO 9d5984df
+"{V1369}{W8}Hanya saja... {W46}{Nn}{W4}, aku{W3} ingin{W3} mendengar suaramu{W10}{W2}{W2}{W2}{W2}{W2}{W2}..."
+
+@MAO_TEL:62 PLY 7cb658b8
+"Hah...?"
+
+@MAO_TEL:63 MAO 581961a6
+"{V1370}{W12}Kamu{W3} sudah{W2} tidur{W2}? {W24}Maaf."
+
+@MAO_TEL:64 PLY 6b2e45cd
+"Bukan, belum tidur kok, jadi nggak masalah."
+
+@MAO_TEL:65 MAO 202dfe98
+"{V1371}{W27}Oke, {W34}bagus..."
+
+@MAO_TEL:66 PLY 286ca566
+(Ada apa dengan Mao? Suaranya terdengar murung...)
+
+@MAO_TEL:67 MAO 4f53d17b
+"{V1372}{W9}{Nn}{W4}, {W37}kamu nggak pernah{W8} mengalami{W2} malam{W2} yang agak{W3}{W3}{W3} sedih{W3}{W3}{W3}...{W10}?"
+
+@MAO_TEL:68 PLY a20e2fde
+"Hah? Nggak juga..."
+
+@MAO_TEL:69 MAO 6e7de75a
+"{V1373}{W6}Begitu{W2}..."
+
+@MAO_TEL:70 MAO 209356ba
+"{V1374}{W10}Aku,{W5} kalau{W3}...{W119} terlalu banyak memikirkan{W3}{W3}{W4}{W3}{W3}{W3}{W3}{W3}, {W39}aku tenggelam{W1} makin{W2} dalam{W2} dan{W2} makin{W2}{W2}{W2}{W1} dalam,{W50} dan kadang{W1}{W1}{W1}{W2}{W3}{W1}{W1}{W1}{W1}{W1} nggak bisa naik lagi."
+
+@MAO_TEL:71 PLY 542af83a
+"Begitu..."
+
+@MAO_TEL:72 MAO 9e190225
+"{V1375}{W5}Itu... bukan sepertiku{W2}{W1}{W1}{W1}{W1}{W1}{W1}, kuduga{W1}{W1}, tapi tetap saja."
+
+@MAO_TEL:73 PLY 80decc91
+"Mao..."
+
+@MAO_TEL:74 PLY c6105723
+"...Aku nggak tahu harus bilang apa saat seperti ini, tapi aku senang kamu menelepon."
+
+@MAO_TEL:75 MAO e9972a71
+"{Nn}, {V1376}{W11}Makasih... {W69}Aku{W7} juga{W67} senang{W2} bisa ngobrol{W2}{W3} dengan {Nn}{W3}{W3}{W2}{W2}{W2}{W2}."
+
+@MAO_TEL:76 MAO 0d80b9d5
+"......"
+
+@MAO_TEL:77 MAO e495a527
+"{V1378}...Iya, {W64}aku{W1} sudah{W1}{W1}{W1} oke.{W50} Merasa lebih baik."
+
+@MAO_TEL:78 PLY 2f15a205
+"Beneran? Mao?"
+
+@MAO_TEL:79 MAO 19048bf8
+"{V1379}Iya{W1}. {W58}Entah{W2}{W1}{W2} bagaimana, aku rasa{W2} bisa{W1} tidur{W1}."
+
+@MAO_TEL:80 MAO 4c6d2b09
+"{V1380}{W6}Setelah{W4} satu{W5} malam{W4}{W4} tidur,{W1} aku{W2} akan{W2} baik-baik{W2} saja{W2}{W2}. {W63}Selamat malam, {Nn}."
+
+@MAO_TEL:81 PLY 013385d3
+"Selamat malam, Mao."
+
+@MAO_TEL:82 PLY 1e947cde
+(Mao mau bersandar padaku...)
