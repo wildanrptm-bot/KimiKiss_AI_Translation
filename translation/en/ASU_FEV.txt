@@ -1,4 +1,4 @@
-# ASU_FEV -- Indonesian (in progress: entries 1-600 of 678).
+# ASU_FEV -- Indonesian translation complete (678 records).
 # Format: docs/translation-format.md
 
 @ASU_FEV:67 PLY 945fa3a3
@@ -1802,64 +1802,64 @@ Brak!
 "{V1135}{Fe9m4}Aduh, {W30}jangan bilang begitu..."
 
 @ASU_FEV:821 PLY 54a3786b
-"Ah, right!"
+"Ah, benar!"
 
 @ASU_FEV:822 ASU 1a89da9b
-"{V1136}{W10}Geez! {W20}Not you too, {Nm}!"
+"{V1136}{W10}Aduh!{W20} Kamu juga, {Nm}!"
 
 @ASU_FEV:823 PLY ef586f43
-"Sorry, sorry."
+"Maaf, maaf."
 
 @ASU_FEV:824 PLY de77d909
-"...So, what were you two doing?"
+"...Jadi, kalian berdua sedang apa?"
 
 @ASU_FEV:825 NAR d86d8b8f
-"{V1258}{W20}Asuka{W25} opened a jar of doubanjiang for me{Fe2}{Ec}."
+"{V1258}{W20}Asuka {W25}membukakan stoples doubanjiang untukku{Fe2}{Ec}."
 
 @ASU_FEV:826 ASU 20fdcfc9
-"{V1137}{Ts1}{F4}Ah! {Fe6}{Ec}{W20}You didn't have to say that..."
+"{V1137}{Ts1}{F4}Ah!{Fe6}{Ec}{W20} Tidak perlu diceritakan..."
 
 @ASU_FEV:827 NAR 26f8f221
-"{V1259}{Eo}{Fe6m4}You hardly ever use doubanjiang, and it's sticky,{Fe9}{W20} so {Fm3}{W20}I couldn't get the lid off with my strength..."
+"{V1259}{Eo}{Fe6m4}Kamu jarang memakai doubanjiang, dan tutupnya{Fe9}{W20} lengket{Fm3}{W20}, jadi aku tidak kuat membukanya..."
 
 @ASU_FEV:828 NAR cf8256f3
-"{V1260}{F3}But then {W10}Asuka walked by{W10} and gave it a little twist, {F4}and it just went pop, {F2}{Ec}{W5}right open~!"
+"{V1260}{F3}Tapi Asuka{W10} lewat {W10}dan memutarnya sedikit{F4}, lalu langsung {F2}{Ec}{W5}terbuka!"
 
 @ASU_FEV:829 PLY a1218c0c
-"Ahahaha, that's good."
+"Ahahaha, lucu sekali."
 
 @ASU_FEV:830 NAR a67612ef
-"{V1261}Yes!"
+"{V1261}Iya!"
 
 @ASU_FEV:831 ASU 8a94c51e
-"{V1138}{Fe8m4}Geez! {W15}Why would you tell him that?!"
+"{V1138}{Fe8m4}Aduh! Kenapa{W15} kamu menceritakan itu kepadanya?!"
 
 @ASU_FEV:832 NAR 63649dd0
-"{V1262}{Eo}{F4}Huh? {Fe9m6}{W80}Was that bad{W10}...{W30} of me?"
+"{V1262}{Eo}{F4}Hah? {Fe9m6}{W80}Memangnya itu{W10}...{W30} salah?"
 
 @ASU_FEV:833 ASU 199a37a5
-"{V1139}{F6}It's not bad{W10}...{Fe9m4}{W30} but being strong even{W10} though I'm a girl,{Ec}{Fe6}{W20} that's nothing to brag about..."
+"{V1139}{F6}Bukan salah..{W10}. tapi{Fe9m4}{W30} kekuatan seperti itu {W10}bukan sesuatu yang bisa{Ec}{Fe6}{W20} kubanggakan sebagai perempuan..."
 
 @ASU_FEV:834 NAR be13b726
-"{V1263}{W30}Really? ...{Fm4}{W25}I think you're wonderful, Asuka...{Fm3}{W15}"
+"{V1263}{W30}Benarkah? {Fm4}{W25}Menurutku kamu hebat, Asuka...{Fm3}{W15}"
 
 @ASU_FEV:835 ASU 9490783d
-"{V1140}Oh, {W40}thanks. {Fm4}{W70}That makes me happy, but {Ec}{Fm9}that's not the point{W20}...{Eo}{W30} Geez..."
+"{V1140}Oh, terima{W40} kasih{Fm4}{W70}. Aku senang mendengarnya,{Ec}{Fm9} tapi bukan itu maksudku{W20}..{Eo}{W30}. Aduh..."
 
 @ASU_FEV:836 PLY bf3a1bc0
-"Ahaha, that's so Narumi."
+"Ahaha, itu memang Narumi."
 
 @ASU_FEV:837 ASU a95bc90c
-"{V1141}{Fe6m4}{Ts1}...Why in front of you...{W30} {Nm}...{Ec}"
+"{V1141}{Fe6m4}{Ts1}...Kenapa harus di depanmu..{W30}.{Nm} ...{Ec}"
 
 @ASU_FEV:838 PLY a13079bb
-(It's hot already this morning...)
+(Pagi ini sudah panas...)
 
 @ASU_FEV:839 PLY f3b9e05a
-(If only a breeze would blow, it'd cool down a little...)
+(Andai angin bertiup, pasti sedikit lebih sejuk...)
 
 @ASU_FEV:840 PLY 26ab2977
-(Well, things don't go that well...)
+(Yah, mana bisa berharap begitu...)
 
 @ASU_FEV:845 ASU 6ceb6beb
 "{V1142}{W10}Eek!"
@@ -1868,169 +1868,169 @@ Brak!
 "Ah?!"
 
 @ASU_FEV:848 PLY 4fa82b16
-(A d-divine wind!!)
+(Angin ilahi!!)
 
 @ASU_FEV:849 ASU 4e6e3fbc
-"{V1143}{W20}Geez...{W30} blowing up out of nowhere..."
+"{V1143}{W20}Aduh...{W30} tiba-tiba bertiup dari mana..."
 
 @ASU_FEV:850 ASU 7bd65c12
 "{V1144}{F4}Ah! {Nm}..."
 
 @ASU_FEV:851 PLY 5b508514
-"H-hey."
+"H-hai."
 
 @ASU_FEV:852 ASU ae43754f
-"{V1145}{W10}Ahaha, {S}{W40}did you see?"
+"{V1145}{W10}Ahaha, kamu{S}{W40} melihatnya?"
 
 @ASU_FEV:853 PLY 37d310f2
-"A-a little..."
+"S-sedikit..."
 
 @ASU_FEV:854 ASU 38c36791
-"{V1146}{Sd}R-{W25}right. {Ec}{W30}Sorry."
+"{V1146}{Sd}B-{W25}benar.{Ec}{W30} Maaf."
 
 @ASU_FEV:855 PLY 2aea87e5
-"N-no, you don't need to apologize."
+"T-tidak perlu minta maaf."
 
 @ASU_FEV:856 ASU a7ca3c24
-"{V1147}Ahaha, {W20}right."
+"{V1147}Ahaha, benar{W20} juga."
 
 @ASU_FEV:857 ASU 6ccfc4d3
-"{V1148}W-{W30}well, see ya{Ec}."
+"{V1148}Y-yah{W30}, sampai nanti{Ec}."
 
 @ASU_FEV:858 PLY 4c7ff2b4
-(I got lucky there, yeah.)
+(Tadi aku beruntung, ya.)
 
 @ASU_FEV:860 NAN 99060636
-"{V0613}{W10}Ah, {W15}Big Bro! {W20}{Ec}Perfect timing~!"
+"{V0613}{W10}Ah,{W15} Kakak!{W20}{Ec} Pas sekali~!"
 
 @ASU_FEV:861 PLY 8df06e92
-"Nana? What's up?"
+"Nana? Ada apa?"
 
 @ASU_FEV:862 NAN c1109a1f
-"{V0614}I borrowed a puzzle ring{W20} from Naru, but {W30}{Fm6}it's too hard and I can't solve it. {W40}{Fm4}Big Bro, {W10}you try~!"
+"{V0614}Aku meminjam cincin teka-teki{W20} dari Naru, tapi {W30}{Fm6}susah sekali dan aku tidak bisa membukanya{W40}{Fm4}. Kakak, {W10}coba deh~!"
 
 @ASU_FEV:863 PLY 072acabd
-"Oh, a puzzle ring. Let's see..."
+"Oh, cincin teka-teki. Coba kulihat..."
 
 @ASU_FEV:864 PLY 60ab8506
-"What is this, a sculpture...? Is this really a puzzle ring?"
+"Apa ini, patung...? Ini benar cincin teka-teki?"
 
 @ASU_FEV:865 NAN 11604834
-"{V0615}Yep! {W25}It is. {Fm4}{W15}They say all the {W5}new {W5}puzzle rings {W20}{F3}look like this now."
+"{V0615}Iya! Benar{W25}. Katanya{Fm4}{W15} cincin teka-teki{W5} {W5}yang baru sekarang{W20}{F3} bentuknya begini."
 
 @ASU_FEV:867 PLY feba7c2b
-"Oh, is that so? Cool."
+"Oh, begitu? Keren."
 
 @ASU_FEV:868 PLY 50b47e04
-"But weren't you working on that same puzzle ring the other day, too?"
+"Tapi bukankah tempo hari kamu mengerjakan cincin teka-teki yang sama?"
 
 @ASU_FEV:869 NAN 0f921500
-"{V0616}Ehehe, {W40}{Ec}because {W20}I can't solve it..."
+"{V0616}Ehehe, soalnya{W40}{Ec} aku {W20}tidak bisa membukanya..."
 
 @ASU_FEV:870 PLY 666769b0
-"Can't be helped. Let me try."
+"Tidak apa-apa. Biar kucoba."
 
 @ASU_FEV:871 PLY 6120c506
-"Let's see..."
+"Coba kulihat..."
 
 @ASU_FEV:872 SYS 99181656
-{Ti0}{Ti2}Clink clink clink...
+{Ti0}{Ti2}Klink klink klink...
 
 @ASU_FEV:873 PLY 0538ddb1
-"Hmm... it's tough......"
+"Hmm... susah sekali..."
 
 @ASU_FEV:874 PLY 91820b6e
-"Push this in here... and like this..."
+"Dorong bagian ini ke dalam... lalu begini..."
 
 @ASU_FEV:875 PLY 657b12df
-"No good? Then the other way, like this..."
+"Tidak bisa? Kalau begitu, arah sebaliknya... begini..."
 
 @ASU_FEV:876 NAN e1c72544
-"{V0617}{Mo}{W10}Big Bro, {W40}{Ec}aren't you done yeeet~?"
+"{V0617}{Mo}{W10}Kakak, belum{W40}{Ec} selesai juga~?"
 
 @ASU_FEV:877 PLY 63372e20
-"You're noisy, just wait quietly... Hm? That's it!"
+"Jangan berisik, tunggu saja... Hm? Ketemu!"
 
 @ASU_FEV:879 PLY f4fec691
-"Nana, lend me this for a bit!"
+"Nana, pinjam ini sebentar!"
 
 @ASU_FEV:880 NAN 97b5c779
-"{V0618}...Okay, {W15}but it's Naru's, {F3}so give it back properly."
+"{V0618}...Oke, tapi{W15} ini punya Naru,{F3} jadi kembalikan baik-baik."
 
 @ASU_FEV:881 PLY e5b4715d
-"I know. I'll take it apart perfectly and return it."
+"Tahu. Akan kubongkar sampai tuntas lalu kukembalikan."
 
 @ASU_FEV:882 NAN 28da0a39
-"{V0619}{F2}Really?! {W15}{Ec}Then I'll look forward to it."
+"{V0619}{F2}Benarkah?!{W15}{Ec} Kalau begitu, aku menantikannya."
 
 @ASU_FEV:883 PLY 1dbc66aa
-(Hiiragi should definitely be able to solve it...)
+(Hiiragi pasti bisa memecahkannya...)
 
 @ASU_FEV:884 ASU 9355a069
-"{V1149}Oh, {Nm}, what are you doing?"
+"{V1149}Oh,{Nm} , sedang apa?"
 
 @ASU_FEV:885 PLY 60e77a75
-"Oh, Sakino. Well... a puzzle ring..."
+"Oh, Sakino. Begini... cincin teka-teki..."
 
 @ASU_FEV:886 ASU 0a184ebe
-"{V1150}Huh? {Fm3}{W25}A puzzle ring? {Ec}{Fe2}{W25}Let me try, let me try! {Eo}{W30}I love those!"
+"{V1150}Hah? {Fm3}{W25}Cincin teka-teki{Ec}{Fe2}{W25}? Coba kulihat! Aku suka {Eo}{W30}benda begitu!"
 
 @ASU_FEV:887 PLY f8accfc9
-"Really? So you're good at them...?"
+"Benarkah? Berarti kamu pandai memecahkannya...?"
 
 @ASU_FEV:888 ASU 451993ce
-"{V1151}Nope, {W20}not at all."
+"{V1151}Tidak, sama{W20} sekali tidak."
 
 @ASU_FEV:889 ASU c2031e74
-"{V1152}{W10}Not that I'm proud of it, {W30}but I've never gotten one apart."
+"{V1152}{W10}Bukan untuk dibanggakan, tapi aku {W30}belum pernah berhasil membongkar satu pun."
 
 @ASU_FEV:890 PLY 04733997
 "Hahaha."
 
 @ASU_FEV:891 ASU 0578a80b
-"{V1153}But {W5}let me try! Please!"
+"{V1153}Tapi {W5}biar kucoba! Kumohon!"
 
 @ASU_FEV:892 PLY af3fd175
-"Sure, but it's hard."
+"Boleh, tapi susah."
 
 @ASU_FEV:893 PLY 524bf020
-"Here."
+"Nih."
 
 @ASU_FEV:894 ASU 8828b6ea
-"{V1154}Whoa, {W30}cool! {Fe9m6}{W40}It's not {W25}like the puzzle rings {W15}I imagined."
+"{V1154}Wah, keren{W30}! Tidak{Fe9m6}{W40} seperti{W25} cincin teka-teki yang {W15}kubayangkan."
 
 @ASU_FEV:895 ASU fa6e576c
-"{V1155}{Fe9m3}{Ec}Look the other way. {W40}{Eo}It's hard {W30}with you watching..."
+"{V1155}{Fe9m3}{Ec}Lihat ke arah lain.{W40}{Eo} Susah kalau{W30} kamu menonton..."
 
 @ASU_FEV:896 PLY 5b4bd151
-"R-really? Okay..."
+"B-benarkah? Oke..."
 
 @ASU_FEV:897 ASU 0c891316
-"{V1156}Let's {W30}see, {W40}this part {W30}goes like this..."
+"{V1156}Coba {W30}kulihat{W40}, bagian{W30} ini begini..."
 
 @ASU_FEV:898 ASU fa8cb0aa
-"{V1157}This part goes like this, so..."
+"{V1157}Bagian ini begini, jadi..."
 
 @ASU_FEV:899 ASU 36ded92e
-"{V1158}Hmm{W20}... {W20}it's not working..."
+"{V1158}Hmm{W20}...{W20} tidak berhasil..."
 
 @ASU_FEV:900 ASU 69f18904
-"{V1159}Geez{W25}, {W25}I'm getting mad..."
+"{V1159}Aduh{W25}, {W25}aku mulai kesal..."
 
 @ASU_FEV:901 ASU 295ee26e
-"{V1160}Come on{W15}, {W25}you!"
+"Ayo{V1160} dong, terbukalah{W15}{W25}!"
 
 @ASU_FEV:902 PLY d7f69e49
-"Ah! Sakino! Pulling on it won't get it apart!"
+"Ah! Sakino! Menarik-nariknya tidak akan membuatnya terbuka!"
 
 @ASU_FEV:903 ASU e1d3ec0e
-"{V1161}{W20}Ahaha, {S}{Eo}{Fe9}{W40}you're right."
+"{V1161}{W20}Ahaha,{S}{Eo}{Fe9}{W40} benar juga."
 
 @ASU_FEV:904 ASU a2508b2d
-"{V1162}{W10}Here, take it back. {Ec}{W30}It won't {W5}come apart at all. {Eo}{W15}Boring."
+"{V1162}{W10}Nih, ambil kembali. Sama{Ec}{W30} sekali tidak{W5} bisa dibongkar. Membosankan{Eo}{W15}."
 
 @ASU_FEV:905 ASU 93c42851
-"{V1163}{F3}See ya, {Nm}."
+"Sampai{V1163}{F3} nanti,{Nm} ."
 
 @ASU_FEV:906 PLY d36729f3
-(Ah, she's gone... Hiiragi, where are you?)
+(Ah, dia sudah pergi... Hiiragi, kamu di mana?)
