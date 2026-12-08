@@ -1,0 +1,389 @@
+# ASU_KOK_B -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_KOK_B:22 PLY 543c0bea
+(...Kutemu Sakino di Walkway.)
+
+@ASU_KOK_B:41 PLY 522e5ce1
+"Hai, Sakino. Untung cuacanya jadi cerah."
+
+@ASU_KOK_B:43 ASU ddbb10b3
+"{V1220}Iya."
+
+@ASU_KOK_B:45 ASU 83d60dd5
+"{V1221}Barusan kuantarkan pemain{W35} Kibito Commercial{W2}{W3} ke Ruang Ganti,{W2}{W3}{W32} badan mereka semua{W5} besar-besar.{W25} Kelihatannya{W3} bagus banget."
+
+@ASU_KOK_B:48 ASU ea2630d2
+"{V1222}Ahaha,{W40} hanya melihatnya saja aku sudah kewalahan{W3}."
+
+@ASU_KOK_B:49 PLY 53e8f9c1
+"Yah, memang mereka sampai delapan besar nasional."
+
+@ASU_KOK_B:50 ASU a5e2b09c
+"{V1223}Iya...{W60} Tapi,{W60} semoga semua orang berjuang sekuat hati."
+
+@ASU_KOK_B:51 PLY 851b6dc4
+"Iya."
+
+@ASU_KOK_B:52 ASU b0446936
+"{V1224}Ayo, {Nm},{W25} kita{W3} sambut mereka!"
+
+@ASU_KOK_B:53 PLY c861944e
+"Oke! Ayo!"
+
+@ASU_KOK_B:59 SYS a07707d1
+Dan begitulah pertandingan undangan antara SMA Kibina dan Kibito Commercial dimulai.
+
+@ASU_KOK_B:60 SYS 58d77d04
+SMA Kibina bermain lebih bagus dari dugaan siapa pun melawan tim kuat Kibito Commercial.
+
+@ASU_KOK_B:61 SYS 1fee083e
+Meski lawan tidak main penuh dalam pertandingan undangan, babak pertama berakhir 0-0.
+
+@ASU_KOK_B:64 PLY 307a0814
+"Semua orang main bagus."
+
+@ASU_KOK_B:65 ASU dd99dd2a
+"{V1225}Iya!{W33} {Eo}Fokus mereka{W5} belum buyar,{W30} jadi kupikir{W2} peluangnya akan datang."
+
+@ASU_KOK_B:67 ASU 0f399179
+"{V1226}Permainan tim kita bagus,{W10} jadi pihak{W3} lawan sepertinya bingung."
+
+@ASU_KOK_B:68 SYS 8b33887e
+Babak kedua dimulai.
+
+@ASU_KOK_B:69 SYS 021c88d1
+...Tapi entah soal stamina atau teknik, kita terdorong mundur sedikit demi sedikit...
+
+@ASU_KOK_B:70 SYS 3c76452c
+SMA Kibina terpuruk ke pertahanan penuh.
+
+@ASU_KOK_B:71 SYS bf242618
+Lalu, pada menit ke-34 babak kedua.
+
+@ASU_KOK_B:73 ASU abe8edcc
+"{V1227}Ah..."
+
+@ASU_KOK_B:74 SYS ca61eaac
+Kibito Commercial akhirnya mencetak gol.
+
+@ASU_KOK_B:75 ASU 610adbc5
+"{V1228}Baru{W2} satu gol...{W40} semuanya,{W10} bertahan..."
+
+@ASU_KOK_B:76 SYS 50274cbc
+Tapi untuk melewati krisis ini, kita butuh sesuatu yang bisa mengubah keadaan sepenuhnya.
+
+@ASU_KOK_B:77 SYS b9a44894
+Sesuatu...
+
+@ASU_KOK_B:78 SYS 17d3de03
+Andai Sakino bisa bermain...
+
+@ASU_KOK_B:79 SYS 3954c598
+Kurasa bukan hanya aku yang memikirkan itu... Semua yang datang menyemangati pasti memikirkannya juga.
+
+@ASU_KOK_B:80 SYS 00fae977
+...Dan para pemain di lapangan pun sama.
+
+@ASU_KOK_B:81 ASU 7de30802
+"{V1229}Ah,{W60} kapten dan yang lain{W3} sedang memohon{W3} kepada pelatih.{W2}{W43} Di tengah{W5} pertandingan..."
+
+@ASU_KOK_B:84 TOM 8fad33f3
+"{V0184}Sakino, {W15}ternyata di sini!{W30} {F8}Seharusnya kamu{W3} nggak meninggalkan bangku cadangan!"
+
+@ASU_KOK_B:86 ASU 1cb33d24
+"{V1230}Ah...{W35} {Ec}{W5}{F9}{Eo}Kupikir akan kusambung dari belakang...{W45} {F6}Soalnya{W10} kupikir tetap di{W2} bangku{W2} itu kurang baik..."
+
+@ASU_KOK_B:87 TOM c418daba
+"{V0185}Sakino,{W30} itu memang pemikiranmu,{W10} tapi para pemain sepertinya tidak setuju."
+
+@ASU_KOK_B:88 ASU 54f1ae0c
+"{V1231}Apa?!"
+
+@ASU_KOK_B:89 TOM 1a98501e
+"{V0186}Mereka ingin kamu masuk lapangan.{W23} Katanya untuk membalas gol{W25} mereka butuh{W5} kekuatanmu{W3}."
+
+@ASU_KOK_B:90 TOM 4753cf77
+"{V0187}...Di atas segalanya,{W10} mereka ingin{W2} berdiri di lapangan yang sama{F3}{W10} denganmu, yang{W2} berjuang keras bersama mereka."
+
+@ASU_KOK_B:91 ASU 1b8f203f
+"{V1232}Semuanya..."
+
+@ASU_KOK_B:92 ASU 833aec7a
+"{V1233}Aku sangat senang.{W60} Terima kasih..."
+
+@ASU_KOK_B:93 TOM b64b2000
+"{V0188}Ayo,{W33} {Ec}tunda ucapannya{W2} sampai kamu mencetak{W2} gol.{W15} {F9}{Eo}Kalau tidak cepat,{W10} pelatih{W5} akan marah."
+
+@ASU_KOK_B:94 ASU 1544c19a
+"{V1234}Siap!"
+
+@ASU_KOK_B:95 ASU d7819e37
+"{Nm}, {V1235}aku..."
+
+@ASU_KOK_B:96 PLY bd9cdaf6
+"Ingat jimatnya. Kamu pasti bisa, Sakino... Percaya diri!"
+
+@ASU_KOK_B:99 ASU 08e9bfb6
+"{V1273}Iya!{W3} Aku pergi!"
+
+@ASU_KOK_B:101 TOM 95f3337f
+"{V0191}Hmm,{W50} kamu berani juga, {Nm}.{W30} {F3}Jimat{W10} apa itu?"
+
+@ASU_KOK_B:102 PLY 1d5419f8
+"B-Bu Kawada... tolong pura-pura nggak mendengar..."
+
+@ASU_KOK_B:103 SYS cebedc28
+Di menit ke-37 babak kedua, Sakino akhirnya melangkah ke lapangan!
+
+@ASU_KOK_B:104 SYS 6d1e4500
+Sakino menghubungkan lini tengah yang mulai lelah dan mendorong permainan ke wilayah Kibito Commercial.
+
+@ASU_KOK_B:105 SYS 9b2438b2
+Pemain dan pelatih Kibito Commercial terkejut ada cewek di lapangan, tapi hanya sampai bola itu beberapa kali disentuhnya.
+
+@ASU_KOK_B:106 SYS 5fef5a71
+Melihat gerakannya, mereka mengerti ini bukan pergantian baik hati untuk memberi pemain cadangan (apalagi seorang cewek) waktu main.
+
+@ASU_KOK_B:107 SYS 873ad9a0
+Ini pergantian pemain yang dibuat untuk benar-benar mencetak gol.
+
+@ASU_KOK_B:108 SYS 556269e8
+...Dan tepat setelah waktu tambahan dimulai, lewat bola mati cepat, Sakino mengirim operan cemerlang.
+
+@ASU_KOK_B:109 SYS 6ba7e16c
+Tendangan kapten masuk.
+
+@ASU_KOK_B:110 PLY 880deb28
+"Iyaaa!"
+
+@ASU_KOK_B:111 TOM f03a8666
+"{V0192}Berhasil!{W5} Sakino!{W15} Operan{W3} bagus!"
+
+@ASU_KOK_B:113 SYS 50e9e362
+Lalu peluit akhir. SMA Kibina berhasil bermain imbang secara luar biasa melawan Kibito Commercial.
+
+@ASU_KOK_B:140 - 40ed030b
+Ryou
+
+@ASU_KOK_B:142 EX1 544b6881
+"{V1010}Sakino!{W30} Operan bagus!"
+
+@ASU_KOK_B:143 - d485921b
+Toshi
+
+@ASU_KOK_B:144 EX2 21eb88bb
+"{V1109}Kutahu{W5} kamu{W5} pasti bisa!"
+
+@ASU_KOK_B:146 ASU 7e71e5e7
+"{V1274}Makasih!{W20} Makasih, semuanya!"
+
+@ASU_KOK_B:150 PLY 43b983ac
+(Sakino... selamat...)
+
+@ASU_KOK_B:151 PLY 368e0e6a
+(Aku juga akan mencari keberanian dan menyampaikannya. Perasaanku...)
+
+@ASU_KOK_B:153 ASU cff162e7
+"{V1275}Maaf bikin nunggu, {Nm}."
+
+@ASU_KOK_B:154 PLY 186eeab3
+"Perayaannya hebat sekali setelah pertandingan."
+
+@ASU_KOK_B:155 ASU 299746d7
+"{V1276}Iya.{W30} Aku nggak bisa lepas. Maaf."
+
+@ASU_KOK_B:156 PLY ea369809
+"Kamu bintang hari ini, Sakino."
+
+@ASU_KOK_B:157 ASU 74fb469b
+"{V1277}Meski begitu...{W30} pelatih{W2} Kibito Commercial{W3} itu benar-benar melelahkanku.{W60} {Fe9}{Eo}{Sp}\"Datanglah ke sekolah kami!{W35} Aku akan melatihmu!\" Terus-terusan katanya..."
+
+@ASU_KOK_B:158 PLY 02e1c877
+"Apa?! Jangan-jangan..."
+
+@ASU_KOK_B:159 ASU a9476bb6
+"{V1278}...Oh,{W30} aku nggak akan pergi.{W25} {Ec}Pindah sekolah...{W30} itu terlalu kesepian."
+
+@ASU_KOK_B:160 PLY 897d5542
+"Iya... betul."
+
+@ASU_KOK_B:161 ASU 7b481f2c
+"{V1279}Tapi{W22} dia bilang akan memperkenalkanku ke beberapa{W3} orang{W3} penting di sepak bola wanita."
+
+@ASU_KOK_B:162 PLY 6844ceea
+"Beneran? Bagus sekali."
+
+@ASU_KOK_B:163 ASU 49237a3c
+"{V1280}Iya."
+
+@ASU_KOK_B:164 PLY 7f11f8f8
+"...Jadi, ke tepi sungai, yuk?"
+
+@ASU_KOK_B:165 ASU eb30141c
+"{V1281}Hah?{W30} Tepi sungai?{W70} {F9}{m3}Kan{W3} hari ini nggak latihan...?"
+
+@ASU_KOK_B:166 PLY c2b1fae9
+"...Sakino. Hari ini, tolong ke tepi sungai demi aku. Ada yang ingin kusampaikan."
+
+@ASU_KOK_B:167 ASU f8f91761
+"{V1282}Oh..."
+
+@ASU_KOK_B:170 ASU 462d26d1
+"{V1283}Matahari{W15} terbenamnya{W3} indah..."
+
+@ASU_KOK_B:172 ASU af341735
+"{V1284}...Senja ini{W25} sudah{W3} kita lihat bersama{W15} berkali-kali{W3} selama latihan."
+
+@ASU_KOK_B:173 ASU dafd3cd8
+"{Nm}, {V1285}terima kasih{W5} sudah{W3} menemaniku latihan{W30} {Ec}selama ini."
+
+@ASU_KOK_B:174 PLY 2a228818
+"Bukan cuma sampai sekarang. Mulai sekarang juga... kita akan selalu bersama."
+
+@ASU_KOK_B:175 ASU 0f557658
+"{V1286}{Nm}..."
+
+@ASU_KOK_B:177 ASU b4e8c55a
+"{V1287}...Jadi,{W38} apa yang{W3} ingin kamu sampaikan...{W15} {F3}{Eo}?"
+
+@ASU_KOK_B:178 PLY 0c25b1e1
+"...Sakino, itu pertandingan yang hebat."
+
+@ASU_KOK_B:179 ASU 2fd6f53a
+"{V1288}Terima kasih, {Nm}."
+
+@ASU_KOK_B:180 PLY be3d5009
+"Karier sepak bolamu akan segera mekar."
+
+@ASU_KOK_B:181 PLY 5bb89328
+"...Kamu pasti akan jadi pemain luar biasa yang ditonton seluruh dunia."
+
+@ASU_KOK_B:182 ASU 483fa45c
+"{V1289}Iya...{W53} Aku{W5} {F3}{Ec}sangat senang kalau bisa."
+
+@ASU_KOK_B:183 PLY c923fc8d
+"Melihatmu menyentuh dahi saat bermain membuatku sangat senang."
+
+@ASU_KOK_B:184 PLY 8c056a19
+"...Aku merasa seperti bermain sepak bola bersamamu."
+
+@ASU_KOK_B:185 ASU 66983e22
+"{V1290}Iya.{W60} {Ec}Kita memang bersama."
+
+@ASU_KOK_B:186 ASU ca3270f2
+"{V1291}Kalau kuingat jimatmu, {Nm},{W40} itu memberiku {F3}{Ec}keberanian{W3} yang besar."
+
+@ASU_KOK_B:187 ASU c2b967b8
+"{V1292}Sama seperti waktu belajar ujian,{W52} itu membuatku tenang{W33} dan melihat sekeliling{W5} {F2}{Ec}."
+
+@ASU_KOK_B:188 PLY 98d86410
+"Sakino..."
+
+@ASU_KOK_B:189 PLY 61b97a11
+"Sakino... aku menyukaimu."
+
+@ASU_KOK_B:191 ASU 75c72347
+"{V1293}Oh..."
+
+@ASU_KOK_B:192 PLY 3a5a8c0d
+"Aku menyukaimu..."
+
+@ASU_KOK_B:193 ASU 89b7d23e
+"{Nm}...{V1294}{W110} Terima kasih...{W55} {Ec}Aku sangat senang..."
+
+@ASU_KOK_B:194 ASU e427f09c
+"{V1295}Ehehe,{W115} kupikir kamu tak akan pernah bilang menyukaiku.{W50} {Ec}Sekali{W2} pun."
+
+@ASU_KOK_B:195 PLY d9372ba1
+"Kenapa?"
+
+@ASU_KOK_B:197 ASU d5551ef1
+"{V1296}...Karena kupikir{W50} aku bukan{W2} tipe{W5} kamu."
+
+@ASU_KOK_B:198 ASU 4d4ec24a
+"{V1297}Aku jelek belajarnya,{W40} dan{W30} hanya bermain sepak bola...{Eo}"
+
+@ASU_KOK_B:199 PLY 3f5903cd
+"Bukan begitu..."
+
+@ASU_KOK_B:200 ASU f6448000
+"{V1298}Bukan.{W33} Aku...{W35} aku takut.{W85} {Eh}Kutakut{W45} suatu saat{W2} {Nm} memintaku{W2} jadi{W3} teman saja..."
+
+@ASU_KOK_B:201 ASU d3a2f623
+"{V1299}Jadi,{W100} saat kamu bilang kesepian{W10} nggak bisa belajar{W17} bareng lagi,{W45} {Eo}aku{W3} sangat{W3} senang."
+
+@ASU_KOK_B:202 ASU 035c53c9
+"{V1300}...Karena{W40} aku merasakan hal yang sama."
+
+@ASU_KOK_B:203 ASU 582db23b
+"{V1301}Aku menyukai sepak bola, tapi{W50} waktu yang bisa kuhabiskan{W2} denganmu makin pendek,{W50} {Ec}aku kesepian,{W60} dan itu menyakitkan..."
+
+@ASU_KOK_B:204 ASU 49b65b5f
+"{V1302}Aku bilang pada diriku, kita masih bisa bersama{W45} kecuali setelah sekolah...{W50} {Ec}tapi aku tetap{W3} kesepian..."
+
+@ASU_KOK_B:207 ASU 4309aa13
+"{V1303}Di lorong,{W50} di Lapangan{W95} Sekolah,{W95} {Eo}aku selalu{W35} mencarimu{W13}..."
+
+@ASU_KOK_B:208 ASU 981a139c
+"{V1304}{Nm}..."
+
+@ASU_KOK_B:209 ASU 72369cee
+"{V1305}Aku{W135} menyukaimu...{W90} Karena kamu ada,{W5} aku bisa berjuang."
+
+@ASU_KOK_B:210 ASU c628c48e
+"{V1306}Tanpamu,{W30} aku tidak{W3} bisa apa-apa."
+
+@ASU_KOK_B:211 ASU 664369e7
+"{V1307}Sebesar itu...{W60} {Ec}aku menyukai{W3}mu."
+
+@ASU_KOK_B:212 PLY e464a34c
+"Aku juga menyukaimu. ...Benar-benar menyukaimu!"
+
+@ASU_KOK_B:213 ASU 772ff49f
+"{V1308}{Nm}!"
+
+@ASU_KOK_B:217 PLY 42c2d7b6
+"Aku menyukaimu..."
+
+@ASU_KOK_B:218 ASU 71430805
+"{V1309}Aku sangat menyukaimu...{W8}"
+
+@ASU_KOK_B:220 ASU 8f3eb9cc
+"{V1310}Hehe,{W105} begini,{W60} rasanya seperti{W3} merayakan{W13} gol."
+
+@ASU_KOK_B:221 PLY 892f190a
+"Betul, aku mencetak gol di hatimu."
+
+@ASU_KOK_B:222 ASU b8652aad
+"{V1311}...Iya,{W60} masuk.{W60} Tendanganmu."
+
+@ASU_KOK_B:227 SYS 737242bd
+{V5055}{c4}...Beberapa waktu setelah itu,{W30} aku{W8} terpilih{W30} ke tim nasional sepak bola wanita Jepang.
+
+@ASU_KOK_B:228 SYS 35844d78
+{V5056}{c4}Seleksi yang tidak biasa dari sekolah tak dikenal,{W30} jadi sempat{W4} heboh besar,{W30} tapi sekarang{W3} sudah tenang.
+
+@ASU_KOK_B:229 SYS ea6db6c1
+{V5057}{c4}Sepak bola{W3} wanita{W15} memang jauh kurang{W3} mendapat perhatian{W3} daripada{W3} putra,{W6}{W8} kan{W5}.{W2}
+
+@ASU_KOK_B:230 SYS 6b55914b
+{V5058}{c4}Latihan{W6} di level yang belum pernah kutahu,{W3}{W3}{W66} pertandingan penuh tekanan...
+
+@ASU_KOK_B:231 SYS a434b5b6
+{V5059}{c4}Hampir beberapa kali kulepas,{W51} tapi{W30} kamu selalu{W3} mendukungku.
+
+@ASU_KOK_B:232 SYS 28d3f9c2
+{V5060}{c4}Selama kamu menontonku,{W30} operan apa pun,{W24} tendangan apa pun bisa kuarahkan tepat.
+
+@ASU_KOK_B:233 SYS 9cd9c65f
+{V5061}{c4}'Jadi,{W39} aku ingin memberikan{W4} medali emas ini{W30} kepadamu{W4}.'
+
+@ASU_KOK_B:234 SYS 9a91359f
+{V5062}{c4}'...Bukan,{W30} terimalah.{W60} Ini berharga,{W33} tapi{W4} suatu saat{W6} akan kembali{W3} kepadaku{W3}.'
+
+@ASU_KOK_B:235 SYS 198df0d4
+{V5063}{c4}'Terima kasih,{W63} aku{W3} menyukaimu.'
+
+@ASU_KOK_B:236 SYS a409c15a
+Belum diurutkan ke dalam file.
