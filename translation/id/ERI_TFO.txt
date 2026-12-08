@@ -1,0 +1,206 @@
+# ERI_TFO -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_TFO:41 ERI 6c74fcc7
+"{V0692}Selamat pagi, {Nm}."
+
+@ERI_TFO:43 PLY daeef43c
+"Ah! F-Futami!"
+
+@ERI_TFO:46 ERI 763a32e3
+"{V0693}Memungkiri{W10} janji kita{W5} seperti itu,{W20} permainan yang bagus."
+
+@ERI_TFO:47 ERI 75d30557
+"{V0694}Sebenarnya{W3} ada{W3} penjelasan apa untukmu?"
+
+@ERI_TFO:48 PLY b7566179
+"Maaf... Futami."
+
+@ERI_TFO:49 PLY b8491b67
+"Um... ada urusan mendadak, dan aku akhirnya ke sana."
+
+@ERI_TFO:50 PLY 926edea6
+"Aku berniat kabari kamu, Futami, tapi nggak menemukanmu..."
+
+@ERI_TFO:51 ERI 2703d6b9
+"{V0695}...Begitu.{W35} Jadi itu yang terjadi."
+
+@ERI_TFO:54 ERI 11245f56
+"{V0696}Kalau itu soalnya,{W30} mau bagaimana lagi."
+
+@ERI_TFO:55 ERI 5353f8b7
+"{V0697}Selepagi begini{W3}, dengan percakapan seperti ini,{W20} memang kekhilafan.{W35} {Eo}Jangan tersinggung."
+
+@ERI_TFO:56 PLY 06c2f172
+"I-iya. Nggak masalah."
+
+@ERI_TFO:59 ERI 7a7ac33a
+"{V0698}Kalau begitu."
+
+@ERI_TFO:63 PLY 870f0120
+(Ini berbahaya, begini terus nggak bisa...)
+
+@ERI_TFO:65 ERI b0b15835
+"{V0656}Selamat pagi, {Nm}."
+
+@ERI_TFO:67 ERI a9b43ab2
+"{V0657}Heh,{W70} {Eo}meninggalkanku,{W35} pulang dengan cewek lain{W3}...{W43}{Eh} permainan yang bagus."
+
+@ERI_TFO:68 PLY 6b410038
+"Ugh..."
+
+@ERI_TFO:71 ERI 70c889ba
+"{V0658}Wajah{W2} seperti apa{W2} yang{W40} ingin kamu{W2} lihat dariku?"
+
+@ERI_TFO:72 PLY 7e1f7a2d
+"B-bukan itu."
+
+@ERI_TFO:74 ERI ec100126
+"{V0659}Lalu apa?"
+
+@ERI_TFO:75 PLY 8a8db434
+"...W-wah, soal janji denganmu, Futami... aku lupa..."
+
+@ERI_TFO:77 ERI ccff737a
+"{V0660}Lupa?{W50} {Fe8}Alasan yang{W5} kaku sekali."
+
+@ERI_TFO:78 PLY f98b8b32
+"B-beneran. Aku benar-benar lupa."
+
+@ERI_TFO:79 ERI/PLY 0d80b9d5
+"......"
+
+@ERI_TFO:80 PLY c3dbca27
+"Futami, aku nggak akan pernah lupa lagi. Jadi tolong maafkan sekali ini saja..."
+
+@ERI_TFO:81 ERI 22260f09
+"{V0663}...Memaafkanmu{W50} atau tidak,{W50} sebenarnya{W10} aku nggak masalah."
+
+@ERI_TFO:82 ERI 77d89515
+"{V0664}...Bahkan aku{W40} sesekali{W3} lupa sesuatu."
+
+@ERI_TFO:83 PLY 2ca64493
+"Futami..."
+
+@ERI_TFO:84 ERI 65851789
+"{V0665}Sampai jumpa, {Nm}."
+
+@ERI_TFO:85 SYS 91eadcfa
+...Dan begitulah, Futami memaafkanku.
+
+@ERI_TFO:86 SYS 7b9b407d
+Menjanjikan pulang bareng dengan dua cewek sekaligus... aku memang bodoh...
+
+@ERI_TFO:87 ERI 34eacbc7
+"{V0684}Selamat pagi, {Nm}."
+
+@ERI_TFO:88 ERI 5fa0b127
+"{V0685}Heh,{W65} {Eo}eksperimen yang{W10} rumit.{W45} {Eh}Kali ini{W5}, kamu pamerkan{W3} pulang{W3} bareng dia, tepat{W2} di depanku."
+
+@ERI_TFO:90 ERI f254c379
+"{V0686}Gimana?{W30} Puas?"
+
+@ERI_TFO:91 ERI aaf401a7
+"{V0670}...Tapi,{W5} aku bisa mengerti kenapa.{W35} {Ec}Toh, dia terlihat{W3} penyayang."
+
+@ERI_TFO:92 ERI ddbc6bae
+"{V0671}...Tapi,{W3} aku bisa mengerti kenapa.{W40} {Ec}Toh, dia{W2} cewek yang imut."
+
+@ERI_TFO:93 ERI c2b683c1
+"{V0672}...Tapi,{W3} aku bisa mengerti kenapa.{W45} {Ec}Toh, dia{W5} cukup cantik."
+
+@ERI_TFO:94 ERI d8dcb7d2
+"{V0673}...Tapi,{W5} aku bisa mengerti kenapa.{W40} {Ec}Dia terlihat{W5} sehat."
+
+@ERI_TFO:95 ERI 6ecdbd44
+"{V0674}...Tapi,{W5} aku bisa mengerti kenapa.{W40} {Ec}Dia terlihat seperti{W3} cewek yang lembut."
+
+@ERI_TFO:96 ERI 72c73694
+"{V0675}...Tapi,{W3} aku bisa mengerti kenapa.{W40} {Ec}Dia{W2} cewek yang rasional{W3}."
+
+@ERI_TFO:97 PLY b2ad76de
+"Futami, maaf. Aku..."
+
+@ERI_TFO:99 ERI 2c9e1d02
+"{V0676}Eksperimen{W3} antara kamu dan aku{W3} juga sudah{W3} usai."
+
+@ERI_TFO:100 ERI e7ef9fdd
+"{V0677}Selamat tinggal."
+
+@ERI_TFO:101 PLY 8cccea6e
+"Ah... Futami...!"
+
+@ERI_TFO:102 PLY 471fac2d
+(...Aku, kulakukan hal yang tak akan pernah bisa ditarik kembali...)
+
+@ERI_TFO:103 PLY 0050b859
+(Futami... maaf...)
+
+@ERI_TFO:104 ERI 87eb02e2
+"{V0687}Selamat pagi, {Nm}."
+
+@ERI_TFO:106 ERI 7cbbe6af
+"{V0688}Heh,{W45} {Eo}eksperimen yang{W5} rumit{W5}.{W50} {Eh}Kali ini{W3}, memamerkan kalian berdua pulang bareng{W30} tepat di depanku."
+
+@ERI_TFO:107 ERI 972cdcfb
+"{V0689}Dan lagi,{W10} ini cewek{W5} yang beda..."
+
+@ERI_TFO:109 ERI fc2cb377
+"{V0690}Gimana?{W40} Puas{W2}?"
+
+@ERI_TFO:111 ERI ae5f1585
+"{V0691}Bodoh{W10} sekali..."
+
+@ERI_TFO:112 ERI 8959efe7
+"{V0621}Maafkan aku,{W30} sudah membuatmu menurutiku.{W55}{Ec}{W5}{F1}{Eo} Mulai{W3} sekarang, lakukan sesukamu."
+
+@ERI_TFO:114 ERI 3e260f8a
+"{V0622}Eksperimen{W3} kita{W2} bersama sudah usai."
+
+@ERI_TFO:115 ERI 00dd2f27
+"{V0623}Selamat tinggal."
+
+@ERI_TFO:116 PLY cad6a39a
+"Ah! Futami!"
+
+@ERI_TFO:117 PLY e0164981
+(Aku... aku... tak ada harapan. Tidak bisa memilih satu saja, ragu-ragu, menunda sampai sekarang...)
+
+@ERI_TFO:118 PLY 4de7c50b
+(Aku... aku...)
+
+@ERI_TFO:119 ERI c7a4267b
+"{V0666}Selamat pagi, {Nm}."
+
+@ERI_TFO:120 ERI b755ba04
+"{V0667}Heh,{W60} {Eo}mengaku{W5} sudah lupa,{W33} {Eh}alasan{W2} kaku{W10} seperti itu tak akan{W2} berhasil padaku."
+
+@ERI_TFO:121 ERI 5e6b2a38
+"{V0668}Kamu begitu{W5} ingin pamer{W3} pulang dengan cewek itu{W25} di depan{W10}ku?"
+
+@ERI_TFO:122 PLY fa2b8ab6
+"B-bukan, nggak mungkin..."
+
+@ERI_TFO:123 ERI 25300527
+"{V0669}{W10}Selera{W5} yang{W5} buruk.{W43} ...Gimana?{W40} Puas?"
+
+@ERI_TFO:124 ERI 06c1d63a
+"{V0678}Selamat pagi, {Nm}."
+
+@ERI_TFO:125 ERI ce4a8d05
+"{V0679}Heh,{W50} {Eo}mengaku{W15} sudah lupa{W5},{W50} {Eh}alasan{W3} kaku{W10} seperti itu tak akan berhasil."
+
+@ERI_TFO:127 ERI a811e295
+"{V0680}Pulang{W2} dengan segala macam cewek{W3}...{W33} ingin kamu pamerkan itu padaku?"
+
+@ERI_TFO:128 PLY f41ccb66
+"B-bukan..."
+
+@ERI_TFO:129 ERI c338326b
+"{V0681}{W5}Mau{W10} buat alasan{W3} lagi?{W60} Aku tak akan tertipu lagi."
+
+@ERI_TFO:131 ERI f08050ed
+"{V0682}Eksperimen{W5} antara kamu{W8} dan aku{W5} juga sudah usai."
+
+@ERI_TFO:132 ERI b8ef7c8e
+"{V0683}Selamat tinggal."
