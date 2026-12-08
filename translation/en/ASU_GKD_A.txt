@@ -1,356 +1,356 @@
-# ASU_GKD_A -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_GKD_A -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @ASU_GKD_A:23 PLY 992ccc0b
-"So, shall we go to the riverbank?"
+"Kalau begitu, kita ke tepi sungai?"
 
 @ASU_GKD_A:26 ASU 7c49d409
-"{V0645}Are you sure it's okay, {Nm}? {W10}Making you help with my practice."
+"{V0645}Kamu yakin tidak apa-apa, ? {Nm}Aku{W10} jadi merepotkanmu membantu latihanku."
 
 @ASU_GKD_A:28 PLY bed8e769
-"Yeah. I'm curious what kind of practice you do, Sakino..."
+"Iya. Aku penasaran latihanmu seperti apa, Sakino..."
 
 @ASU_GKD_A:30 ASU 15fb9ab4
-"{V0646}I see. {W40}Okay then, {W3}let's go!"
+"{V0646}Begitu.{W40} Kalau begitu{W3}, ayo!"
 
 @ASU_GKD_A:44 PLY badea9ef
-"Do you practice here a lot?"
+"Kamu sering latihan di sini?"
 
 @ASU_GKD_A:45 ASU e2ccd3e2
-"{V0647}Yeah."
+"{V0647}Iya."
 
 @ASU_GKD_A:46 ASU e3143725
-"{V0648}I come here after swimming with the Swim Club too, {W50}so I end up covered in mud again..."
+"{V0648}Aku juga kemari setelah berenang dengan Klub Renang, {W50}jadi akhirnya kotor berlumpur lagi..."
 
 @ASU_GKD_A:48 ASU 1238c894
-"{V0649}Even I{W5} {Ec}wonder what I'm{W5} doing{Sp} sometimes."
+"{V0649}Kadang aku{W5}{Ec} sendiri bertanya-tanya{W5}, sedang{Sp} apa aku ini."
 
 @ASU_GKD_A:49 PLY d5fe6f79
 "Ahaha."
 
 @ASU_GKD_A:50 PLY 21cba57e
-"Sakino, when did you start playing soccer?"
+"Sakino, kapan kamu mulai bermain sepak bola?"
 
 @ASU_GKD_A:52 ASU 8fbe6487
-"{V0650}In fourth{W10} grade{W5} of elementary school."
+"{V0650}Kelas{W10} {W5}empat SD."
 
 @ASU_GKD_A:53 ASU e569b4e3
-"{V0651}There was a women's soccer game on TV,{W5} {W30}{P1}{F2}{Ec}and it looked{W10} so cool."
+"{V0651}Ada pertandingan sepak bola wanita di TV, dan{W5} {W30}{P1}{F2}{Ec}kelihatannya keren{W10} sekali."
 
 @ASU_GKD_A:54 PLY 61f11888
-"A high school tournament or something?"
+"Turnamen SMA atau semacamnya?"
 
 @ASU_GKD_A:55 ASU f92527c2
-"{V0652}No, {W50}there's a pro league for women too,{W10} {F2}and it was a broadcast of that."
+"{V0652}Bukan{W50}, ada liga profesional wanita juga, dan yang {W10}disiarkan{F2} itu pertandingan liga tersebut."
 
 @ASU_GKD_A:56 PLY 5cf5173c
-"Oh, I see."
+"Oh, begitu."
 
 @ASU_GKD_A:57 ASU 608eda35
-"{V0653}Yeah. {W40}{F9}...So {W30}I thought{W5} {Ec}I'd like to become like that someday."
+"{V0653}Iya. Saat{W40}{F9} itu aku{W30} berpikir{W5} {Ec}ingin menjadi seperti mereka suatu hari nanti."
 
 @ASU_GKD_A:58.1 - 081d668d
-{Ti0}- You can do it, Sakino／- You're already cool, Sakino／- ...Well, dream big, they say
+{Ti0}- Kamu pasti bisa, Sakino／- Kamu sudah keren, Sakino／- ...Yah, bermimpilah setinggi mungkin
 
 @ASU_GKD_A:59 PLY bb4ed082
-"You can do it, Sakino."
+"Kamu pasti bisa, Sakino."
 
 @ASU_GKD_A:61 ASU a31dcab1
-"{V0654}Huh?"
+"{V0654}Hah?"
 
 @ASU_GKD_A:62 PLY e8829324
-"If you work hard toward your dream, I'm sure it'll pay off."
+"Kalau kamu berusaha keras mengejar impianmu, pasti akan terwujud."
 
 @ASU_GKD_A:63 ASU dcd109a5
-"{V0655}Yeah...{W60} you're right. {W70}{F2}{Eo}Thanks, {Nm}."
+"{V0655}Iya... kamu{W60} benar. Terima{W70}{F2}{Eo} kasih, {Nm}."
 
 @ASU_GKD_A:65 PLY bece2596
-"You're already cool, Sakino."
+"Kamu sudah keren, Sakino."
 
 @ASU_GKD_A:66 ASU d927f6ef
-"{V0656}Huh?"
+"{V0656}Hah?"
 
 @ASU_GKD_A:67 PLY ba87ab66
-"Passing to the boys, scoring goals... You're really cool!"
+"Mengoper bola kepada para cowok, mencetak gol... Kamu keren sekali!"
 
 @ASU_GKD_A:68 ASU 61e89d61
-"{V0657}Really? {W40}{F2}Thanks!"
+"{V0657}Benarkah? Terima{W40}{F2} kasih!"
 
 @ASU_GKD_A:69 PLY 1d514d1a
-"...Well, dream big, they say."
+"...Yah, kata orang kita harus berani bermimpi."
 
 @ASU_GKD_A:70 ASU b0eaf8cc
-"{V0658}Yeah, {W20}{F9}that's{Sp} true."
+"{V0658}Iya, {W20}{F9}benar {Sp}juga."
 
 @ASU_GKD_A:71 PLY 07dbbb59
-"I'm Player Sakino's number one fan, after all."
+"Lagipula, aku penggemar nomor satu Sakino sang pemain."
 
 @ASU_GKD_A:74 ASU 01dc4833
 "{V0659}Ah..."
 
 @ASU_GKD_A:75 PLY 459a7fb3
-"So if there's anything I can do, don't hesitate to ask."
+"Jadi, kalau ada yang bisa kubantu, jangan sungkan meminta."
 
 @ASU_GKD_A:76 ASU 7e7fd958
-"{V0660}Thanks, {Nm}."
+"Terima{V0660} kasih,{Nm} ."
 
 @ASU_GKD_A:77 PLY 042d3279
-"Okay, I'll help with practice."
+"Oke, aku akan membantumu latihan."
 
 @ASU_GKD_A:79 ASU 682a3862
-"{V0661}Yeah!"
+"{V0661}Iya!"
 
 @ASU_GKD_A:83 SYS e40b91ff
-...And so, I helped with Sakino's practice.
+...Begitulah aku membantu latihan Sakino.
 
 @ASU_GKD_A:85 ASU 910ba49d
-"{V0662}Are you sure it's okay? {W10}Making you help with my practice again today."
+"{V0662}Kamu yakin tidak apa-apa? {W10}Hari ini aku merepotkanmu membantu latihanku lagi."
 
 @ASU_GKD_A:86 PLY ac1429df
-"Of course. What are you going to practice today?"
+"Tentu saja. Hari ini kamu mau latihan apa?"
 
 @ASU_GKD_A:87 ASU cce01a4e
-"{V0663}The usual. {W20}Practicing the{W3} Asuka Turn."
+"{V0663}Seperti biasa{W20}. Berlatih Putaran{W3} Asuka."
 
 @ASU_GKD_A:88 PLY 8853d8cc
-"I see. I hope you perfect it."
+"Begitu. Semoga kamu bisa menguasainya."
 
 @ASU_GKD_A:89 ASU 80b21226
-"{V0664}Yeah! {W40}I'm so close, too."
+"{V0664}Iya! Aku{W40} sudah hampir bisa."
 
 @ASU_GKD_A:90 PLY 1884c148
-"All right. Let's get started, then."
+"Baiklah. Kalau begitu, ayo mulai."
 
 @ASU_GKD_A:91 ASU 25a8c904
-"{V0665}Yeah! {W30}Thanks, {Eo}{Nm}."
+"{V0665}Iya! Terima{W30} kasih,{Eo}{Nm} ."
 
 @ASU_GKD_A:94 ASU e8a1c2df
-"{V0666}It's evening{W5} but {W30}it's still{W5} so hot."
+"{V0666}Sudah sore, {W5}tapi {W30}masih panas{W5} sekali."
 
 @ASU_GKD_A:95 PLY 851b6dc4
-"It is."
+"Benar."
 
 @ASU_GKD_A:96 ASU 8dc15d8b
-"{V0667}Hey, {Nm}, {W20}let's stop by the shopping street {W30}and get ice cream."
+"{V0667}Hei, {Nm},{W20} ayo mampir ke pusat pertokoan dan{W30} beli es krim."
 
 @ASU_GKD_A:97 PLY 9b2cfc6c
-"Ice cream, nice. Let's go!"
+"Es krim? Kedengarannya enak. Ayo!"
 
 @ASU_GKD_A:98 ASU 46b63fc5
-"{V0668}Want to buy some at the{W3} bakery{W3} on the corner?"
+"{V0668}Bagaimana kalau beli di{W3} toko {W3}roti di pojok?"
 
 @ASU_GKD_A:99 PLY b96f4ed1
-"Sounds good. Ah..."
+"Boleh juga. Ah..."
 
 @ASU_GKD_A:100 ASU b26248ba
-"{V0669}What's wrong?"
+"{V0669}Ada apa?"
 
 @ASU_GKD_A:101 PLY d5d8eee9
-"Sorry. I don't have any money today..."
+"Maaf, hari ini aku tidak membawa uang..."
 
 @ASU_GKD_A:102 ASU 9889c10e
-"{V0670}Hehe, {W40}{P0}{F3}{Eo}then I'll treat you."
+"{V0670}Hehe, kalau{W40}{P0}{F3}{Eo} begitu aku traktir."
 
 @ASU_GKD_A:103 PLY 1fdea3b9
-"No, it's fine, I'd feel bad..."
+"Tidak usah, aku jadi tidak enak..."
 
 @ASU_GKD_A:104 ASU 914ad250
-"{V0671}Ah...{W80} I{W3} was going to say that,{F9} but {W50}I{W10} only have{W10} a little over{W3} 100 yen..."
+"{V0671}Ah... {W80}tadinya{W3} aku mau bilang begitu, {F9}tapi uangku{W50}{W10} cuma sedikit{W10} lebih dari {W3}seratus yen..."
 
 @ASU_GKD_A:105 PLY 04733997
 "Hahaha."
 
 @ASU_GKD_A:106 ASU 8e12fbb1
-"{V0672}What do I do... {W40}I can't buy two with this... {W115}{F2}I know!"
+"{V0672}Bagaimana ya... uang segini{W40} tidak cukup untuk membeli dua...{W115}{F2} Aku tahu!"
 
 @ASU_GKD_A:107 ASU 45132534
-"{V0673}Let's buy a soda ice cream and split it! {Eo}{W45}You know, {W15}the kind with two sticks that you break apart? {W15}{P3}{F7}We can halve that."
+"{V0673}Kita beli es krim soda lalu dibagi dua!{Eo}{W45} Tahu, kan{W15}? Yang ada dua stik dan bisa dipatahkan. Kita{W15}{P3}{F7} bagi dua saja."
 
 @ASU_GKD_A:108 PLY a89385a3
-"Sounds good. Then I'll gladly accept."
+"Ide bagus. Kalau begitu, aku terima dengan senang hati."
 
 @ASU_GKD_A:110 ASU d2a89b87
-"{V0674}Yeah. {W30}Let's eat it together."
+"{V0674}Iya. Ayo{W30} kita makan bersama."
 
 @ASU_GKD_A:111 SYS c8367938
-...And so, we bought a soda ice cream.
+...Begitulah, kami membeli es krim soda.
 
 @ASU_GKD_A:112 ASU ba6608fc
-"{V0675}It's hard {W30}to break{W10} it cleanly, isn't it?"
+"{V0675}Susah sekali{W30} mematahkannya{W10} dengan rapi, ya?"
 
 @ASU_GKD_A:113.1 - b5ef29de
-{Ti0}- Just snap it boldly／- Break it gently
+{Ti0}- Patahkan saja dengan mantap／- Patahkan pelan-pelan
 
 @ASU_GKD_A:114 PLY ef9f6e80
-"Just snap it boldly."
+"Patahkan saja dengan mantap."
 
 @ASU_GKD_A:115 ASU a4e0fb22
-"{V0676}You think? {W70}Okay then...... {W50}here goes!"
+"{V0676}Begitu? Kalau{W70} begitu...{W50} ini dia!"
 
 @ASU_GKD_A:116 ASU 1eb78593
-"{V0677}...Ah, {W70}it broke{W3} weirdly."
+"{V0677}...Ah, patahnya{W70} {W3}jadi aneh."
 
 @ASU_GKD_A:117 PLY 1e7e0aa2
-"Ugh... sorry. Was my advice actually bad?"
+"Aduh... maaf. Saranku ternyata buruk, ya?"
 
 @ASU_GKD_A:118 ASU 8c47d8c5
-"{V0678}No."
+"Tidak{V0678}."
 
 @ASU_GKD_A:122 ASU c704b10b
-"{V0679}Here! {W30}You get the bigger one."
+"{V0679}Nih! Kamu{W30} ambil yang lebih besar."
 
 @ASU_GKD_A:123 PLY a06a2bf7
-"I-it's fine. I'll take the smaller one."
+"T-tidak apa-apa. Aku ambil yang lebih kecil saja."
 
 @ASU_GKD_A:124 ASU 3f333977
-"{V0680}Don't hold back. {W40}Boys eat more, right? {W30}The{W10} smaller one is plenty for me."
+"{V0680}Jangan sungkan. Cowok{W40} makan lebih banyak, {W30}kan{W10}? Yang kecil sudah cukup untukku."
 
 @ASU_GKD_A:125 PLY 92880cc1
-"Really? Then... thanks."
+"Benarkah? Kalau begitu... terima kasih."
 
 @ASU_GKD_A:126 ASU b6440628
-"{V0681}You're welcome."
+"{V0681}Sama-sama."
 
 @ASU_GKD_A:127 SYS ec2b0140
-...And so, Sakino and I happily ate the soda ice cream together.
+...Begitulah, Sakino dan aku makan es krim soda bersama dengan gembira.
 
 @ASU_GKD_A:129 PLY cf101151
-"Break it gently."
+"Patahkan pelan-pelan."
 
 @ASU_GKD_A:130 ASU 98c32240
-"{V0682}You think? {W60}Okay then...{W40} carefully..."
+"{V0682}Begitu? Kalau{W60} begitu... {W40}pelan-pelan..."
 
 @ASU_GKD_A:131 ASU 3864d74f
-"{V0683}Ah, {W20}it broke cleanly!"
+"{V0683}Ah,{W20} patahnya rapi!"
 
 @ASU_GKD_A:132 PLY 38b1af43
-"Hahaha, great."
+"Hahaha, bagus."
 
 @ASU_GKD_A:133 ASU 2f7e4454
-"{V0684}Yeah!"
+"{V0684}Iya!"
 
 @ASU_GKD_A:134 ASU ddd72acc
-"{V0685}Here!"
+"{V0685}Nih!"
 
 @ASU_GKD_A:135 PLY a7e1f9fa
-"Thanks."
+"Terima kasih."
 
 @ASU_GKD_A:137 ASU 36be9946
-"{V0686}Hey, {Nm}, let's stop by the shopping street {W10}and get ice cream."
+"{V0686}Hei, {Nm}, ayo mampir ke pusat pertokoan dan{W10} beli es krim."
 
 @ASU_GKD_A:138 PLY a355c31e
-"Again today? Sure, it's hot out."
+"Hari ini lagi? Boleh, memang panas."
 
 @ASU_GKD_A:140 ASU 57115c6b
-"{V0687}Hey, {W10}let's split a soda ice cream!"
+"{V0687}Hei, ayo{W10} beli es krim soda dan kita bagi dua!"
 
 @ASU_GKD_A:141 PLY d6741e67
-"Huh? I brought money today, though."
+"Hah? Padahal hari ini aku membawa uang."
 
 @ASU_GKD_A:142 ASU 1a200e77
-"{V0688}I want to{W3} break one!"
+"{V0688}Aku ingin mematahkannya{W3}!"
 
 @ASU_GKD_A:143 ASU 5fcc6462
-"{V0689}I messed it up the other day, you see."
+"{V0689}Soalnya kemarin aku gagal mematahkannya dengan rapi."
 
 @ASU_GKD_A:144 PLY 9d6abc0b
-"Hahaha, I see."
+"Hahaha, begitu."
 
 @ASU_GKD_A:145 ASU 59d8ba63
-"{V0690}Besides, {W30}sharing one ice cream between two people {W30}{Ec}is kind of fun, isn't it?"
+"{V0690}Lagi pula{W30}, berbagi satu es krim berdua itu{W30}{Ec} menyenangkan, kan?"
 
 @ASU_GKD_A:146 PLY 6d37b8ae
-"...Yeah, it is."
+"...Iya, benar."
 
 @ASU_GKD_A:147 ASU abfcbec7
-"{V0691}Okay, {Ec}I'll go buy it."
+"{V0691}Oke, aku{Ec} akan membelinya."
 
 @ASU_GKD_A:148 PLY 6aa496ca
-"Oh, I'll pay today."
+"Hari ini aku yang bayar."
 
 @ASU_GKD_A:149 SYS c2492bce
-...And so, we bought a soda ice cream.
+...Begitulah, kami membeli es krim soda.
 
 @ASU_GKD_A:150 ASU 14c173f4
-"{V0692}Carefully...{W35} break{W30} it...{W45} there..."
+"{V0692}Pelan-pelan.{W35}.. patahkan{W30}.{W45}.. nah..."
 
 @ASU_GKD_A:151 ASU 56f478af
-"{V0693}Ah, {W25}it broke{W5} cleanly!"
+"{V0693}Ah,{W25} patahnya{W5} rapi!"
 
 @ASU_GKD_A:152 ASU 3417c863
-"{V0694}Yeah!"
+"{V0694}Iya!"
 
 @ASU_GKD_A:153 ASU 54898223
-"{V0695}Here!"
+"{V0695}Nih!"
 
 @ASU_GKD_A:155 PLY 82a82aa4
-"How's practice going?"
+"Bagaimana latihanmu?"
 
 @ASU_GKD_A:156 ASU 7d9a5ff7
-"{V0696}Yeah, {W30}it feels really good! {W30}I'm almost{W25} there with the Asuka Turn."
+"{V0696}Iya, rasanya{W30} bagus sekali! {W30}Aku hampir{W25} menguasai Putaran Asuka."
 
 @ASU_GKD_A:157 PLY 5ded9fb7
-"Really? That's great!"
+"Benarkah? Bagus sekali!"
 
 @ASU_GKD_A:158 ASU ae658b4f
-"{V0697}Yeah. {W60}...But {W30}I'm just one step short{W3} of getting the knack..."
+"{V0697}Iya. Tapi{W60} rasanya{W30} tinggal selangkah lagi sampai{W3} aku benar-benar menguasainya..."
 
 @ASU_GKD_A:159 PLY 8b40a809
-"I see... you'd better keep at it."
+"Begitu... teruslah berlatih."
 
 @ASU_GKD_A:160 ASU 3e2bf4b6
-"{V0698}Yeah."
+"{V0698}Iya."
 
 @ASU_GKD_A:161 PLY 6817ec2b
-"So, what should I help with?"
+"Jadi, aku harus membantu apa?"
 
 @ASU_GKD_A:162 ASU 166a9424
-"{V0699}You just have to stand there, {W15}{P1}{F2}so can you play the defender?"
+"{V0699}Kamu cukup berdiri di sana. Bisa berpura{W15}{P1}{F2}-pura jadi pemain bertahan?"
 
 @ASU_GKD_A:163 PLY ccb6a628
-"Okay."
+"Oke."
 
 @ASU_GKD_A:164 ASU dc6eac6a
-"{V0777}So, {W40}I'm almost{W3} there with the Asuka Turn.{W10}"
+"{V0777}Jadi{W40}, aku hampir{W3} menguasai Putaran Asuka.{W10}"
 
 @ASU_GKD_A:165 PLY 7962df73
-"You've been practicing the Asuka Turn all along, right?"
+"Dari tadi kamu berlatih Putaran Asuka, ya?"
 
 @ASU_GKD_A:166 ASU 14a830bb
-"{V0778}Right. {W33}It's a move I came up with{W20} to get past{W5} a defender, but {W45}...I just{W3} can't get the knack..."
+"{V0778}Benar. {W33}Gerakan itu kubuat untuk melewati{W20} pemain{W5} bertahan, tapi{W45}... aku belum{W3} bisa menguasainya."
 
 @ASU_GKD_A:167 PLY 217ac6c2
-"I see. You'd better keep at it."
+"Begitu. Teruslah berlatih."
 
 @ASU_GKD_A:168 ASU 29ba08a0
-"{V0779}Yeah."
+"{V0779}Iya."
 
 @ASU_GKD_A:169 PLY abb73943
-"So, what should I do?"
+"Jadi, aku harus bagaimana?"
 
 @ASU_GKD_A:170 ASU 88bdbd88
-"{V0780}I want you to play the defender. {W20}{P1}{F2}You just have to stand there."
+"{V0780}Aku ingin kamu berpura-pura jadi pemain bertahan{W20}{P1}{F2}. Kamu cukup berdiri di sana."
 
 @ASU_GKD_A:171 PLY b2554376
-"Okay. I can do that."
+"Oke. Aku bisa."
 
 @ASU_GKD_A:182 ASU 98fa7825
-"{V0700}Okay, {W20}stand right there."
+"{V0700}Oke, berdirilah{W20} di sana."
 
 @ASU_GKD_A:183 ASU 9a4acdf0
-"{V0781}Okay, {W20}stand right there."
+"{V0781}Oke, berdirilah{W20} di sana."
 
 @ASU_GKD_A:194 ASU 076b35dd
-"{V0701}Here I come!"
+"{V0701}Ini dia!"
 
 @ASU_GKD_A:195 ASU 9f284d7a
-"{V0782}Here I come!"
+"{V0782}Ini dia!"
 
 @ASU_GKD_A:220 ASU 2f0dfe57
-"{V0702}Cut back here! {P7}{W30}Here!"
+"{V0702}Arahkan kembali ke sini{P7}{W30}! Nih!"
 
 @ASU_GKD_A:221 ASU 5f9cffa8
-"{V0783}Cut back here! {P7}{W25}Here!"
+"{V0783}Arahkan kembali ke sini{P7}{W25}! Nih!"
 
 @ASU_GKD_A:224 ASU b8896d2f
 "{V0703}Ah!"
@@ -359,145 +359,145 @@
 "{V0784}Ah!"
 
 @ASU_GKD_A:226 PLY ffc5cdbf
-"Whoa!"
+"Wah!"
 
 @ASU_GKD_A:241 SYS 9769f239
-{Ti0}{Ts1}{Ts2}{Ts4}Thud!{As0}{b0}
+{Ti0}{Ts1}{Ts2}{Ts4}Buk!{As0}{b0}
 
 @ASU_GKD_A:243 PLY c38e00c6
-"Owowowow!"
+"Aduh, aduh!"
 
 @ASU_GKD_A:244 ASU e0220156
-"{V0704}S-{W5}sorry! {W10}Are you okay?!"
+"{V0704}M-maaf{W5}! Kamu{W10} tidak apa-apa?!"
 
 @ASU_GKD_A:245 ASU ac127593
-"{V0785}S-{W20}sorry! {W25}Are you okay?!"
+"{V0785}M-maaf{W20}! Kamu{W25} tidak apa-apa?!"
 
 @ASU_GKD_A:246 PLY 21508a0a
-"I'm fine, I'm fine..."
+"Aku tidak apa-apa, kok..."
 
 @ASU_GKD_A:250 PLY a1050f5a
-"...Hahaha, just like when we first met."
+"...Hahaha, seperti waktu kita pertama kali bertemu."
 
 @ASU_GKD_A:252 ASU b73f626b
-"{V0705}...Sorry. {W35}{F6}I haven't improved at all, {W10}have I..."
+"{V0705}...Maaf. Aku{W35}{F6} sama sekali tidak berkembang{W10}, ya..."
 
 @ASU_GKD_A:253 PLY a50c6de7
-"I don't think that's true. ...But."
+"Menurutku bukan begitu. ...Tapi."
 
 @ASU_GKD_A:254 ASU c4a50558
-"{V0706}But?"
+"{V0706}Tapi?"
 
 @ASU_GKD_A:255 PLY 3735934b
-"Well... I noticed something, can I say it?"
+"Begini... aku menyadari sesuatu. Boleh kusampaikan?"
 
 @ASU_GKD_A:256 ASU 3d0ec10e
-"{V0707}What, {W10}what? {W20}{F2}Tell me."
+"{V0707}Apa? {W10}Apa? Katakan{W20}{F2}."
 
 @ASU_GKD_A:257 PLY 7696375d
-"You try to move fast and charge in at full speed right away, but maybe it'd be better to start slower?"
+"Kamu langsung berusaha bergerak cepat dan menerjang dengan kecepatan penuh. Mungkin akan lebih baik kalau mulai lebih pelan?"
 
 @ASU_GKD_A:258 ASU dccba485
-"{V0708}Huh...?"
+"{V0708}Hah...?"
 
 @ASU_GKD_A:259 PLY 0710f04b
-"Right now it's like one-two-three-four! But instead..."
+"Sekarang gerakanmu seperti satu-dua-tiga-empat! Tapi kalau..."
 
 @ASU_GKD_A:260 PLY 174e74cb
-"Something like one, two, one-two-three! might actually be faster at the end..."
+"Mungkin satu, dua, satu-dua-tiga! justru akan lebih cepat pada akhirnya..."
 
 @ASU_GKD_A:261 ASU 5ab2adfc
-"{V0709}Not one-two-three-four, {W55}{F3}{Ec}but one, two, {W20}{Eo}one-two-three..."
+"{V0709}Bukan satu-dua-tiga-empat,{W55}{F3}{Ec} tapi satu, dua{W20}{Eo}, satu-dua-tiga..."
 
 @ASU_GKD_A:262 PLY 73e34d38
-"Of course the rhythm probably changes with the situation, but I thought starting slow might be better..."
+"Tentu ritmenya mungkin berubah tergantung situasi, tapi kurasa lebih baik memulainya pelan-pelan..."
 
 @ASU_GKD_A:263 ASU 19de61ae
-"{V0710}Thanks! I'll try it! {W45}{Ec}I'm confident{W10} about my sense of rhythm!"
+"{V0710}Terima kasih! Akan kucoba{W45}{Ec}! Aku yakin{W10} dengan rasa iramaku!"
 
 @ASU_GKD_A:264 ASU b44a9744
-"{V0786}...Sorry. {W40}{F6}I haven't{W5} improved{W3} at all, {W10}have I..."
+"{V0786}...Maaf. Aku{W40}{F6} sama sekali{W5} belum{W3} berkembang{W10}, ya..."
 
 @ASU_GKD_A:266 PLY 5b9da801
-"Sakino... I may have said this when we were studying..."
+"Sakino... sepertinya aku pernah bilang ini waktu kita belajar..."
 
 @ASU_GKD_A:267 PLY c00ea34d
-"Sakino... you shouldn't repeat the same mistake."
+"Sakino... jangan mengulangi kesalahan yang sama."
 
 @ASU_GKD_A:268 ASU 4883e9e6
-"{V0787}Huh?"
+"{V0787}Hah?"
 
 @ASU_GKD_A:269 PLY 57991ea1
-"You shouldn't repeat the same mistake. You have to think about why it isn't working."
+"Jangan mengulangi kesalahan yang sama. Kamu harus memikirkan kenapa gerakannya tidak berhasil."
 
 @ASU_GKD_A:270 PLY 334ca6db
-"You have to think about why it isn't working and use it next time."
+"Kamu harus memikirkan kenapa tidak berhasil, lalu menggunakannya sebagai pelajaran berikutnya."
 
 @ASU_GKD_A:271 ASU bcbb06ba
-"{V0788}I see...{W50} you're right..."
+"{V0788}Begitu..{W50}. kamu benar..."
 
 @ASU_GKD_A:272 ASU 2a5420f5
-"{V0789}Why can't I do it...? {W60}Is it when I step over the ball? {W30}{Ec}Or..."
+"{V0789}Kenapa aku tidak bisa.{W60}..? Apa saat melangkahi bola? Atau{W30}{Ec}..."
 
 @ASU_GKD_A:273 PLY 7d0f4bb6
-"Why not try again, checking each step one by one?"
+"Bagaimana kalau mencoba lagi sambil memeriksa tiap langkah satu per satu?"
 
 @ASU_GKD_A:274 ASU 0740a8b6
-"{V0790}Checking{W5} as I go...? {W90}{F2}{Eo}Okay, {W10}I'll try!"
+"{V0790}Memeriksa sambil{W5} melakukannya.{W90}{F2}{Eo}..? Oke,{W10} akan kucoba!"
 
 @ASU_GKD_A:275 ASU e253d1f2
-"{V0711}One, two, {W13}one-two-three... {W13}{Eo}One, two, {W13}one-two-three..."
+"{V0711}Satu, dua,{W13} satu-dua-tiga... {W13}{Eo}Satu, dua,{W13} satu-dua-tiga..."
 
 @ASU_GKD_A:276 ASU c637e1e0
-"{V0712}Okay, here I come!"
+"{V0712}Oke, ini dia!"
 
 @ASU_GKD_A:277 ASU c50b4c4e
-"{V0791}{Ec}Okay,{W5} {Eo}here I come~!"
+"{V0791}{Ec}Oke,{W5}{Eo} ini dia~!"
 
 @ASU_GKD_A:278 PLY ee9c856f
-"Okay! Ready when you are!"
+"Oke! Aku siap!"
 
 @ASU_GKD_A:279 ASU b33b5d50
-"{V0713}One!"
+"{V0713}Satu!"
 
 @ASU_GKD_A:280 ASU 3814e18c
-"{V0792}Good!"
+"{V0792}Bagus!"
 
 @ASU_GKD_A:282 ASU 443eb991
-"{V0714}Two!"
+"{V0714}Dua!"
 
 @ASU_GKD_A:283 ASU 5639769d
-"{V0793}This part's good too!"
+"{V0793}Bagian ini juga bagus!"
 
 @ASU_GKD_A:297 ASU e8e97ae9
-"{V0716}And,{W45} {F2}I did it~~~~!"
+"{V0716}Dan..{W45}.{F2} berhasil~~~~!"
 
 @ASU_GKD_A:298 ASU 745ccdde
 "{V0795}{Ec}Ah{Eo}..."
 
 @ASU_GKD_A:299 PLY 5250712f
-"Amazing! I couldn't even see it! You got past me before I knew it!"
+"Hebat! Aku bahkan tidak melihatnya! Tahu-tahu kamu sudah melewatiku!"
 
 @ASU_GKD_A:300 ASU 6b5a5d1c
-"{V0796}And,{W65} {F2}I did it~~~~!"
+"{V0796}Dan..{W65}.{F2} berhasil~~~~!"
 
 @ASU_GKD_A:301 ASU 86bb620a
-"{V0717}I did it! {W30}{Ec}I did it~~~~!"
+"{V0717}Berhasil! Aku{W30}{Ec} berhasil~~~~!"
 
 @ASU_GKD_A:302 ASU 731d4e93
-"{V0797}I did it! {W30}{Ec}I did it~~~~!"
+"{V0797}Berhasil! Aku{W30}{Ec} berhasil~~~~!"
 
 @ASU_GKD_A:303 PLY b59e5a20
-(Haha, she's so happy. I feel like it's my own success...)
+(Haha, dia senang sekali. Rasanya seperti aku sendiri yang berhasil...)
 
 @ASU_GKD_A:304 ASU 0e92c298
-"{V0718}Thank you! {P0}{Nm}!"
+"{V0718}Terima kasih, {P0}{Nm}!"
 
 @ASU_GKD_A:305 ASU e0f29fdf
-"{V0798}Thank you! {P0}{Mc}{Nm}!"
+"Terima{V0798} kasih, Pak{P0}{Mc}{Nm} !"
 
 @ASU_GKD_A:313 PLY 78787960
-"Huh? Whoa!"
+"Hah? Wah!"
 
 @ASU_GKD_A:320 ASU 89f990b0
 "{V0719}......"
@@ -509,187 +509,187 @@
 "S-Sakino!"
 
 @ASU_GKD_A:325 ASU c6637a49
-"{V0720}Thank you.{W40} It's thanks to you, {Nm}."
+"{V0720}Terima kasih{W40}. Ini semua berkat kamu, {Nm}."
 
 @ASU_GKD_A:326 ASU 99f88769
-"{V0800}It's thanks to your{W3} advice, {Nm}."
+"{V0800}Ini berkat saranmu{W3}, .{Nm}"
 
 @ASU_GKD_A:327 PLY dc751dd1
-"No, it's nothing like that."
+"Tidak, bukan begitu."
 
 @ASU_GKD_A:328 ASU 47120fa5
-"{V0721}No.{W30} {Eo}Going slowly at first is{W30} {F6}the most basic thing about a feint,{W10} {Ec}{Sp}but I was rushing and lost track."
+"{V0721}Tidak{W30}{Eo}. Memulai dengan pelan{W30}{F6} adalah dasar gerak tipu, tapi{W10} {Ec}{Sp}aku terburu-buru sampai lupa."
 
 @ASU_GKD_A:329 ASU 1d0e52ca
-"{V0801}No.{W60} {Eo}If you hadn't told me, {Nm},{W35} {F6}I think I'd have kept {Ec}{Sp}making the same mistake."
+"{V0801}Tidak{W60}{Eo}. Kalau kamu tidak memberitahuku{Nm}{W35}{F6}, , kurasa aku akan terus mengulangi{Ec}{Sp} kesalahan yang sama."
 
 @ASU_GKD_A:330 ASU ef85a668
-"{V0722}...And{W50} you{Ec} made me notice it, {Nm}..."
+"{V0722}...Dan {W50}kamu {Ec}membuatku menyadarinya,{Nm} ..."
 
 @ASU_GKD_A:331 ASU db84e674
-"{V0802}...Because you taught me, {Nm}."
+"{V0802}...Karena kamu mengajariku, {Nm}."
 
 @ASU_GKD_A:332 ASU 6f268984
-"{V0723}Thank you, {Eo}{Nm}."
+"{V0723}Terima kasih, {Eo}{Nm}."
 
 @ASU_GKD_A:333 ASU e682eef3
-"{V0803}Thank you... {Eo}{Nm}."
+"{V0803}Terima kasih... {Eo}{Nm}."
 
 @ASU_GKD_A:334 PLY 10b416ad
-"You're welcome. I'm glad I could help."
+"Sama-sama. Senang bisa membantu."
 
 @ASU_GKD_A:335 SYS 85894cf1
-...After that, we kept practicing together for a while.
+...Setelah itu, kami terus berlatih bersama selama beberapa waktu.
 
 @ASU_GKD_A:336 SYS c5d72512
-It's such a waste that Sakino can't play in the games...
+Sayang sekali Sakino tidak bisa bermain dalam pertandingan...
 
 @ASU_GKD_A:338 PLY 2168fed6
-"Are you going to practice the Asuka Turn today too?"
+"Hari ini kamu juga akan berlatih Putaran Asuka?"
 
 @ASU_GKD_A:339 ASU 314b77f2
-"{V0724}Yeah!"
+"{V0724}Iya!"
 
 @ASU_GKD_A:340 ASU ecee1f08
-"{V0725}I only just learned it,{W20} so I want to practice a lot more{W20} and really make it mine."
+"{V0725}Aku baru saja mempelajarinya{W20}, jadi aku ingin berlatih lebih banyak {W20}agar benar-benar menguasainya."
 
 @ASU_GKD_A:341 PLY 696225c1
-"I see."
+"Begitu."
 
 @ASU_GKD_A:342 ASU ce12f714
-"{V0726}Sorry,{W10} for making you help with practice."
+"{V0726}Maaf sudah{W10} merepotkanmu membantu latihan."
 
 @ASU_GKD_A:343 PLY 4893251e
-"Don't worry about it. I'm happy when you get better, Sakino."
+"Jangan khawatir. Aku senang melihatmu makin hebat, Sakino."
 
 @ASU_GKD_A:344 PLY 86f7d630
-"If I could play soccer, I'd be a better practice partner..."
+"Kalau aku bisa bermain sepak bola, aku bisa menjadi pasangan latihan yang lebih baik..."
 
 @ASU_GKD_A:345 ASU 16bf430d
-"{V0727}No.{W25} You're{W10} good enough as you are."
+"{V0727}Tidak{W25}. Kamu{W10} sudah cukup hebat."
 
 @ASU_GKD_A:346 ASU cec0f91c
-"{V0728}Without you, {Nm},{W20} I don't think I could{W15} have done the Asuka Turn."
+"{V0728}Tanpa kamu, , {Nm}kurasa{W20} aku tidak akan bisa{W15} melakukan Putaran Asuka."
 
 @ASU_GKD_A:347 PLY 98d86410
 "Sakino..."
 
 @ASU_GKD_A:348 ASU a7003f5d
-"{V0729}So,{W10} can you play defender again today?{P1} {F2}{Ec}Please?"
+"{V0729}Jadi{W10}, hari ini kamu bisa jadi pemain bertahan lagi? {P1}Tolong{F2}{Ec}, ya?"
 
 @ASU_GKD_A:349 PLY b81065be
-"Of course."
+"Tentu."
 
 @ASU_GKD_A:350 PLY 72fec3b5
-"We don't crash anymore, after all."
+"Lagi pula, sekarang kita tidak bertabrakan."
 
 @ASU_GKD_A:351 ASU 4cd48faa
-"{V0730}Ahaha...{W40} {Sp}right.{W60} {P0}{F9}{Sd}Probably,{W20} I think we'll be fine."
+"{V0730}Ahaha.{W40}.{Sp}. benar{W60}{P0}{F9}{Sd}. Kurasa{W20} sekarang aman."
 
 @ASU_GKD_A:352 PLY 8b8e802b
-"Probably... huh. I'd better brace myself."
+"Kurasa... ya. Aku harus bersiap-siap."
 
 @ASU_GKD_A:353 SYS b60adaca
-...And so I practiced with Sakino at the riverbank.
+...Begitulah aku berlatih bersama Sakino di tepi sungai.
 
 @ASU_GKD_A:354 ASU d62135e7
-"{V0731}S-{W30}sorry~~~!"
+"{V0731}M-{W30}maaf~~~!"
 
 @ASU_GKD_A:355 PLY 96a90a36
-"Haha... it's fine, it's fine."
+"Haha... tidak apa-apa, tidak apa-apa."
 
 @ASU_GKD_A:357 ASU 93c23f94
-"{V0732}Hey, {Nm},{W20} want to stop somewhere on the way home?"
+"{V0732}Hei, {Nm},{W20} mau mampir ke suatu tempat sebelum pulang?"
 
 @ASU_GKD_A:358 PLY 1e17e7f0
-"Sure. Where do you want to go?"
+"Boleh. Kamu mau ke mana?"
 
 @ASU_GKD_A:359 ASU c51630a9
-"{V0733}Let's{W40} see...{W60} I know!{W70} Want to walk{W30} along the tree-lined path together?"
+"{V0733}Coba {W40}kupikir{W60}... aku {W70}tahu! Mau berjalan{W30} bersama di jalan yang rindang?"
 
 @ASU_GKD_A:360 PLY da5f717a
-"The tree-lined path? Nice, let's go!"
+"Jalan yang rindang? Bagus juga, ayo!"
 
 @ASU_GKD_A:361 ASU 070d287e
-"{V0734}Yeah!"
+"{V0734}Iya!"
 
 @ASU_GKD_A:362 ASU 25f53480
-"{V0735}Around here{W30} it already feels a little{W5} {F2}{Ec}like{W5} autumn."
+"{V0735}Di sekitar sini{W30} sudah terasa sedikit seperti{W5}{F2}{Ec} musim{W5} gugur."
 
 @ASU_GKD_A:363 ASU 1cd8f6a3
-"{V0736}Hey,{W55} when autumn comes,{W45} {F2}want to go{W5} cycling together?"
+"{V0736}Hei,{W55} kalau musim gugur {W45}tiba{F2}, mau {W5}bersepeda bersama?"
 
 @ASU_GKD_A:364 PLY 36e6a4db
-"Cycling? Sounds great."
+"Bersepeda? Kedengarannya seru."
 
 @ASU_GKD_A:365 ASU 94e16ded
-"{V0737}Really?{W30} Then let's go!{W20} Okay?"
+"{V0737}Benarkah? {W30}Kalau begitu, ayo! Janji{W20}, ya?"
 
 @ASU_GKD_A:366 PLY 5f19706c
-"Yeah. Let's go together."
+"Iya. Kita pergi bersama."
 
 @ASU_GKD_A:367 ASU 040221f1
-"{V0738}Yay!{W30} {Ec}It's a promise!"
+"{V0738}Hore{W30}{Ec}! Janji!"
 
 @ASU_GKD_A:368 ASU def88591
-"{V0739}When winter comes,{W20} skiing and skating."
+"{V0739}Kalau musim dingin, kita {W20}bermain ski dan seluncur es."
 
 @ASU_GKD_A:369 PLY 739d9f61
-"Uh-huh."
+"Iya."
 
 @ASU_GKD_A:370 ASU aaa1c6d2
-"{V0740}And in spring{W10} I want to go{W15} jogging in the nature park."
+"{V0740}Lalu musim {W10}semi, aku ingin{W15} joging di taman alam."
 
 @ASU_GKD_A:371 PLY fdaba6da
-"Haha, your seasons are all about sports, Sakino."
+"Haha, semua musim kamu isi dengan olahraga, Sakino."
 
 @ASU_GKD_A:372 ASU b59f2364
-"{V0741}Yeah!{W3} Of course!"
+"{V0741}Iya! {W3}Tentu saja!"
 
 @ASU_GKD_A:373 ASU 721d1e46
-"{V0742}I want to do all sorts of things{W25} together..."
+"{V0742}Aku ingin melakukan banyak hal {W25}bersamamu..."
 
 @ASU_GKD_A:374 SYS 0b18eb65
-...And so we walked along the tree-lined path together...
+...Begitulah kami berjalan bersama di jalan yang rindang...
 
 @ASU_GKD_A:376 ASU 9bdc009c
-"{V0743}Hey, {Nm},{W40} want to take the long way again today{W40} and walk{W10} along the tree-lined path?"
+"{V0743}Hei, {Nm},{W40} mau mengambil jalan memutar lagi hari ini{W40} dan berjalan{W10} di jalan yang rindang?"
 
 @ASU_GKD_A:377 PLY 48c2fe63
-"The tree-lined path? Sure."
+"Jalan yang rindang? Tentu."
 
 @ASU_GKD_A:378 ASU e04fd0ed
-"{V0744}Then let's go!"
+"{V0744}Kalau begitu, ayo!"
 
 @ASU_GKD_A:379 ASU 9272f48a
-"{V0745}Hey, {Nm},{W40} {F7}do you remember our promise{W30} to go cycling{W20} {F3}in autumn?"
+"{V0745}Hei, {Nm},{W40} {F7}kamu ingat janji kita untuk bersepeda{W30} saat {W20}musim{F3} gugur?"
 
 @ASU_GKD_A:380 ASU 8149c3f5
-"{V0746}It's a{W10} promise, okay?{W40} {F9}I'm{W20} really looking forward to it."
+"{V0746}Itu janji{W10}, ya? Aku{W40}{F9} benar{W20}-benar menantikannya."
 
 @ASU_GKD_A:381 PLY 0e1d1ec4
-"I'm looking forward to it too."
+"Aku juga menantikannya."
 
 @ASU_GKD_A:382 ASU 2e6ec051
-"{V0747}When we go,{W35} I want to{W10} {Ec}ride right through here."
+"{V0747}Kalau nanti bersepeda{W35}, aku{W10}{Ec} ingin melewati jalan ini."
 
 @ASU_GKD_A:383 PLY fc897b6c
-"Nice."
+"Bagus."
 
 @ASU_GKD_A:384 ASU aef67917
-"{V0748}Skiing and skating in winter,{W35} {F3}{Ec}and jogging in spring!"
+"{V0748}Musim dingin bermain ski dan seluncur{W35}{F3}{Ec} es, lalu musim semi joging!"
 
 @ASU_GKD_A:385 PLY 7aa469c1
 "Haha..."
 
 @ASU_GKD_A:386 PLY 1bad8649
-(I promised, but can I keep up with Sakino's stamina? Especially the jogging...)
+(Aku sudah berjanji, tapi apa aku kuat mengikuti stamina Sakino? Apalagi kalau joging...)
 
 @ASU_GKD_A:387 ASU 024bd1f0
-"{V0749}What's wrong, {Nm}?"
+"{V0749}Ada apa, ?{Nm}"
 
 @ASU_GKD_A:388 PLY e6f293a5
-"N-nothing, it's nothing. Haha..."
+"T-tidak apa-apa. Haha..."
 
 @ASU_GKD_A:389 SYS 72727a38
-...And so I walked along the tree-lined path with Sakino.
+...Begitulah aku berjalan di jalan yang rindang bersama Sakino.

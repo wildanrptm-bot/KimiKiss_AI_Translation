@@ -1,35 +1,35 @@
-# ASU_FEV -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_FEV -- Indonesian translation complete (678 records).
 # Format: docs/translation-format.md
 
 @ASU_FEV:67 PLY 945fa3a3
-(Oh, the soccer club is practicing. I wonder if Sakino is there...)
+(Oh, klub sepak bola sedang latihan. Apa Sakino ada di sana...)
 
 @ASU_FEV:70 PLY 60d5d20c
-(Ah, there she is...)
+(Ah, itu dia...)
 
 @ASU_FEV:78 ASU eb2d8f72
-"{V0944}{W5}Spread out more{W20} over there!"
+"{V0944}{W5}Buka formasi lebih{W20} lebar di sana!"
 
 @ASU_FEV:79 ASU dd073fc4
-"{V0945}{W10}You too! {W12}Draw the marker in and open up space!"
+"{V0945}{W10}Kamu juga! {W12}Tarik pemain bertahan ke dalam dan buka ruang!"
 
 @ASU_FEV:80 PLY 995ad952
-(...Obviously, but she's really serious.)
+(...Ya jelas, tapi dia benar-benar serius.)
 
 @ASU_FEV:81 PLY d216d38a
-(Sakino's a girl, so she can't play in the matches...)
+(Sakino perempuan, jadi dia tidak bisa ikut pertandingan...)
 
 @ASU_FEV:82 PLY 236de1d9
-(But isn't that what they call a playmaker? She's amazing...)
+(Tapi bukankah dia seperti playmaker? Hebat sekali...)
 
 @ASU_FEV:83 ASU c1ee7014
-"{V0946}{W5}Here I go!"
+"{V0946}{W5}Ini dia!"
 
 @ASU_FEV:86 PLY 79a1ace7
-(It's not the mood to call out to her. I'll go.)
+(Tidak tepat rasanya menyapanya sekarang. Aku pergi saja.)
 
 @ASU_FEV:89 PLY 8335704a
-(Ah, the person walking over from there is...)
+(Ah, orang yang berjalan kemari itu...)
 
 @ASU_FEV:102 PLY a5ece806
 "Sakino."
@@ -38,199 +38,199 @@
 "{V0947}Oh, {Nm}."
 
 @ASU_FEV:104 PLY 832fcb7f
-"What are you up to?"
+"Sedang apa?"
 
 @ASU_FEV:108 ASU d2127493
-"{V0948}{W5}Well...{W30} I'm heading to the Staff Room."
+"{V0948}{W5}Begini{W30}... aku mau ke ruang guru."
 
 @ASU_FEV:109 PLY 255611d7
-"The Staff Room?"
+"Ruang guru?"
 
 @ASU_FEV:110 ASU 9407c6e6
-"{V0949}{W5}Yeah.{W30} {Eh}The English teacher{W25} called me in."
+"{V0949}{W5}Iya. {W30}Guru{Eh} bahasa Inggris{W25} memanggilku."
 
 @ASU_FEV:111 PLY 9a41f394
-"Called you in? Why?"
+"Dipanggil? Kenapa?"
 
 @ASU_FEV:113 ASU 4224c94b
-"{V0950}{W5}My quiz{W15} results{W15} were awful...{W50} so I have to take a remedial lesson."
+"{V0950}{W5}Nilai kuisku{W15} buruk{W15} sekali...{W50} jadi aku harus ikut kelas remedial."
 
 @ASU_FEV:114 PLY cb3d5be3
-"I see, what bad luck..."
+"Begitu, sial sekali..."
 
 @ASU_FEV:115 ASU e919cb1a
-"{V0951}{W10}Geez...{W55} that teacher is{W10} so mean.{W70} {F9}Giving a quiz{W5} right after{W25} summer vacation ends{W15} is awful, don't you think?"
+"{V0951}{W10}Aduh...{W55} gurunya kejam sekali{W10}. Memberi{W70}{F9} kuis tepat{W5} setelah liburan{W25} musim panas berakhir{W15} itu keterlaluan, kan?"
 
 @ASU_FEV:116.1 - dba5feda
-{Ti0}- That's the teacher's fault／- Maybe they wanted to see how you did?／- Aren't remedial lessons after school?
+{Ti0}- Itu salah gurunya／- Mungkin dia ingin melihat hasil belajarmu selama liburan?／- Bukankah kelas remedial biasanya sepulang sekolah?
 
 @ASU_FEV:117 PLY 56dc4687
-"That's the teacher's fault."
+"Itu salah gurunya."
 
 @ASU_FEV:118 ASU 0c895022
-"{V0952}Right~?"
+"{V0952}Iya, kan~?"
 
 @ASU_FEV:119 PLY 815a4b5f
-"Maybe they wanted to see how you did over the summer?"
+"Mungkin dia ingin melihat hasil belajarmu selama liburan musim panas?"
 
 @ASU_FEV:120 ASU d03eea96
-"{V0954}{W15}The only{W5} result{W10} of my summer{W15} is{W5} that my dribbling got better."
+"{V0954}{W15}Satu-satunya{W5} hasil{W10} liburanku cuma{W15} kemampuan{W5} dribelku yang meningkat."
 
 @ASU_FEV:121 PLY 59b464a8
 "Hahaha."
 
 @ASU_FEV:122 PLY 84f54fe7
-"Aren't remedial lessons usually after school?"
+"Bukankah kelas remedial biasanya sepulang sekolah?"
 
 @ASU_FEV:123 ASU dcaac215
-"{V0955}{W10}I said I have club activities after school,{W5} so{W25} they told me to come{W5} at lunch break.{F6}"
+"{V0955}{W10}Kataku sepulang sekolah ada kegiatan klub, jadi mereka{W5} {W25}menyuruhku datang saat istirahat{W5} makan siang.{F6}"
 
 @ASU_FEV:124 PLY 14329e37
-"I see. Isn't it good they at least put your club first?"
+"Begitu. Setidaknya mereka mendahulukan klubmu, bagus, kan?"
 
 @ASU_FEV:125 ASU 68ffad85
-"{V0956}That's{W15} true, but..."
+"{V0956}Benar {W15}juga, tapi..."
 
 @ASU_FEV:126 ASU c14a3686
-"{V0957}{W10}Aaah,{W25}{W45} I wish summer{W5} vacation{W5} would come again. {W85}Soccer,{W15} the beach,{W25} the mountains...{W57} So much fun!{F6}"
+"{V0957}{W10}Aaaah{W25}{W45}, andai liburan{W5} musim {W5}panas datang lagi. {W85}Sepak {W15}bola, pantai{W25}, pegunungan...{W57} seru sekali!{F6}"
 
 @ASU_FEV:127 PLY e2fbfbf6
-"Hahaha, it just ended."
+"Hahaha, liburannya baru saja selesai."
 
 @ASU_FEV:129 ASU 841213db
-"{V0958}Ahaha,{W30} you're right..."
+"{V0958}Ahaha{W30}, kamu benar..."
 
 @ASU_FEV:130 ASU ecf9fdf2
-"{V0959}{W20}Sigh...{W30} Oh well,{W50} I'm off to my remedial lesson.{F9}"
+"{V0959}{W20}Huft..{W30}. yah, aku{W50} berangkat ikut remedial.{F9}"
 
 @ASU_FEV:131 PLY 9c66d7f8
-"Good luck."
+"Semangat."
 
 @ASU_FEV:133 ASU 3838a785
-"{V0960}See ya!"
+"Sampai{V0960} nanti!"
 
 @ASU_FEV:135 PLY a99d6dfc
-(Hmm. I've got nothing else to do, so maybe I'll read a book for once...)
+(Hmm. Tidak ada kegiatan lain, mungkin sesekali aku membaca buku...)
 
 @ASU_FEV:136 PLY 141cad88
-(It's lunch break, so it'll probably be crowded. I'd better grab a seat first...)
+(Sekarang istirahat makan siang, jadi mungkin ramai. Sebaiknya aku mencari tempat duduk dulu...)
 
 @ASU_FEV:137 PLY 4ed3d069
-(Huh? Isn't that...)
+(Hah? Jangan-jangan itu...)
 
 @ASU_FEV:143 PLY 98f4294d
-(It's Sakino... Hahaha... she's dozing on her textbook. And fast asleep, too...)
+(Itu Sakino... Hahaha... dia tertidur di atas buku pelajarannya. Lelap sekali...)
 
 @ASU_FEV:144 PLY c4350955
-(The Library has air conditioning, so it feels nice.)
+(Perpustakaan berpendingin udara, jadi sejuk.)
 
 @ASU_FEV:145 PLY 060b5142
-(It'd be a shame to wake her. I'll find another seat...)
+(Sayang kalau dibangunkan. Aku cari tempat duduk lain saja...)
 
 @ASU_FEV:146 SYS aa192408
-...And so I left the sleeping Sakino alone.
+...Begitulah, aku membiarkan Sakino yang tertidur.
 
 @ASU_FEV:148 PLY 233c8ac4
-(Uh-oh... I'm going to be late...)
+(Waduh... aku akan terlambat...)
 
 @ASU_FEV:149 PLY e5982a3b
-(I have to run... huff, huff...)
+(Aku harus lari... huff, huff...)
 
 @ASU_FEV:150 PLY 98dba115
-(Huff, huff, huff... ugh, I'm drenched in sweat!)
+(Huff, huff, huff... aduh, aku berkeringat deras!)
 
 @ASU_FEV:151 PLY e6681036
-"Huff, huff, huff... Yes! I think I'll make it somehow!"
+"Huff, huff, huff... ya! Sepertinya aku masih sempat!"
 
 @ASU_FEV:152 ASU b9042f95
-"{V0961}Huff,{W20} huff,{W35} lucky! {W25}I'm going to make it!"
+"{V0961}Huff,{W20} huff{W35}, untung{W25}! Aku pasti sempat!"
 
 @ASU_FEV:153 PLY 94a34c08
-(Hm? Who just passed me...)
+(Hm? Siapa yang baru saja melewatiku...)
 
 @ASU_FEV:155 ASU cf7876cd
-"{V0962}Huh? {Nm}!"
+"{V0962}Hah? {Nm}!"
 
 @ASU_FEV:156 PLY 3a4e5feb
-"I knew it... Sakino... huff, huff..."
+"Kuduga... Sakino... huff, huff..."
 
 @ASU_FEV:158 ASU 1ee229d6
-"{V0963}Did you oversleep too, {Nm}? {Sp}{W55}I{W10} overslept as well.{W60} The Japan national team's{W15} kickoff{W15} was at 1 a.m.!"
+"{V0963}Kamu juga bangun kesiangan{Nm}, {Sp}{W55}?{W10} Aku juga kesiangan. Pertandingan{W60} timnas Jepang dimulai{W15} pukul{W15} satu dini hari!"
 
 @ASU_FEV:159 PLY 7f650535
-"Huff, huff... I see..."
+"Huff, huff... begitu..."
 
 @ASU_FEV:160.1 - 7e6eb491
-{Ti0}- As expected of Sakino, you're so relaxed／- I'm drenched in sweat／- Huff... sorry, don't talk to me...
+{Ti0}- Pantas saja Sakino santai sekali／- Aku berkeringat deras／- Huff... maaf, jangan ajak bicara...
 
 @ASU_FEV:161 PLY 824682e3
-"As expected of Sakino, you're so relaxed."
+"Pantas saja Sakino santai sekali."
 
 @ASU_FEV:162 ASU 41885e33
-"{V0964}Hehe,{W40} I'm used to running."
+"{V0964}Hehe, aku{W40} sudah terbiasa berlari."
 
 @ASU_FEV:163 PLY 3cd9f6e0
-"Huff, huff... I envy you."
+"Huff, huff... aku iri."
 
 @ASU_FEV:164 ASU 1c537f2b
-"{V0965}Huh?"
+"{V0965}Hah?"
 
 @ASU_FEV:165 PLY 2ecc2a79
-"You're so athletic, Sakino... I envy that... huff, huff..."
+"Kamu atletis sekali, Sakino... aku iri... huff, huff..."
 
 @ASU_FEV:167 ASU 0d790687
 "{V0966}Ahaha..."
 
 @ASU_FEV:168 ASU 115924c4
-"{V0967}Being praised{W10} by someone out of breath{W15} is kind of weird.{F3}"
+"{V0967}Aneh juga dipuji{W10} oleh orang yang sedang{W15} terengah-engah.{F3}"
 
 @ASU_FEV:169 PLY c2d63de2
-"Hahaha... sorry."
+"Hahaha... maaf."
 
 @ASU_FEV:170 PLY dff87801
-"I'm drenched in sweat."
+"Aku berkeringat deras."
 
 @ASU_FEV:171 ASU bbdc9b4f
-"{V0968}You really are,{W50} so much sweat.{W40} Are you okay?"
+"{V0968}Benar, keringatmu {W50}banyak sekali. Kamu{W40} tidak apa-apa?"
 
 @ASU_FEV:172 PLY 8b9949d5
-"Hahaha... I'm fine."
+"Hahaha... aku tidak apa-apa."
 
 @ASU_FEV:173 ASU f0453a6e
-"{V0969}I'd lend you a towel,{W50} but I washed mine and left it{W10} hanging in the clubroom..."
+"{V0969}Aku mau meminjamkan handuk{W50}, tapi handukku kucuci lalu kutinggalkan{W10} tergantung di ruang klub..."
 
 @ASU_FEV:174 PLY 7aa469c1
 "Hahaha..."
 
 @ASU_FEV:175 PLY 5cb95214
-"Huff, huff... sorry, don't talk to me..."
+"Huff, huff... maaf, jangan ajak bicara..."
 
 @ASU_FEV:176 ASU d9fea3e8
-"{V0970}Are you okay?"
+"{V0970}Kamu tidak apa-apa?"
 
 @ASU_FEV:177 PLY 423b2d24
-"Huff, huff... s-somehow..."
+"Huff, huff... e-entah bagaimana..."
 
 @ASU_FEV:178 ASU e3299c0c
-"{V0971}Want me to carry you on my back?"
+"{V0971}"Mau kugendong?"
 
 @ASU_FEV:179 PLY 73a43635
-"No, that's a bit much, even so..."
+"Tidak, itu agak berlebihan..."
 
 @ASU_FEV:180 ASU efc84854
-"{V0972}Ahaha,{W30} I{W5} guess not."
+"{V0972}Ahaha, kurasa{W30}{W5} tidak, ya."
 
 @ASU_FEV:181 ASU bf550572
-"{V0973}Okay! {W20}If we're late,{W5} the{W5} teacher will yell at us,{Ec} {W20}so{W5} let's push through{W5} together!"
+"{V0973}Oke! Kalau{W20} kita terlambat{W5}{W5}, guru akan memarahi kita{Ec}{W20}{W5}. Ayo kita berjuang{W5} bersama!"
 
 @ASU_FEV:182 PLY a802f358
-"Right. Here goes...!"
+"Benar. Ini dia...!"
 
 @ASU_FEV:183 SYS e472e997
-...And so I dashed into school with Sakino.
+...Begitulah aku berlari masuk ke sekolah bersama Sakino.
 
 @ASU_FEV:184 SYS 5edc569c
-Thanks to Sakino running with me, I wasn't late. Lucky.
+Berkat Sakino berlari bersamaku, aku tidak terlambat. Untunglah.
 
 @ASU_FEV:186 ASU 7d8342fb
 "{V0974}Oh, {Nm}!"
@@ -239,850 +239,850 @@ Thanks to Sakino running with me, I wasn't late. Lucky.
 "Oh, Sakino."
 
 @ASU_FEV:189 PLY d91eac50
-"Is it PE next?"
+"Berikutnya pelajaran olahraga?"
 
 @ASU_FEV:190 ASU 70878c4b
-"{V0975}Yep!"
+"{V0975}Iya!"
 
 @ASU_FEV:191.1 - daf5b385
-{Ti0}- Hahaha, you look excited／- It's hot, that must be rough／- Your gym clothes suit you
+{Ti0}- Hahaha, kamu kelihatan bersemangat／- Panas sekali, pasti berat／- Seragam olahragamu cocok sekali
 
 @ASU_FEV:192 PLY e4f2c603
-"Hahaha, you look excited."
+"Hahaha, kamu kelihatan bersemangat."
 
 @ASU_FEV:193 ASU 7680a9fe
-"{V0976}Yeah! {W20}I love PE.{W30} I got so pumped that I'm {Ec}the first one here!"
+"{V0976}Iya! Aku {W20}suka pelajaran{W30} olahraga. Aku terlalu bersemangat {Ec}sampai datang paling awal!"
 
 @ASU_FEV:194 PLY e99d952b
-"It's hot, that must be rough."
+"Panas sekali, pasti berat."
 
 @ASU_FEV:195 ASU 2dc7e77d
-"{V0977}Nope,{W15} not at all!{W40} I {Ec}{W5}love{W10} the heat."
+"{V0977}Tidak {W15}sama sekali! Aku{W40} {Ec}{W5}suka {W10}cuaca panas."
 
 @ASU_FEV:196 PLY afa75293
-"Your gym clothes suit you."
+"Seragam olahragamu cocok sekali."
 
 @ASU_FEV:197 ASU 2659e8e6
-"{V0978}You think? {F3}{Ec}{W20}Thanks."
+"Menurutmu{V0978} begitu? Terima{F3}{Ec}{W20} kasih."
 
 @ASU_FEV:198 PLY 2c0ba895
-"You seem really athletic, Sakino."
+"Kamu kelihatan sangat atletis, Sakino."
 
 @ASU_FEV:199 ASU 3eab304d
-"{V0979}Yeah,{W10} I get that a lot. {F2}{W40}I've had a 5 in PE{W20} since first grade."
+"{V0979}Iya, aku{W10} sering dengar begitu. {F2}{W40}Sejak kelas satu, nilai{W20} olahragaku selalu lima."
 
 @ASU_FEV:200 PLY 0544cca5
-"Wow, really? That's amazing."
+"Wah, benarkah? Hebat sekali."
 
 @ASU_FEV:201 ASU 3e237636
-"{V0980}In exchange,{W40} everything else{W15} is a{W5} disaster..."
+"{V0980}Sebagai gantinya{W40}, nilai pelajaran {W15}lainnya{W5} berantakan..."
 
 @ASU_FEV:202 PLY cdf79a18
 "Hahahaha."
 
 @ASU_FEV:203 ASU b8e47de1
-"{V0981}Okay, I'm off. See you, {Nm}."
+"{V0981}Oke, aku pergi dulu. Sampai nanti,{Nm} ."
 
 @ASU_FEV:204 PLY e03a6130
-"Yeah, see you."
+"Iya, sampai nanti."
 
 @ASU_FEV:206 PLY 50894e53
-(I wonder if the soccer club is practicing. Is Sakino...)
+(Apa klub sepak bola sedang latihan? Apa Sakino...)
 
 @ASU_FEV:207 ASU 9ee5c5a1
-"{V0982}{Nm}, {F3}did you come to watch practice?"
+"{V0982}{Nm}, {F3}kamu datang menonton latihan?"
 
 @ASU_FEV:208 PLY 20bee2aa
-"Yeah. I wanted to see how hard you're working."
+"Iya. Aku ingin melihat seberapa keras kamu berlatih."
 
 @ASU_FEV:209 ASU 831767e2
-"{V0983}{W20}Thanks.{W30} We're{W10} on a break right now."
+"{V0983}{W20}Terima kasih{W30}. Kami{W10} sedang istirahat sekarang."
 
 @ASU_FEV:210 PLY 696225c1
-"I see."
+"Begitu."
 
 @ASU_FEV:211 PLY 21cba57e
-"When did you start playing soccer, Sakino?"
+"Sakino, kapan kamu mulai bermain sepak bola?"
 
 @ASU_FEV:212 ASU b6306cce
-"{V0650}{W20}When I was in{W5} fourth{W5} grade."
+"{V0650}{W20}Kelas empat{W5}{W5} SD."
 
 @ASU_FEV:213 ASU 5b06e544
-"{V0651}There was a{W20} women's{W5} soccer{W5} broadcast{W5} on TV,{P1} {F2}{Ec}{W25}and it was so cool."
+"{V0651}Ada siaran pertandingan{W20} {W5}sepak bola{W5} wanita di {W5}TV, dan kelihatannya{P1}{F2}{Ec}{W25} keren sekali."
 
 @ASU_FEV:214 PLY 61f11888
-"A high school tournament or something?"
+"Turnamen SMA atau semacamnya?"
 
 @ASU_FEV:215 ASU abe95b63
-"{V0652}Nope,{W40} there's a pro league for women too,{F2} {W10}and{W10} it was that."
+"Bukan{V0652}, ada{W40} liga profesional wanita juga, dan yang disiarkan itu {F2}pertandingan{W10}{W10} liga tersebut."
 
 @ASU_FEV:216 PLY 5cf5173c
-"Oh, I see."
+"Oh, begitu."
 
 @ASU_FEV:217 ASU 1502c6fa
-"{V0653}Yeah.{F9} {W40}...And so,{W40} I thought{W10} I'd like to be{Ec} {W10}like that someday."
+"{V0653}Iya. Saat{F9}{W40} itu aku berpikir{W40} ingin{W10} menjadi seperti mereka{Ec}{W10} suatu hari nanti."
 
 @ASU_FEV:218.1 - 081d668d
-{Ti0}- You can do it, Sakino／- You're already cool, Sakino／- ...Well, they say dream big
+{Ti0}- Kamu pasti bisa, Sakino／- Kamu sudah keren, Sakino／- ...Yah, kata orang bermimpilah setinggi mungkin
 
 @ASU_FEV:219 PLY bb4ed082
-"You can do it, Sakino."
+"Kamu pasti bisa, Sakino."
 
 @ASU_FEV:220 ASU a31dcab1
-"{V0654}Huh?"
+"{V0654}Hah?"
 
 @ASU_FEV:221 PLY e8829324
-"If you work toward your dream, I'm sure it'll pay off."
+"Kalau kamu berusaha mengejar impianmu, pasti akan terwujud."
 
 @ASU_FEV:223 ASU 6ff7ac64
-"{V0655}Yeah...{W60} you're right. {F2}{Eo}{W70}Thank you, {Nm}."
+"{V0655}Iya... {W60}kamu benar. Terima{F2}{Eo}{W70} kasih, {Nm}."
 
 @ASU_FEV:224 PLY bece2596
-"You're already cool, Sakino."
+"Kamu sudah keren, Sakino."
 
 @ASU_FEV:225 ASU d927f6ef
-"{V0656}Huh?"
+"{V0656}Hah?"
 
 @ASU_FEV:226 PLY ba87ab66
-"Passing to the boys, scoring goals... You're really cool!"
+"Mengoper kepada para cowok, mencetak gol... Kamu keren sekali!"
 
 @ASU_FEV:227 ASU ad1911ef
-"{V0657}Really? {Ec}{W40}Thanks!"
+"{V0657}Benarkah? Terima{Ec}{W40} kasih!"
 
 @ASU_FEV:228 PLY 1d514d1a
-"...Well, they say it's good to dream big."
+"...Yah, kata orang kita harus berani bermimpi."
 
 @ASU_FEV:229 ASU 55bc54aa
-"{V0658}Yeah,{F9}{W50} you're {Sp}right."
+"{V0658}Iya,{F9}{W50} kamu benar{Sp}."
 
 @ASU_FEV:230 PLY 07dbbb59
-"I'm player Sakino's number one fan, after all."
+"Lagipula, aku penggemar nomor satu Sakino sang pemain."
 
 @ASU_FEV:231 ASU 01dc4833
 "{V0659}Ah..."
 
 @ASU_FEV:232 PLY 459a7fb3
-"So if there's anything I can do, don't hesitate to tell me."
+"Kalau ada yang bisa kubantu, jangan sungkan meminta."
 
 @ASU_FEV:234 ASU eac97616
-"{V0660}Thank you, {Eo}{Nm}."
+"{V0660}Terima kasih, {Eo}{Nm}."
 
 @ASU_FEV:235 ASU 5058e923
-"{V0984}Okay, {W20}back to practice!"
+"{V0984}Oke, {W20}kembali latihan!"
 
 @ASU_FEV:236 PLY 1e5f6374
-"Yeah, good luck."
+"Iya, semangat."
 
 @ASU_FEV:237 ASU b063c073
-"{V0985}See ya!"
+"Sampai{V0985} nanti!"
 
 @ASU_FEV:239 PLY da352735
-(At this time, Sakino should be at the Pool...)
+(Saat ini, Sakino seharusnya ada di kolam renang...)
 
 @ASU_FEV:240 PLY e14ad90b
-(Should I go peek... what should I do...)
+(Apa aku mengintip saja... bagaimana, ya...)
 
 @ASU_FEV:241 PLY 624327d6
-(I can go to the soccer club without holding back, but the Swim Club is another matter...)
+(Aku bisa datang ke klub sepak bola tanpa sungkan, tapi Klub Renang lain ceritanya...)
 
 @ASU_FEV:242 PLY f96cb40d
-(Not that I don't go there often, even so...)
+(Padahal aku juga cukup sering ke sana...)
 
 @ASU_FEV:244 PLY 68de5c73
-"Ah! Sakino! Dressed like that in a place like this..."
+"Ah! Sakino! Kamu berpakaian seperti itu di tempat seperti ini..."
 
 @ASU_FEV:246 ASU eb731513
-"{V0986}{W10}Ah! {Nm}! {W10}Pretend you didn't see me!"
+"{V0986}{W10}Ah! !{Nm} Anggap{W10} saja kamu tidak melihatku!"
 
 @ASU_FEV:247 PLY 2429bb31
-"Huh?! Pretend I didn't see..."
+"Hah?! Anggap aku tidak melihat..."
 
 @ASU_FEV:251 PLY 50a1bcfc
-"She's gone..."
+"Dia sudah pergi..."
 
 @ASU_FEV:252 TOM 299eca1e
-"{V0094}Oh, {Nm}. {W20}Did Sakino{W10} come{W10} this way?"
+"{V0094}Oh,{Nm} .{W20} Sakino{W10} lewat{W10} sini?"
 
 @ASU_FEV:253 PLY af0892a1
-"Ah, Ms. Kawada!"
+"Ah, Bu Kawada!"
 
 @ASU_FEV:254 PLY 0c31d4c7
-(...I see, so that's what this is about.)
+(...Begitu, jadi ini yang terjadi.)
 
 @ASU_FEV:255 PLY 875c05cc
-"She hasn't come by, why?"
+"Dia belum lewat. Kenapa?"
 
 @ASU_FEV:256 TOM 8ac45347
-"{V0095}{W20}I see..."
+"{V0095}{W20}Begitu..."
 
 @ASU_FEV:257 PLY c2daa92d
-(Even Ms. Kawada is in a swimsuit...)
+(Bahkan Bu Kawada memakai baju renang...)
 
 @ASU_FEV:258 PLY 4352a7b4
-"Did something happen?"
+"Ada apa?"
 
 @ASU_FEV:259 TOM bd9fcf6d
-"{V0096}{W10}Well...{Eo}{W70} I did{W10} something bad to her..."
+"{V0096}{W10}Begini... aku{Eo}{W70} melakukan{W10} sesuatu yang buruk kepadanya..."
 
 @ASU_FEV:260 PLY e7790968
-"Something bad?"
+"Melakukan sesuatu yang buruk?"
 
 @ASU_FEV:261 TOM c1de75ad
-"{V0097}Yes.{W60} She was swimming so well{W45} that I said, '{F3}Want to try{W5} getting timed?'{F9}{W35} And then..."
+"{V0097}Iya.{W60} Dia berenang dengan sangat{W45} baik, jadi aku{F3} bertanya, 'Mau{W5} kucatat waktunya{F9}{W35}?' Lalu..."
 
 @ASU_FEV:262 TOM 5cad760e
-"{V0098}She said, 'No way!'{W5}{W15} and{F6}{W15} ran off..."
+"{V0098}Dia bilang, 'Tidak mungkin{W5}{W15}!'{F6}{W15} lalu kabur..."
 
 @ASU_FEV:263 TOM 0e9a5175
-"{V0099}I didn't think{Eh}{W30} she'd hate it that much..."
+"{V0099}Aku tidak menyangka{Eh}{W30} dia akan begitu membencinya..."
 
 @ASU_FEV:264 PLY bfa07ffb
-"Is that so..."
+"Begitu..."
 
 @ASU_FEV:265 PLY a6f5d99c
-"Maybe she was afraid that if she got a good time, you'd seriously tell her to join the Swim Club?"
+"Mungkin dia takut kalau catatan waktunya bagus, Ibu akan serius menyuruhnya bergabung dengan Klub Renang?"
 
 @ASU_FEV:266 TOM eee6cb99
-"{V0100}...Maybe so.{Eo}{W70} I didn't mean it{W5} that way,{W45} but I can't blame her{W20} for taking it like that."
+"{V0100}...Mungkin. {Eo}{W70}Aku tidak bermaksud{W5} begitu,{W45} tapi wajar kalau dia{W20} mengartikannya demikian."
 
 @ASU_FEV:267 TOM 3c88808e
-"{V0101}If you see her,{W40} tell her I won't ask to time her anymore,{W20} so please come{W10} back.{Ec}{W35} I want to apologize properly."
+"{V0101}Kalau kamu melihatnya{W40}, bilang aku tidak akan meminta mencatat waktunya {W20}lagi. Kumohon dia {W10}kembali.{Ec}{W35} Aku ingin meminta maaf dengan benar."
 
 @ASU_FEV:268 PLY b9eab61d
-"Got it."
+"Mengerti."
 
 @ASU_FEV:269 TOM c5b37414
-"{V0102}Please{W10} do."
+"Tolong{V0102} sampaikan{W10}."
 
 @ASU_FEV:270 PLY 9457644c
-(So that's what happened...)
+(Jadi begitu yang terjadi...)
 
 @ASU_FEV:271 PLY 7e8ca3c1
-(Where did Sakino go? Dressed like that, she can't have gone far...)
+(Ke mana Sakino pergi? Dengan pakaian seperti itu, dia pasti tidak pergi jauh...)
 
 @ASU_FEV:272 PLY 16f51d71
-"{Ts3}Sakino! The teacher apologized! She wants you to come back!"
+"{Ts3}Sakino! Gurunya sudah minta maaf! Dia ingin kamu kembali!"
 
 @ASU_FEV:273 PLY 06ff011d
-"Oh, there you are."
+"Oh, ternyata kamu di sini."
 
 @ASU_FEV:274 ASU 0e3e2d54
-"{V0987}It's not{W40} something she needs to apologize for,{W10} really..."
+"{V0987}Sebenarnya{W40} itu bukan sesuatu yang perlu dimintai{W10} maaf..."
 
 @ASU_FEV:275.1 - 6e63835d
-{Ti0}- Didn't you want to be invited to the Swim Club?／- What's wrong with timing you?／- Running off like that was bold
+{Ti0}- Bukankah kamu ingin diajak bergabung dengan Klub Renang?／- Apa salahnya mencatat waktumu?／- Berani juga kamu kabur begitu saja
 
 @ASU_FEV:276 PLY bc73c9e6
-"Didn't you want to be invited to the Swim Club?"
+"Bukankah kamu ingin diajak bergabung dengan Klub Renang?"
 
 @ASU_FEV:277 ASU 5b602575
-"{V0988}{Eo}No,{W15} that's not it."
+"{V0988}{Eo}Bukan{W15}, bukan begitu."
 
 @ASU_FEV:278 PLY 4e8f0c43
-"Then why?"
+"Kalau begitu, kenapa?"
 
 @ASU_FEV:279 PLY e4426479
-"What's wrong with having your time taken?"
+"Memangnya kenapa kalau waktumu dicatat?"
 
 @ASU_FEV:280 ASU d34cdd25
-"{V0989}Well...{Eo}{W20} I can't do that..."
+"{V0989}Yah... aku{Eo}{W20} tidak bisa begitu..."
 
 @ASU_FEV:281 PLY d9372ba1
-"Why not?"
+"Kenapa tidak?"
 
 @ASU_FEV:282 PLY 72417357
-"Running off dressed like that was bold."
+"Berani juga kamu kabur dengan pakaian seperti itu."
 
 @ASU_FEV:283 ASU f8d0e51f
-"{V0990}{S}{F3}Ahaha,{Eo}{Fe9m3}{W30} I think{W20} so too."
+"{V0990}{S}{F3}Ahaha, {Eo}{Fe9m3}{W30}kurasa begitu{W20} juga."
 
 @ASU_FEV:284 PLY 76261611
-"But why did you run off?"
+"Tapi kenapa kamu kabur?"
 
 @ASU_FEV:285 ASU c75a3252
-"{V0991}Because...{W35} if I swam seriously,{Eo}{W30} and{W10} got a really good time,{W25} I'd feel terrible toward everyone in the Swim Club."
+"{V0991}Soalnya... kalau{W35} aku berenang sungguh-sungguh{Eo}{W30}{W10} dan mencatat waktu yang sangat{W25} bagus, aku akan merasa tidak enak kepada para anggota Klub Renang."
 
 @ASU_FEV:286 ASU e86c060e
-"{V0992}{Fm4}They let me swim as part of my soccer training,{Ec}{W40} and if I beat girls who are seriously training for swimming..."
+"{V0992}{Fm4}Mereka mengizinkanku berenang sebagai bagian dari latihan sepak{Ec}{W40} bola. Kalau aku mengalahkan para gadis yang sungguh-sungguh berlatih renang..."
 
 @ASU_FEV:287 ASU 99c0ed82
-"{V0993}{Eo}{Fe9m6}I couldn't go to the pool anymore..."
+"{V0993}{Eo}{Fe9m6}Aku tidak bisa berenang di kolam itu lagi..."
 
 @ASU_FEV:288 PLY 8bc45c8d
-"I see... You're right."
+"Begitu... kamu benar."
 
 @ASU_FEV:289 ASU 13cb99c9
-"{V0994}{Fm3}Ms. Kawada,{W40} I'm glad she's fond of me,{Fm6}{W30} but I wish she'd be a little more considerate..."
+"{V0994}{Fm3}Bu Kawada menyayangiku{W40}, itu membuatku senang{Fm6}{W30}, tapi aku berharap beliau sedikit lebih pengertian..."
 
 @ASU_FEV:290 PLY 6346027e
-"She said she won't ask to time you anymore."
+"Katanya dia tidak akan meminta mencatat waktumu lagi."
 
 @ASU_FEV:291 ASU acb1debb
-"{V0995}{F4}Really?"
+"{V0995}{F4}Benarkah?"
 
 @ASU_FEV:292 PLY 0a7cf62b
-"Yeah. She seemed really sorry."
+"Iya. Beliau kelihatan sangat menyesal."
 
 @ASU_FEV:293 ASU fde62967
-"{V0996}Then I guess I'll go back.{S}{Ec}{F2}{W40} I can't stay here{W35} like this forever."
+"{V0996}Kalau begitu, kurasa aku akan kembali{S}{Ec}{F2}{W40}. Aku tidak bisa terus{W35} bersembunyi di sini."
 
 @ASU_FEV:294 PLY 1b758669
-"Haha, true."
+"Haha, benar juga."
 
 @ASU_FEV:295 ASU 1569961c
-"{V0997}{Sd}{Eo}{Fe2m3}See you, {Nm}."
+"{V0997}{Sd}{Eo}{Fe2m3}Sampai nanti,{Nm} ."
 
 @ASU_FEV:296 PLY 570f459d
-"Yeah. See you."
+"Iya. Sampai nanti."
 
 @ASU_FEV:297 TOM 8773aa21
 "{V0103}Oh, {Nm}."
 
 @ASU_FEV:298 PLY f4664d6d
-"Oh, Ms. Kawada, what is it?"
+"Oh, Bu Kawada. Ada apa?"
 
 @ASU_FEV:299 TOM 342df9aa
-"{V0104}{Nm}, you're{W35} friends{W20} with Sakino, right?"
+"{V0104}{Nm}, kamu berteman{W35} {W20}dengan Sakino, kan?"
 
 @ASU_FEV:300 PLY 0a8272a4
-"Yes, why?"
+"Iya, memangnya kenapa?"
 
 @ASU_FEV:301 TOM b36f2b41
-"{V0105}Lately,{W15} she{W45} hasn't{W15} shown up at the Swim Club,{W40} and I wonder if you know why?"
+"{V0105}Akhir-akhir{W15}{W45} ini dia{W15} tidak datang ke Klub Renang{W40}. Apa kamu tahu alasannya?"
 
 @ASU_FEV:302 PLY 7cb658b8
-"Huh...?"
+"Hah...?"
 
 @ASU_FEV:303 PLY 2b3553ff
-"It's... because she's studying with me."
+"Karena dia belajar denganku."
 
 @ASU_FEV:304 TOM e8c5355e
-"{V0106}{F4}What?!{W45} With{W10} you...{W40} studying?!"
+"{V0106}{F4}Apa?!{W45} Kamu{W10}... {W40}belajar?!"
 
 @ASU_FEV:305 PLY cbc6d527
-"Yes. Today we're going to the Library together..."
+"Iya. Hari ini kami akan pergi ke perpustakaan bersama..."
 
 @ASU_FEV:306 TOM 621dc36e
-"{V0107}{F3}I see,{W60} that's{W20} a very{W10} good thing.{Fe9}{W70} I've been worried about her{W5} grades{W25} too..."
+"{V0107}{F3}Begitu{W60}, itu{W20} bagus{W10} sekali. Aku{Fe9}{W70} juga khawatir dengan{W5} nilainya{W25}..."
 
 @ASU_FEV:307 TOM 31d782e1
-"{V0108}{Fe7m4}She's{W30} studying...{W85} even though no matter{W10} how often I told her,{W20} it never worked..."
+"{V0108}{Fe7m4}Dia belajar{W30}... padahal{W85} sesering apa pun{W10} aku menyuruhnya, tidak{W20} pernah berhasil..."
 
 @ASU_FEV:308 TOM 13bf70d6
-"{V0109}{F3}{Ec}Fufu,{W50} girls,{W10} hm?{Fe9}{Eo}{W80} I{W20} had times like that{W10} too..."
+"{V0109}{F3}{Ec}Fufu, {W50}masa muda{W10}, ya{Fe9}{Eo}{W80}?{W20} Aku juga pernah seperti{W10} itu..."
 
 @ASU_FEV:309 TOM eb1a6522
-"{V0110}{F3}{Eh}{Ts1}Youth,{W20} huh...{Fe4}{Ec}{W60} how I envy it..."
+"{V0110}{F3}{Eh}{Ts1}Masa muda{W20}... {Fe4}{Ec}{W60}betapa aku iri..."
 
 @ASU_FEV:310 PLY bbb7b860
-"Sorry? What was that?"
+"Maaf? Ibu bilang apa?"
 
 @ASU_FEV:311 TOM df717c0d
-"{V0111}{Eo}{F4}{B100}N-{W10}nothing.{F3}{Ec}{W50} Study{W50} hard."
+"T{V0111}{Eo}{F4}{B100}-tidak{W10} ada. Belajarlah{F3}{Ec}{W50} yang{W50} rajin."
 
 @ASU_FEV:312 PLY 2279aba8
-"Y-yes..."
+"I-iya..."
 
 @ASU_FEV:313 TOM 0f9e74e7
-"{V0112}{Eo}See you."
+"Sampai{V0112}{Eo} jumpa."
 
 @ASU_FEV:314 PLY d9ce4426
-"Yes. Excuse me."
+"Iya, permisi."
 
 @ASU_FEV:316 PLY 4719925a
-(Ow... that was clumsy, scraping my knee in PE... I'll get a bandage.)
+(Aduh... lututku tergores saat pelajaran olahraga. Aku akan mengambil plester.)
 
 @ASU_FEV:317 ASU 031879b3
-"{V0998}Huh? {Nm}. What's up?"
+"{V0998}Hah?{Nm} . Ada apa?"
 
 @ASU_FEV:318 PLY ec02d0f7
-"I should ask you, why are you here?"
+"Harusnya aku yang bertanya. Kamu sedang apa di sini?"
 
 @ASU_FEV:319 ASU 0227ab95
-"{V0999}A girl in my class felt sick,{W10} so I brought her."
+"Ada{V0999} teman sekelasku yang merasa tidak enak badan{W10}, jadi aku mengantarnya."
 
 @ASU_FEV:320 ASU f058a7d5
-"{V1000}{W10}Didn't I tell you?{W30} I'm{W30} on the Health and PE Committee."
+"{V1000}{W10}Bukankah sudah kubilang{W30}? Aku{W30} anggota Komite Kesehatan dan Olahraga."
 
 @ASU_FEV:321 PLY dcfd2899
-"Oh, right."
+"Oh, benar."
 
 @ASU_FEV:322 PLY fa3783da
-"...So is the sick girl anemic?"
+"...Jadi siswi yang sakit itu anemia?"
 
 @ASU_FEV:323 ASU c61aa857
-"{V1001}{W10}Looks like it.{W30} She studied{W10} late{W10} last night,{W50} and skipped breakfast.{F3}{W65} The teacher's{W35} checking on her in back."
+"{V1001}{W10}Sepertinya begitu{W30}. Dia belajar{W10} sampai{W10} larut malam{W50} dan tidak sarapan. {F3}{W65}Gurunya sedang{W35} memeriksanya di belakang."
 
 @ASU_FEV:324 ASU 06d29003
-"{V1002}{W20}Studying{W10} late{W25} and skipping{W5} breakfast,{W15} that's the opposite{W10} of me."
+"{V1002}{W20}Belajar {W10}sampai{W25} larut dan melewatkan{W5} sarapan{W15}, itu kebalikan {W10}dariku."
 
 @ASU_FEV:325 ASU 7766548a
-"{V1003}...Oh, {Nm},{W5} you scraped your knee."
+"{V1003}...Oh,{Nm} {W5}, lututmu tergores."
 
 @ASU_FEV:326 PLY 02446baf
-"A bit in PE."
+"Sedikit saat olahraga."
 
 @ASU_FEV:327 ASU 6dcda444
-"{V1004}{W10}Sit down,{W30} I'll disinfect it."
+"{V1004}{W10}Duduklah, akan{W30} kubersihkan lukanya."
 
 @ASU_FEV:328 PLY 22559512
-"Huh? It's fine, it's just this. A bandage is enough."
+"Hah? Tidak apa-apa, cuma begini. Plester saja cukup."
 
 @ASU_FEV:329 ASU 3d7733f3
-"{V1005}{W10}No, you have to disinfect it.{W40} It'd be awful if germs{W7} got in, right?"
+"{V1005}{W10}Tidak, lukanya harus dibersihkan{W40}. Gawat kalau kuman{W7} masuk, kan?"
 
 @ASU_FEV:330 PLY 6e205835
-"I-is that so? Then I guess I'll leave it to you."
+"B-benarkah? Kalau begitu, kuserahkan padamu."
 
 @ASU_FEV:331 ASU 67c84d6b
-"{V1006}{W10}That's the spirit.{W30} Leave this stuff{W10} to the health{W5} committee."
+"{V1006}{W10}Nah, begitu. Serahkan{W30} urusan begini{W10} kepada Komite{W5} Kesehatan."
 
 @ASU_FEV:332 SYS 3648006d
-And so Sakino ended up disinfecting my knee.
+Begitulah Sakino akhirnya membersihkan lukaku.
 
 @ASU_FEV:333 PLY 26d887ca
-"Ow! That hurts, Sakino!"
+"Aduh! Sakit, Sakino!"
 
 @ASU_FEV:334 ASU d231a3a8
-"{V1007}Bear it, come on.{W30} You're not a kid."
+"{V1007}Tahan sedikit. Kamu{W30} bukan anak kecil."
 
 @ASU_FEV:335 ASU 5361f5d8
-"{V1008}It's harder if you move, you know?"
+"{V1008}Kalau kamu bergerak, malah lebih sakit, tahu?"
 
 @ASU_FEV:336 PLY 1cbebd58
-"Okay... I'll grit my teeth."
+"Oke... akan kugigit bibir."
 
 @ASU_FEV:337 ASU dd8fed54
-"{V1009}Ahaha,{W25} you're{W10} such a drama queen."
+"{V1009}Ahaha{W25}, kamu{W10} dramatis sekali."
 
 @ASU_FEV:338 SYS c2fbbe50
-The treatment was very rough... Oh dear.
+Perawatannya kasar sekali... Aduh.
 
 @ASU_FEV:339 PLY 0c0d5ba0
-(I came to the Infirmary for no reason... I wonder if anyone's here?)
+(Aku datang ke UKS tanpa alasan... apa ada orang di sini?)
 
 @ASU_FEV:340 PLY 915867be
-"Oh, Sakino! What's wrong?"
+"Ah, Sakino! Ada apa?"
 
 @ASU_FEV:341 ASU 44f985a8
-"{V1010}{W10}Oh, {Nm}.{F2} Listen,{W5} listen~,{W30} I'm{Ec}{W20} a little{W10} anemic~!"
+"{V1010}{W10}Oh,{Nm} {F2}. Dengar{W5}, dengar{W30}~ aku{Ec}{W20} agak {W10}anemia~!"
 
 @ASU_FEV:342 PLY fa4aecbd
-"What?!"
+"Apa?!"
 
 @ASU_FEV:343 ASU edd8ee7c
-"{V1011}{Eo}{W10}Maybe because I{W15} studied{W5} late last night?{Ec}{W45} I feel kind of dizzy..."
+"{V1011}{Eo}{W10}Mungkin karena {W15}belajar sampai{W5} larut malam{Ec}{W45}? Kepalaku agak pusing..."
 
 @ASU_FEV:344 PLY 77051717
-"You shouldn't be standing! Lie down quick!"
+"Jangan berdiri! Cepat berbaring!"
 
 @ASU_FEV:345 ASU e5659e5d
-"{V1012}{Eo}{F4}{W10}Who'd have thought{W10} I'd{W25} get anemic from studying{W5} too much.{Ec}{F2}{W40} Ehehe,{W65} I always kind of{Eo}{W50} wanted to come here{W15} sick."
+"{V1012}{Eo}{F4}{W10}Tidak kusangka belajar{W10} terlalu{W25} banyak bisa membuatku anemia{W5}. Ehehe{Ec}{F2}{W40}, dari dulu{W65} aku ingin mencoba{Eo}{W50} sakit lalu dirawat di{W15} sini."
 
 @ASU_FEV:346 PLY e9992877
-"This isn't the time for that... Just lie down, quick!"
+"Ini bukan waktunya memikirkan itu... Cepat berbaring!"
 
 @ASU_FEV:347 ASU 3771d889
-"{V1013}{Ec}{Fe4m3}{W20}Okay{W20}~"
+"{V1013}{Ec}{Fe4m3}{W20}Baiklah{W20}~"
 
 @ASU_FEV:348 SYS 5f34f8aa
-And so I put Sakino to bed.
+Begitulah aku membaringkan Sakino.
 
 @ASU_FEV:349 PLY b7ec895a
-(Sakino studies so hard at home she gets sick... She really gives everything her all...)
+(Sakino belajar begitu keras di rumah sampai jatuh sakit... Dia memang selalu bersungguh-sungguh...)
 
 @ASU_FEV:351 PLY be1b456a
-(Forgetting something in the Music Room, how clumsy...)
+(Lupa sesuatu di ruang musik, ceroboh sekali...)
 
 @ASU_FEV:352 PLY babe2a78
-"Let's see, my textbook, textbook. Found it."
+"Coba kulihat, buku pelajaranku, buku pelajaran. Ketemu."
 
 @ASU_FEV:355 ASU b7cc9a53
 "{V1014}Oh, {Nm}."
 
 @ASU_FEV:356 PLY b73ea0de
-"Is the next music class yours, Sakino?"
+"Berikutnya kelas musikmu, Sakino?"
 
 @ASU_FEV:357 ASU 4c6911bf
-"{V1015}Yeah, it is."
+"{V1015}"Iya."
 
 @ASU_FEV:358 PLY e43f389d
-"I see."
+"Begitu."
 
 @ASU_FEV:359 PLY 1e442e36
-"Are you good at music, Sakino?"
+"Kamu pandai bermusik, Sakino?"
 
 @ASU_FEV:360 ASU f58b76e4
-"{V1016}Hmm?{W40} I'm kind of{W40} bad at fiddly things,{F9}{W30} so instruments..."
+"{V1016}Hmm?{W40} Aku kurang{W40} cekatan, jadi memainkan{F9}{W30} alat musik..."
 
 @ASU_FEV:361 ASU 66ee3c49
-"{V1017}Plus,{W30} I can't read sheet music..."
+"{V1017}Lagi pula{W30}, aku tidak bisa membaca not balok..."
 
 @ASU_FEV:362 PLY d48b366b
-"Most people can't really read sheet music."
+"Kebanyakan orang juga tidak bisa membaca not balok."
 
 @ASU_FEV:363 ASU e62f4151
-"{V1018}Really?"
+"{V1018}Benarkah?"
 
 @ASU_FEV:364 PLY cc4af171
-"Yeah."
+"Iya."
 
 @ASU_FEV:365 ASU cef0d957
-"{V1019}...Oh,{W20} but{W20} I think I've got{W5} a good sense of rhythm,{W25} so I'm good at percussion!"
+"{V1019}...Oh,{W20} tapi{W20} kurasa iramaku{W5} bagus, jadi aku pandai{W25} memainkan alat perkusi!"
 
 @ASU_FEV:366 ASU 4fa8fe1a
-"{V1020}Like the bass drum,{W10} or cymbals.{W50} Boom{W15} boom,{W10} crash!"
+"{V1020}Seperti drum bas {W10}atau simbal{W50}. Dum{W15} dum, {W10}crash!"
 
 @ASU_FEV:367 PLY 26f89488
-"Haha, I see. That suits you."
+"Haha, begitu. Cocok denganmu."
 
 @ASU_FEV:368 ASU 4cc3643e
-"{V1021}Right?"
+"Benar{V1021}, kan?"
 
 @ASU_FEV:369 PLY 961e55d0
-"Well, I have next class, so see you."
+"Yah, aku ada kelas berikutnya. Sampai nanti."
 
 @ASU_FEV:370 ASU 64cb4ba2
-"{V1022}Yeah,{W20} see you."
+"{V1022}Iya, sampai{W20} nanti."
 
 @ASU_FEV:372 PLY 6d414a66
-(Behind the school is nice and shady...)
+(Tempat di belakang sekolah ini teduh sekali...)
 
 @ASU_FEV:373 PLY 024c04c4
-(I'll sit on the stairs and relax... Oh!)
+(Aku duduk santai di tangga... Oh!)
 
 @ASU_FEV:374 ASU 047fa7cd
 "{V1023}Oh, {Nm}..."
 
 @ASU_FEV:375 PLY 8cb1f513
-"Sakino, is that... an early lunch?"
+"Sakino, itu makan siang lebih awal?"
 
 @ASU_FEV:376 ASU 4399da27
-"{V1024}Ahaha,{W40} you caught me.{W55} I had morning practice today,{W30} so I got hungry."
+"{V1024}Ahaha{W40}, ketahuan.{W55} Tadi pagi aku latihan{W30}, jadi lapar."
 
 @ASU_FEV:377 PLY adaeb24e
-"Haha, I see."
+"Haha, begitu."
 
 @ASU_FEV:378 ASU b6df2610
-"{V1025}I-{W30}I don't always eat this much, you know.{W30} Today's just a fluke."
+"{V1025}A-{W30}aku tidak selalu makan sebanyak ini, tahu. {W30}Hari ini saja kebetulan."
 
 @ASU_FEV:379 ASU dd38b19e
-"{V1026}Usually{W40} I eat{W10} less than{W25} an average guy..."
+"{V1026}Biasanya makanku{W40} lebih{W10} sedikit daripada{W25} cowok kebanyakan..."
 
 @ASU_FEV:380.1 - d7b32a64
-{Ti0}- That's a tough excuse／- But it's more than most girls eat／- Getting fat is only a matter of time
+{Ti0}- Alasanmu sulit dipercaya／- Tapi makannya lebih banyak daripada kebanyakan perempuan／- Tinggal tunggu waktu sampai kamu gemuk
 
 @ASU_FEV:381 PLY 91d5c67c
-"That's a tough excuse."
+"Alasanmu sulit dipercaya."
 
 @ASU_FEV:382 ASU 24b93bd0
-"{V1027}I-{W30}it's not an excuse!{W50} I really don't normally eat this much."
+"{V1027}I-{W30}ini bukan alasan! Biasanya{W50} aku memang tidak makan sebanyak ini."
 
 @ASU_FEV:383 PLY 61de72d0
-"But it's more than most girls eat."
+"Tapi makannya lebih banyak daripada kebanyakan perempuan."
 
 @ASU_FEV:384 ASU d5a987df
-"{V1028}{W20}Well...{W35} yeah.{W20} Some girls hardly eat anything."
+"{V1028}{W20}Yah... benar{W35} juga{W20}. Ada perempuan yang makan sedikit sekali."
 
 @ASU_FEV:385 PLY b56b4196
-"True. Girls who care about their figure don't eat."
+"Benar. Perempuan yang menjaga bentuk tubuhnya tidak makan banyak."
 
 @ASU_FEV:386 ASU 0338be93
-"{V1029}I care about{W35} my figure too, you know..."
+"{V1029}Aku juga menjaga{W35} bentuk tubuhku, tahu..."
 
 @ASU_FEV:387 PLY f44175ec
-"You don't need to worry, Sakino. You burn the calories exercising."
+"Kamu tidak perlu khawatir, Sakino. Kalorinya terbakar karena kamu berolahraga."
 
 @ASU_FEV:388 ASU 068f12fa
-"{V1030}Yeah!{W10} Right!"
+"{V1030}Iya! {W10}Benar!"
 
 @ASU_FEV:389 PLY 36dca3fe
-"Getting fat is only a matter of time."
+"Tinggal tunggu waktu sampai kamu gemuk."
 
 @ASU_FEV:390 ASU 991efde5
-"{V1031}I-{W35}I guess{W5} so~"
+"{V1031}K-kurasa{W35} begitu{W5}~"
 
 @ASU_FEV:391 ASU b0be6cb0
-"{V1032}{S}{Ec}{Fm3}Even so,{W45} a girl eating{W10} an early lunch is not okay~"
+"{V1032}{S}{Ec}{Fm3}Walaupun begitu{W45}, perempuan makan{W10} siang lebih awal itu tidak pantas~"
 
 @ASU_FEV:392 PLY 2bcd7cc5
-"Oh, but..."
+"Oh, tapi..."
 
 @ASU_FEV:393 PLY 47b37d73
-"I think it'd be fine if you gained a little, Sakino."
+"Menurutku tidak apa-apa kalau berat badanmu naik sedikit, Sakino."
 
 @ASU_FEV:394 ASU 83bb3e35
-"{V1033}{Sd}{Eo}{F4}R-{W40}really?"
+"{V1033}{Sd}{Eo}{F4}B-benarkah{W40}?"
 
 @ASU_FEV:395 PLY 126ac13b
-"Yeah. You might even be more charming."
+"Iya. Mungkin kamu malah lebih manis."
 
 @ASU_FEV:396 ASU 07db3499
-"{V1034}{B60}Huh?"
+"{V1034}{B60}Hah?"
 
 @ASU_FEV:397 ASU 1a53eec4
-"{V1035}W-{W20}well then,{W30} I'd better try harder and eat more."
+"{V1035}K-{W20}kalau begitu{W30}, aku harus berusaha makan lebih banyak."
 
 @ASU_FEV:398 PLY 5b68ac1c
-"N-no, you don't have to force yourself to gain weight."
+"T-tidak perlu memaksakan diri untuk menaikkan berat badan."
 
 @ASU_FEV:399 ASU 5a7e0b09
-"{V1036}{Eo}{F4}R-{W20}right.{Fe9m3}{Ec}{W45} Ahaha,{W50} I guess~"
+"{V1036}{Eo}{F4}B-benar{W20}. Ahaha{Fe9m3}{Ec}{W45}, kurasa{W50} begitu~"
 
 @ASU_FEV:400 PLY 01d2b5c2
-"...Anyway, why not eat openly in class instead of hiding?"
+"...Tapi, kenapa tidak makan saja di kelas daripada sembunyi-sembunyi?"
 
 @ASU_FEV:401 ASU 68c7cf8e
-"{V1037}Th-{W50}that's impossible.{F6}{W40} It's embarrassing,{W30} and{Fe9}{W35} against the school rules..."
+"{V1037}I-itu{W50} tidak mungkin{F6}{W40}. Memalukan, dan melanggar{W30}{Fe9}{W35} peraturan sekolah..."
 
 @ASU_FEV:402 PLY 443f358e
-"Haha, true."
+"Haha, benar."
 
 @ASU_FEV:403 ASU c310c8c5
-"{V1038}{Fm4}Honestly,{W40} you say that knowing full well..."
+"{V1038}{Fm4}Sejujurnya,{W40} kamu mengatakannya padahal sudah tahu..."
 
 @ASU_FEV:404 SYS 39f22be7
-And so I witnessed Sakino's early lunch.
+Begitulah aku melihat Sakino makan lebih awal.
 
 @ASU_FEV:406 PLY d4f781aa
-(I ended up at the Pool for no reason...)
+(Entah kenapa aku berakhir di kolam renang...)
 
 @ASU_FEV:407 PLY e936556c
-(I wonder if anyone's here...)
+(Apa ada orang di sini...)
 
 @ASU_FEV:409 ASU 09ff16a0
-"{V1039}{Ts3}Huh?{W5} Oh! {Nm}!{W20} What?"
+"{V1039}{Ts3}Hah? {W5}Oh! ! {Nm}Ada{W20} apa?"
 
 @ASU_FEV:410 PLY 7f11ddc4
-"Whoa, why so loud?"
+"Wah, kenapa keras sekali?"
 
 @ASU_FEV:411 ASU 68c16562
-"{V1040}{Ts3}Huh?! Oh! S-{W10}sorry!"
+"{V1040}{Ts3}Hah?! Oh! M{W10}-maaf!"
 
 @ASU_FEV:412 ASU 16fc3082
-"{V1041}{Ts3}I got{W5} water in my ears,{W40} so I can't hear well!"
+"{V1041}{Ts3}Telingaku{W5} kemasukan air, jadi aku tidak{W40} bisa mendengar dengan jelas!"
 
 @ASU_FEV:413 PLY df6b2731
-"I-I see..."
+"B-begitu..."
 
 @ASU_FEV:414 ASU 8b532b4d
-"{V1042}{Ts3}I was goofing around imitating synchro,{W20} and it got in both ears..."
+"{V1042}{Ts3}Aku meniru renang indah sambil bercanda, lalu{W20} air masuk ke kedua telingaku..."
 
 @ASU_FEV:415 PLY e69f2215
-"Haha, that's rough."
+"Haha, parah juga."
 
 @ASU_FEV:416 ASU cf1f3dbd
-"{V1043}{Ts3}{Fm4}I hope it{W40} drains soon."
+"{V1043}{Ts3}{Fm4}Semoga airnya{W40} segera keluar."
 
 @ASU_FEV:417 PLY 0af43bd4
-"Haha... Take care..."
+"Haha... hati-hati..."
 
 @ASU_FEV:419 ASU dfd4b724
-"{V1044}Oh! {Nm}! Perfect timing!"
+"{V1044}Oh! {Nm}! Kebetulan sekali!"
 
 @ASU_FEV:420 PLY 122df4f6
-"Huh?"
+"Hah?"
 
 @ASU_FEV:421 PLY d1ef45c9
-"Oh, Sakino. What's up?"
+"Oh, Sakino. Ada apa?"
 
 @ASU_FEV:422 ASU 589cdfb2
-"{V1045}Well{W10}...{W45} a teacher{W20} asked me{W10} to carry some lab equipment...{Fm3}{W10}"
+"{V1045}Begini{W10}...{W45} seorang guru{W20} memintaku membawa{W10} beberapa peralatan laboratorium...{Fm3}{W10}"
 
 @ASU_FEV:423 PLY c113b33d
-"Huh? Again? Didn't they ask you before?"
+"Hah? Lagi? Bukankah mereka pernah memintamu sebelumnya?"
 
 @ASU_FEV:424 ASU 86c46b2e
-"{V1046}{Ec}{Fm6}...Yeah,{W35} they did."
+"{V1046}{Ec}{Fm6}...Iya,{W35} pernah."
 
 @ASU_FEV:425 PLY e609d142
-"Shouldn't you tell the teacher? That you don't want to go to the Science Prep Room alone."
+"Sebaiknya kamu bilang kepada gurunya. Kamu tidak mau pergi sendirian ke ruang persiapan sains."
 
 @ASU_FEV:426 ASU 3953539b
-"{V1047}{Eo}{Fm3}Y-{W40}yeah...{W60} I know.{Fe6m9}{W60} I just kept forgetting to say it..."
+"{V1047}{Eo}{Fm3}I-{W40}iya...{W60} aku tahu{Fe6m9}{W60}. Aku terus lupa mengatakannya..."
 
 @ASU_FEV:427 PLY a75c1a14
-"I see... Then, shall we go together?"
+"Begitu... Kalau begitu, kita pergi bersama?"
 
 @ASU_FEV:428 ASU 6f69017d
-"{V1048}{Fe2m3}{Ec}Yeah! Please!"
+"{V1048}{Fe2m3}{Ec}Iya! Kumohon!"
 
 @ASU_FEV:429 ASU 68a6fdd4
-"{V1049}Honestly,{W10} the teacher{W10} is the weird one...{W50} sending a girl{W10} to the Science Prep Room{W10} all by herself..."
+"{V1049}Sejujurnya{W10}, gurunya yang{W10} aneh... menyuruh{W50} seorang gadis {W10}pergi sendirian ke ruang {W10}persiapan sains..."
 
 @ASU_FEV:430 ASU 7d093de1
-"{V1050}{Ec}A creepy place like this,{Eo}{W40} there's no way a girl could stay here alone..."
+"{V1050}{Ec}Tempat menyeramkan seperti{Eo}{W40} ini, mana mungkin seorang gadis bisa sendirian..."
 
 @ASU_FEV:431 ERI e0bbd85e
-"{V1005}Home is where you live."
+"{V1005}Rumah adalah tempat tinggalmu."
 
 @ASU_FEV:440 ASU 69049205
-"{V1051}Eeeek! A ghost!"
+"{V1051}Hiii! Hantu!"
 
 @ASU_FEV:443 ERI 5bd3c86f
-"{V1006}{Eo}There's no ghost.{Fe4m3}{Ec}{W40} How unscientific..."
+"{V1006}{Eo}Tidak ada hantu. Tidak{Fe4m3}{Ec}{W40} ilmiah sekali..."
 
 @ASU_FEV:444 PLY e3b6b378
 "Oh, Futami."
 
 @ASU_FEV:446 ERI 35d3aa3d
-"{V1007}{Nm},{W30} who is this airheaded{W40} girl?"
+"{V1007}{Nm},{W30} siapa gadis ceroboh{W40} ini?"
 
 @ASU_FEV:449 ASU 0901953c
-"{V1052}A-{W40}airheaded..."
+"{V1052}C-{W40}ceroboh..."
 
 @ASU_FEV:450 ASU d9f5408a
-"{V1053}{Sd}{F8}Well, you're so skinny,{W20} you look like a ghost yourself!"
+"{V1053}{Sd}{F8}Kamu sendiri kurus{W20} sekali, mirip hantu!"
 
 @ASU_FEV:455 ERI dcb75675
-"{V1008}{Sd}What did you say?!{W10} You're one to talk, baking your skin{W10} without fearing UV{W10} rays. Reckless girl!"
+"{V1008}{Sd}Apa katamu?! {W10}Kamu sendiri berjemur tanpa takut{W10} sinar UV.{W10} Ceroboh sekali!"
 
 @ASU_FEV:458 ASU be4bdec4
-"{V1054}I do wear sunscreen, you know!"
+"{V1054}Aku pakai tabir surya, tahu!"
 
 @ASU_FEV:461 ERI 61ce6c6f
-"{V1009}{Ec}{F4}Oh, really.{Fe8m3}{W30} Then,{W10} you're just naturally dark?"
+"{V1009}{Ec}{F4}Oh, begitu. Kalau{Fe8m3}{W30} begitu{W10}, kulitmu memang gelap alami?"
 
 @ASU_FEV:467 ASU 747b7fc1
-"{V1055}Grrrr!"
+"{V1055}Grrr!"
 
 @ASU_FEV:468 ERI 4d51cb7f
-"{V1010}What is with this girl,{Eh}{W40} she's annoying."
+"{V1010}Ada apa dengan gadis ini, menyebalkan{Eh}{W40} sekali."
 
 @ASU_FEV:469 PLY b4916188
-(Eep... they really are opposites... They might not get along...)
+(Aduh... mereka memang bertolak belakang... sepertinya tidak akan akur...)
 
 @ASU_FEV:470 PLY 50c850c8
-"Now, now, you two..."
+"Sudah, sudah, kalian berdua..."
 
 @ASU_FEV:475 ASU 1833c355
-"{Ts3}{V1056}You stay out of this, {Nm}!"
+"{Ts3}{V1056}Jangan ikut campur, {Nm}!"
 
 @ASU_FEV:476 ERI aca838d3
-"{Ts3}{V1011}Stay out of this, {Nm}."
+"{Ts3}{V1011}Jangan ikut campur, {Nm}."
 
 @ASU_FEV:478 PLY 8a761265
-"{Ts1}O-okay..."
+"{Ts1}B-baik..."
 
 @ASU_FEV:479 PLY df564bc4
-(Best to just leave them alone, yeah. Try to get along~. ...Can't see that happening.)
+(Sebaiknya kubiarkan saja. Cobalah akur~. ...Rasanya mustahil.)
 
 @ASU_FEV:480 ASU 56798e16
-"{V1057}Oh! {Nm}! Perfect timing!"
+"{V1057}Oh!{Nm} ! Pas sekali!"
 
 @ASU_FEV:481 ASU 218d9dab
-"{V1058}See,{W10} the science{W40} teacher{W20} asked me{W10} to carry some{W10} experiment equipment..."
+"{V1058}Guru{W10} sains memintaku{W40} {W20}membawa{W10} beberapa peralatan{W10} eksperimen..."
 
 @ASU_FEV:482 ASU 912f5cf1
-"{V1059}{F6}But I{W40} don't want to go{W10} to the Science Prep Room alone...{Fe9m3}{W70} Will you come with me?"
+"{V1059}{F6}Tapi aku{W40} tidak mau pergi{W10} sendirian ke ruang persiapan sains..{Fe9m3}{W70}. Maukah kamu menemaniku?"
 
 @ASU_FEV:483 PLY 747d86c4
-"You mean, help you?"
+"Maksudmu membantumu membawanya?"
 
 @ASU_FEV:484 ASU 0ad2f53d
-"{V1060}No,{Eo} not that.{Fm3}{W50} Just coming along is enough."
+"{V1060}Bukan{Eo}, bukan{Fm3}{W50} itu. Cukup temani aku saja."
 
 @ASU_FEV:485 ASU dea47d71
-"{V1061}{Fm6}Look,{W60} it's dim in there,{W10}{W60} and there's a human anatomy model and stuff,{W30} so it's creepy, isn't it?"
+"{V1061}{Fm6}Lihat{W60}, di sana remang-{W10}{W60}remang, ada model anatomi manusia dan semacamnya{W30}. Menyeramkan, kan?"
 
 @ASU_FEV:486 ASU 9b0414a5
-"{V1062}{F6}I can't stand it..."
+"{V1062}{F6}Aku tidak tahan..."
 
 @ASU_FEV:487 PLY 23e40f77
-"Oh, really? That's surprising."
+"Oh, benarkah? Tak kusangka."
 
 @ASU_FEV:488 ASU 7736ece4
-"{V1063}{Fe9m3}You think?"
+"Menurutmu{V1063}{Fe9m3} begitu?"
 
 @ASU_FEV:489 PLY 8e1edf31
-"Yeah. If anything, I figured you wouldn't mind that kind of thing."
+"Iya. Kukira kamu tidak keberatan dengan hal seperti itu."
 
 @ASU_FEV:490 ASU e6bbddec
-"{V1064}{S}{Ec}{F9}I guess I look like it,{W40} so the teacher{W20} asks me,{W10} I think..."
+"{V1064}{S}{Ec}{F9}Mungkin aku terlihat seperti{W40} itu, jadi guru{W20} sering {W10}memintaku..."
 
 @ASU_FEV:491 ASU e54dffad
-"{V1065}{Sd}{Eo}{Fm6}Actually,{W60} I'm bad with dark places,{W60} and creepy places,{W40} that kind of thing."
+"{V1065}{Sd}{Eo}{Fm6}Sebenarnya{W60} aku takut tempat{W60} gelap dan{W40} menyeramkan."
 
 @ASU_FEV:492 ASU 153b8c38
-"{V1066}{Fe9m3}Besides,{W60} I don't think any girl{W10} likes the Science Prep Room."
+"{V1066}{Fe9m3}Lagi pula{W60}, kurasa tidak ada gadis {W10}yang suka ruang persiapan sains."
 
 @ASU_FEV:493 PLY d01acd4c
-"{Ts1}...Not necessarily."
+"{Ts1}...Belum tentu."
 
 @ASU_FEV:494 ASU 54a2628e
-"{V1067}{F4}Hm?{W40} Did you say something?"
+"{V1067}{F4}Hm?{W40} Kamu bilang sesuatu?"
 
 @ASU_FEV:495 PLY 389daf6c
-"No, nothing. Okay, let's go together."
+"Tidak, tidak ada. Oke, ayo pergi bersama."
 
 @ASU_FEV:496 ASU 798a6b21
-"{V1068}{F3}{Ec}Yeah!{W30} Thanks."
+"{V1068}{F3}{Ec}Iya! Terima{W30} kasih."
 
 @ASU_FEV:497 SYS 61d86e18
-...And so, we went to the Science Prep Room together.
+...Begitulah, kami pergi ke ruang persiapan sains bersama.
 
 @ASU_FEV:499 PLY 677781d7
-(...The Gym after school. There's no one here in particular...)
+(...Gym sepulang sekolah. Sepertinya tidak ada orang...)
 
 @ASU_FEV:500 PLY be0a0485
-(Hm? Something's lying there?)
+(Hm? Ada sesuatu tergeletak di sana?)
 
 @ASU_FEV:502 PLY 37a93bf6
-(A wristband. Whose is it... Could it be...)
+(Gelang tangan. Punya siapa, ya... Jangan-jangan...)
 
 @ASU_FEV:504 PLY f2675b42
-"Ah, Hoshino. There you are."
+"Ah, Hoshino. Ternyata kamu di sini."
 
 @ASU_FEV:505 YUM 579b0084
-"{V1336}{F3}{Nm}, what is it?"
+"{V1336}{F3}{Nm}, ada apa?"
 
 @ASU_FEV:506 PLY 82647a41
-"Is this maybe yours, Hoshino?"
+"Apa ini milikmu, Hoshino?"
 
 @ASU_FEV:508 YUM bb56cee5
-"{V1337}A wristband?{F9}{W50} No,{W35} it's not mine."
+"{V1337}Gelang tangan? Bukan{F9}{W50}, {W35}ini bukan punyaku."
 
 @ASU_FEV:509 PLY 67919fb4
-"R-right."
+"B-begitu."
 
 @ASU_FEV:510 PLY 0524dbde
-(So it wasn't Hoshino's...)
+(Jadi bukan punya Hoshino...)
 
 @ASU_FEV:511 PLY e2b3ed61
-"See you, then."
+"Kalau begitu, sampai nanti."
 
 @ASU_FEV:512 YUM 70ffcbce
-"{V1338}{Ec}{W20}Yes."
+"{V1338}{Ec}{W20}Iya."
 
 @ASU_FEV:514 PLY e2bc9422
-(...So whose is it? I can't tell, so I'll put it in the lost-and-found box in the Staff Room.)
+(...Jadi punya siapa? Aku tidak tahu, kutaruh saja di kotak barang hilang di ruang guru.)
 
 @ASU_FEV:515 PLY f8e7c473
-"Ah, Narumi. There you are."
+"Ah, Narumi. Ternyata kamu di sini."
 
 @ASU_FEV:516 NAR 660a2949
-"{V1252}Ah, {Nm}!{W20} Do you need something?"
+"{V1252}Ah{Nm},{W20} ! Ada perlu?"
 
 @ASU_FEV:517 PLY 10059526
-"I just picked this up. Is it yours, Narumi?"
+"Aku baru menemukan ini. Apa ini milikmu, Narumi?"
 
 @ASU_FEV:518 NAR e95625a8
-"{V1253}A wristband?{W15}{F9}{W70} No,{W20} it's not mine."
+"{V1253}Gelang tangan? Bukan{W15}{F9}{W70}, {W20}ini bukan punyaku."
 
 @ASU_FEV:519 PLY 6b52f633
-(So it wasn't Narumi's...)
+(Jadi bukan punya Narumi...)
 
 @ASU_FEV:520 PLY ee2b5073
-"Sorry to bother you, Narumi. See you."
+"Maaf mengganggu, Narumi. Sampai jumpa."
 
 @ASU_FEV:521 NAR 89bffae4
-"{V1254}Okay.{W3} Come by anytime.{Ec}{W5} I'll be waiting!"
+"{V1254}Baik. {W3}Datanglah kapan saja.{Ec}{W5} Aku akan menunggumu!"
 
 @ASU_FEV:528 MAO 1de965a5
 "{V1326}{W10}Boo!"
 
 @ASU_FEV:529 PLY ffc5cdbf
-"Whoa!"
+"Wah!"
 
 @ASU_FEV:530 PLY 6b600efe
 "M-Mao..."
@@ -1091,259 +1091,259 @@ And so I witnessed Sakino's early lunch.
 "{Nn}..."
 
 @ASU_FEV:533 MAO a2022d23
-"{V1328}{W35}Don't{W1}{W1}{W3}{W1}{W1}{W1}{W1}{W1} scare{W1} me{W1} like{W1} that,{W3}{W3}{W3} honestly.{W15} We{W1} almost{W1} collided!"
+"{V1328}{W35}Jangan{W1}{W1}{W3}{W1}{W1}{W1}{W1}{W1} menakutiku{W1}{W1} begitu{W1},{W3}{W3}{W3} dong. Kita{W15} hampir{W1} bertabrakan{W1}!"
 
 @ASU_FEV:534 PLY 6c1b2754
-"S-sorry."
+"M-maaf."
 
 @ASU_FEV:535 MAO fcebc711
-"{V1329}So,{W30} did you{W3} need{W3} something?"
+"{V1329}Jadi{W30}, ada{W3} perlu{W3} apa?"
 
 @ASU_FEV:536 MAO b61056e5
-"{V1330}{W10}You came{W6} to{W5} see me, didn't you?{W15} {Ec}{W5}{Fe9}{Eo}Or{W2} not?"
+"{V1330}{W10}Kamu datang{W6}{W5} menemuiku, kan? Atau{W15}{Ec}{W5}{Fe9}{Eo} bukan{W2}?"
 
 @ASU_FEV:537 PLY 0321467c
-"Ah... no, I just picked this up. Is it yours, Mao?"
+"Ah... bukan, aku cuma menemukan ini. Apa ini milikmu, Mao?"
 
 @ASU_FEV:538 MAO eadc4dc7
-"{V1321}{W20}What is{W10} this?"
+"{V1321}{W20}Apa {W10}ini?"
 
 @ASU_FEV:539 PLY 9053f8be
-"A wristband?"
+"Gelang tangan."
 
 @ASU_FEV:540 MAO 6b502152
-"{V1322}{W20}I can see that."
+"{V1322}{W20}Aku tahu."
 
 @ASU_FEV:541 MAO 54b73f61
-"{V1323}{W20}Have you ever seen me{W15} wear a wristband?"
+"{V1323}{W20}Pernah lihat aku memakai{W15} gelang tangan?"
 
 @ASU_FEV:542 PLY 374822a7
-"...No."
+"...Tidak."
 
 @ASU_FEV:543 MAO e6a4078e
-"{V1324}Then there's no way it's mine."
+"{V1324}Kalau begitu, jelas bukan punyaku."
 
 @ASU_FEV:544 PLY f125d3df
-"R-right. Sorry."
+"B-benar. Maaf."
 
 @ASU_FEV:545 MAO a8d1f0b1
-"{V1325}{W10}Honestly,{W5} really.{W20} See you."
+"{V1325}{W10}Sungguh, {W5}ya. Sampai{W20} jumpa."
 
 @ASU_FEV:546 PLY 45e65d03
-"Ah, Mao... she's gone."
+"Ah, Mao... dia sudah pergi."
 
 @ASU_FEV:547 PLY 91815a0d
-(Maybe it's Sakino's? I'll try returning it.)
+(Mungkin punya Sakino? Kucoba mengembalikannya.)
 
 @ASU_FEV:548 PLY b81f0627
-(Sakino should be at club activities at this hour, so the Schoolyard.)
+(Pada jam segini Sakino pasti sedang kegiatan klub, berarti di halaman sekolah.)
 
 @ASU_FEV:549 ASU bcfe2d84
-"{V1069}Ah, {Nm}. What is it?"
+"{V1069}Ah,{Nm} . Ada apa?"
 
 @ASU_FEV:550 PLY d7125fcf
-"I just picked this up. Is it yours, Sakino?"
+"Aku baru menemukan ini. Apa ini milikmu, Sakino?"
 
 @ASU_FEV:551 ASU 3b2ef617
-"{V1070}Ah!{W40} My wristband!"
+"{V1070}Ah!{W40} Gelang tanganku!"
 
 @ASU_FEV:552 PLY a0823320
-"I knew it was yours, Sakino."
+"Kuduga ini punyamu, Sakino."
 
 @ASU_FEV:553 ASU 697cfd60
-"{V1071}{F2}{Ec}Thanks for finding it!{Eo}{F3}{W50} Where was it?"
+"Terima{V1071}{F2}{Ec} kasih sudah menemukannya! Kamu{Eo}{F3}{W50} menemukannya di mana?"
 
 @ASU_FEV:554 PLY 128efc19
-"In the Gym."
+"Di gym."
 
 @ASU_FEV:555 ASU 35b9c074
-"{V1072}{Fm6}Oh, I thought so...{F9}{W80} I noticed it was missing{W5} after PE,{W30} so I figured it was around there..."
+"{V1072}{Fm6}Oh, kukira begitu... Aku{F9}{W80} baru sadar hilang setelah pelajaran{W5} olahraga{W30}, jadi kupikir tertinggal di sekitar sana..."
 
 @ASU_FEV:556 ASU 58fad232
-"{V1073}{Fm3}I must have dropped it{W10} when I took it off{W5} after{W5} class..."
+"{V1073}{Fm3}Sepertinya terjatuh{W10} saat kulepas setelah{W5} {W5}kelas..."
 
 @ASU_FEV:557 PLY e566d0ab
-"Good thing it turned up."
+"Syukurlah ketemu."
 
 @ASU_FEV:558 ASU 58611382
-"{V1074}{F2}{Ec}Yeah!{W30} Thanks for going out of your way{W35} to bring it!"
+"{V1074}{F2}{Ec}Iya! {W30}Terima kasih sudah repot-repot membawakannya{W35}!"
 
 @ASU_FEV:559 ASU b88a7b63
-"{V1075}{Eo}You're{W45} really kind, {Nm}."
+"{V1075}{Eo}Kamu {W45}baik sekali, {Nm}."
 
 @ASU_FEV:560 PLY 19fd7bf0
-"I-it's nothing..."
+"T-tidak apa-apa..."
 
 @ASU_FEV:561 ASU f6c462bc
 "{V1076}{Ec}Hehe."
 
 @ASU_FEV:562 ASU 9ea03464
-"{V1077}Okay,{W30} see you later."
+"{V1077}Oke,{W30} sampai nanti."
 
 @ASU_FEV:563 SYS ed8b2e1b
-...And so, I returned the lost item to Sakino.
+...Begitulah, aku mengembalikan barang Sakino yang hilang.
 
 @ASU_FEV:565 PLY 4004890a
-"Ah, Futami. There you are."
+"Ah, Futami. Ternyata kamu di sini."
 
 @ASU_FEV:566 ERI c11b4912
-"{V1012}{Nm}...{Eh}{Fm3} Do you need something?"
+"{V1012}{Nm}.{Eh}{Fm3}.. ada perlu?"
 
 @ASU_FEV:567 PLY 58ba92cc
-"I just picked this up. Is it yours, Futami?"
+"Aku baru menemukan ini. Apa ini milikmu, Futami?"
 
 @ASU_FEV:568 ERI c87ebde3
-"{V1013}{Fm4}A wristband..."
+"{V1013}{Fm4}Gelang tangan..."
 
 @ASU_FEV:569 PLY bad3355d
-"Yeah..."
+"Iya..."
 
 @ASU_FEV:570 ERI 069ca433
-"{V1014}{Ec}{Fe4m3}Do you think{W5} it would{W5} suit me?"
+"{V1014}{Ec}{Fe4m3}Menurutmu ini{W5} cocok {W5}untukku?"
 
 @ASU_FEV:571 PLY 75d1757b
-"Huh? W-well, that's a hard question..."
+"Hah? B-begini, itu pertanyaan sulit..."
 
 @ASU_FEV:572 ERI b53aeb29
-"{V1015}{Eh}It's not mine.{Ec}{Fm4}{W30} I've never worn such a thing."
+"{V1015}{Eh}Bukan punyaku. Aku {Ec}{Fm4}{W30}belum pernah memakai benda seperti itu."
 
 @ASU_FEV:573 PLY fe25e079
-"See you, Futami."
+"Sampai nanti, Futami."
 
 @ASU_FEV:574 ERI acf6738d
-"{V1016}{Eh}{F3}Yes."
+"{V1016}{Eh}{F3}Iya."
 
 @ASU_FEV:575 PLY e28cf22b
-"Ah, Shijou. There you are."
+"Ah, Shijou. Ternyata kamu di sini."
 
 @ASU_FEV:576 MIT 86357dbd
-"{V1190}{F4}{Nm}.{F3} Is something the matter?"
+"{V1190}{F4}{Nm}"{F3}. Ada apa?"
 
 @ASU_FEV:577 MIT ae1964f9
-"{V1191}{F4}Master,{F3} is something the matter?"
+"{V1191}{F4}"Guru{F3}. Ada apa?"
 
 @ASU_FEV:578 PLY e2bcf758
-"I just picked this up. Is it yours, Shijou?"
+"Aku baru menemukan ini. Apa ini milikmu, Shijou?"
 
 @ASU_FEV:579 MIT ff879fcf
-"{V1192}A wristband..."
+"{V1192}Gelang tangan..."
 
 @ASU_FEV:580 MIT b59343fe
-"{V1193}Unfortunately,{W30} it is not mine."
+"{V1193}Sayangnya, ini{W30} bukan punyaku."
 
 @ASU_FEV:581 MIT aab652ee
-"{V1194}My arms{W40} are thin,{Fm3}{W35} so this size would be far too loose."
+"{V1194}Lenganku{W40} kecil, jadi{Fm3}{W35} ukuran ini akan terlalu longgar."
 
 @ASU_FEV:582 PLY 9d6abc0b
-"Hahaha, I see."
+"Hahaha, begitu."
 
 @ASU_FEV:583 MIT db0b8d88
-"{V1195}{F3}Are you looking for the owner?"
+"{V1195}{F3}Kamu sedang mencari pemiliknya?"
 
 @ASU_FEV:584 PLY 94964548
-"Yeah, since I picked it up..."
+"Iya, karena aku yang menemukannya..."
 
 @ASU_FEV:585 MIT 263bd82e
-"{V1196}{Ec}That is a very good thing to do.{Eo}{W33} Please let me help you search as well."
+"{V1196}{Ec}Perbuatanmu sangat baik. Izinkan{Eo}{W33} aku ikut membantu mencarinya."
 
 @ASU_FEV:586 PLY 003b8dfd
-"Oh, no, it's fine. I just thought it might be yours, Shijou."
+"Tidak usah, tidak apa-apa. Aku cuma mengira mungkin ini milikmu, Shijou."
 
 @ASU_FEV:587 PLY f4a80c49
-"I think it's better to hand it in at the Staff Room than to search around."
+"Menurutku lebih baik menyerahkannya ke ruang guru daripada mencari-cari."
 
 @ASU_FEV:588 MIT 44099e7f
-"{V1197}{F9}That is...{F3}{W5} true."
+"{V1197}{F9}Itu... benar{F3}{W5} juga."
 
 @ASU_FEV:589 MIT f61ee41a
-"{V1198}It would be pointless{W40} if we missed each other."
+"{V1198}Akan sia-sia kalau{W40} kita tidak bertemu."
 
 @ASU_FEV:590 PLY e823566d
-"See you, Shijou."
+"Sampai nanti, Shijou."
 
 @ASU_FEV:591 MIT 4afe54d8
-"{V1199}{Ec}Yes.{W30} Take care."
+"{V1199}{Ec}Iya.{W30} Hati-hati."
 
 @ASU_FEV:592 PLY bb646514
-(Oh well... I'll put it in the Staff Room lost-and-found box.)
+(Yah... kutaruh saja di kotak barang hilang ruang guru.)
 
 @ASU_FEV:593 ASU efb4edb2
 "{V1078}Ah, {Nm}."
 
 @ASU_FEV:594 ASU 151d9d58
-"{V1079}{F2}{W10}Did you watch{W3} the Japan national team match{W10} yesterday?{Ec}{W40} That was an amazing shot~!"
+"{V1079}{F2}{W10}Kamu menonton{W3} pertandingan timnas Jepang{W10} kemarin?{Ec}{W40} Tembakannya luar biasa~!"
 
 @ASU_FEV:595 PLY b1a83d10
-"Huh? There was a match yesterday?"
+"Hah? Kemarin ada pertandingan?"
 
 @ASU_FEV:596 ASU 90e80f18
-"{V1080}{Eo}{F4}{W10}Huh?{W30} You didn't watch?{F9}{W60} Too bad~,{W70} it was an incredible shot~!"
+"{V1080}{Eo}{F4}{W10}Hah? {W30}Kamu tidak menonton?{F9}{W60} Sayang sekali{W70}~ tembakannya hebat sekali~!"
 
 @ASU_FEV:597 PLY c5b3371d
-"Really? I blew it."
+"Benarkah? Sayang sekali aku melewatkannya."
 
 @ASU_FEV:598 ASU 8df7ac25
-"{V1081}{F2}The news tonight{W2} should show the video{W2} so you should watch.{Ec}{W25} {Eo}{Fe8m4}{W40}A bullet shot that wakes you right up..."
+"{V1081}{F2}Beritanya malam {W2}ini seharusnya menayangkan{W2} videonya. Tontonlah{Ec}{W25}{Eo}{Fe8m4}{W40}. Tembakan keras yang bikin melek..."
 
 @ASU_FEV:601 - 4d5110a8
-First-year
+Siswa tahun pertama
 
 @ASU_FEV:603 MIC afd1862a
 "{V0000}S-{W30}Senpai!"
 
 @ASU_FEV:604 PLY 21e4acd1
-"Huh?!"
+"Hah?!"
 
 @ASU_FEV:605 ASU 0c96a47e
-"{V1082}{F4}Huh?!"
+"{V1082}{F4}Hah?!"
 
 @ASU_FEV:607 MIC 6a0c8988
-"{V0001}Th-{W30}this! {W20}Please read it!{Ec}"
+"{V0001}I-ini{W30}! Tolong{W20} dibaca!{Ec}"
 
 @ASU_FEV:608 ASU 6fd8e923
-"{V1083}{F5}What?!"
+"{V1083}{F5}Apa?!"
 
 @ASU_FEV:609 ASU 612a2419
-"{V1084}{Eh}{Fe8m3}W-{W40}well,{W20} well...{W60}{Ec}{Fm4} you're{W30} quite the heartbreaker,{W40} {Nm}.{Eh}{Fe4m3}{W80} Why not accept it?"
+"{V1084}{Eh}{Fe8m3}Wah{W40}, wah{W20}... kamu {W60}{Ec}{Fm4}memang {W30}pujaan banyak orang, . Kenapa{W40}{Nm}{Eh}{Fe4m3}{W80} tidak diterima saja?"
 
 @ASU_FEV:610 PLY 78c8e40a
-"Y-you can't just say that..."
+"K-kamu tidak bisa bilang begitu..."
 
 @ASU_FEV:611 MIC 5541e74e
-"{V0002}N-{W20}no! It's for{W30} Asuka!{W40} P-{W30}please,{W35} take it!{Ec}"
+"{V0002}B-bukan{W20}! Surat ini{W30} untuk Asuka{W40}!{W30} T-tolong{W35}, terimalah!{Ec}"
 
 @ASU_FEV:612 ASU 68b01914
-"{V1085}{Eo}{S}{F5}What?!{W25} M-{W15}me?!"
+"{V1085}{Eo}{S}{F5}Apa?! U-{W25}untukku{W15}?!"
 
 @ASU_FEV:613 MIC 7c4ed0ee
-"{V0003}Yes!"
+"{V0003}Iya!"
 
 @ASU_FEV:614 PLY 13b6dedb
-(Oh, it's not for me... I'm kind of relieved and kind of disappointed.)
+(Oh, ternyata bukan untukku... Aku agak lega, tapi juga agak kecewa.)
 
 @ASU_FEV:615 ASU 0048c050
-"{V1086}{Sd}{Fe9m4}I-{W20}I can't,{W5} not with something like this.{Fm4}{W30} We're both girls, too..."
+"{V1086}{Sd}{Fe9m4}A-{W20}aku tidak{W5} bisa menerima sesuatu seperti ini.{Fm4}{W30} Kita sama-sama perempuan..."
 
 @ASU_FEV:616 MIC 0b7298ac
-"{V0004}It's enough if you just accept it!{Ec}"
+"{V0004}Cukup terima saja!{Ec}"
 
 @ASU_FEV:618 PLY 80255910
-"Hahaha, why not accept it?"
+"Hahaha, kenapa tidak diterima saja?"
 
 @ASU_FEV:619 ASU 61eb8762
-"{V1087}{F6}...Honestly,{Fe9m4}{W40} you think it's someone else's problem..."
+"{V1087}{F6}...Kamu enak saja{Fe9m4}{W40} bilang begitu karena bukan kamu yang mengalaminya..."
 
 @ASU_FEV:620 SYS 16fc151c
-In the end, Sakino politely refused and did not take the letter.
+Pada akhirnya, Sakino menolak dengan sopan dan tidak menerima surat itu.
 
 @ASU_FEV:621 SYS 417c2b87
-Even if it's from a girl, getting a letter at all... I'm jealous.
+Meskipun suratnya dari perempuan, tetap saja dapat surat... Aku iri.
 
 @ASU_FEV:623 PLY 5eff1b2e
-(Hm? There's a burning smell coming from the Home Ec Room...)
+(Hm? Ada bau sesuatu terbakar dari ruang tata boga...)
 
 @ASU_FEV:624 PLY 5cf23ebd
-(Who is it? Did someone burn something?)
+(Siapa di sana? Apa ada yang membakar sesuatu?)
 
 @ASU_FEV:625 ASU 632cbe9a
 "{V1088}Ah, {Nm}."
@@ -1352,94 +1352,94 @@ Even if it's from a girl, getting a letter at all... I'm jealous.
 "Ah, Sakino..."
 
 @ASU_FEV:627 PLY 588d67b2
-"It smells kind of burnt. What happened?"
+"Baunya agak hangus. Ada apa?"
 
 @ASU_FEV:628 ASU efd87b2e
-"{V1089}{B40}{F4}Huh?{W40} {F9}It's leaking out into the hallway?"
+"{V1089}{B40}{F4}Hah{W40}?{F9} Baunya sampai ke lorong?"
 
 @ASU_FEV:629 PLY dcd78336
-"A little..."
+"Sedikit..."
 
 @ASU_FEV:630 ASU 71190b95
-"{V1090}{S}{Ec}{Fe2}Eh{W10}ehe,{Eo}{W70} I was making tamagoyaki, but{Ec}{F6}{W45} I messed it up..."
+"{V1090}{S}{Ec}{Fe2}Ehehe{W10},{Eo}{W70} aku sedang membuat tamagoyaki{Ec}{F6}{W45}, tapi gagal..."
 
 @ASU_FEV:631 PLY 876a2929
-"I see..."
+"Begitu..."
 
 @ASU_FEV:632 ASU cb957274
-"{V1091}{B0}{Sd}{Eo}{F9}I'm bad at cooking,{W40} so everyone in my group said,{W23} '{Fm4}Asuka, you just make the omelet,'{Fm6} but..."
+"{V1091}{B0}{Sd}{Eo}{F9}Aku tidak pandai memasak{W40}, jadi teman-teman sekelompokku{W23} menyuruhku membuat omelet saja{Fm4}, tapi...{Fm6}"
 
 @ASU_FEV:633 ASU 98370e4b
-"{V1092}I messed that up too...{Ec}{Fm3}{W50} Ahaha..."
+"{V1092}Aku bahkan gagal membuatnya juga{Ec}{Fm3}{W50}... Ahaha..."
 
 @ASU_FEV:634.1 - 875e5fe3
-{Ti0}- I hope you get it right next time／- Tamagoyaki is surprisingly hard／- Burnt is still edible
+{Ti0}- Semoga lain kali berhasil／- Tamagoyaki ternyata sulit dibuat／- Meskipun gosong, masih bisa dimakan
 
 @ASU_FEV:635 PLY 9f7a9cef
-"I hope you get it right next time."
+"Semoga lain kali berhasil."
 
 @ASU_FEV:636 ASU d2c34938
-"{V1093}{F9}{Eo}Who knows.{W55} I like eating more{W30} than cooking."
+"{V1093}{F9}{Eo}Entahlah. Aku{W55} lebih suka makan daripada{W30} memasak."
 
 @ASU_FEV:637 PLY 51183797
-"Hahaha, that's so like you, Sakino."
+"Hahaha, itu memang khas dirimu, Sakino."
 
 @ASU_FEV:638 ASU 3ef83538
-"{V1094}{Ec}{Fe2m3}Ahaha,{W30} I think so too."
+"{V1094}{Ec}{Fe2m3}Ahaha, aku{W30} juga merasa begitu."
 
 @ASU_FEV:639 PLY 62f54e97
-"Tamagoyaki is surprisingly hard."
+"Tamagoyaki ternyata sulit dibuat."
 
 @ASU_FEV:640 ASU 7f486834
-"{V1095}{Eo}{F4}Huh?{W35} Really?"
+"{V1095}{Eo}{F4}Hah? {W35}Benarkah?"
 
 @ASU_FEV:641 PLY 0204ecd0
-"You know, even at sushi shops they say you judge the chef's skill by the tamagoyaki, right?"
+"Katanya, bahkan di restoran sushi, kemampuan koki dinilai dari tamagoyaki buatannya."
 
 @ASU_FEV:642 ASU f63ef8b6
-"{V1097}{W10}Wow{W15}w,{Fm3}{W20} really?{F2}{W70} Then{W30} no wonder I messed it up.{Ec}"
+"{V1097}{W10}Wah{W15}, benarkah{Fm3}{W20}?{F2}{W70} Pantas{W30} saja aku gagal membuatnya.{Ec}"
 
 @ASU_FEV:643 PLY 35e11b96
-"Burnt is still edible."
+"Meskipun gosong, masih bisa dimakan."
 
 @ASU_FEV:644 ASU 14e0446e
-"{V1098}{Eo}{S}{Fe4m8}Ah! No! Don't eat that!"
+"{V1098}{Eo}{S}{Fe4m8}Ah! Jangan! Jangan dimakan!"
 
 @ASU_FEV:645 PLY 43b97403
-"But you worked so hard to make it..."
+"Tapi kamu sudah bersusah payah membuatnya..."
 
 @ASU_FEV:646 ASU 2dd8e5b6
-"{V1099}{Sd}{Fe9m6}{Nm}...{F}{m}Thanks."
+".{V1099}{Sd}{Fe9m6}{Nm}.. terima{F}{m} kasih."
 
 @ASU_FEV:647 ASU ee357861
-"{V1100}{F2}{Ec}The thought alone makes me happy."
+"{V1100}{F2}{Ec}Aku sudah senang hanya dengan niatmu."
 
 @ASU_FEV:648 PLY e5bf145b
-"Want me to help clean up?"
+"Mau kubantu membereskannya?"
 
 @ASU_FEV:649 ASU 250bc1bb
-"{V1101}{Ec}{Fe4m3}No, I'm fine.{F3}{Eo}{W35} I just have to wash the frying pan and I'm done."
+"{V1101}{Ec}{Fe4m3}Tidak, aku tidak{F3}{Eo}{W35} apa-apa. Tinggal mencuci penggorengannya, lalu selesai."
 
 @ASU_FEV:650 PLY 80678da5
-"Okay. See you later, then."
+"Oke. Kalau begitu, sampai nanti."
 
 @ASU_FEV:651 ASU 2d8b2744
-"{V1102}{F2}{Ec}Yeah! See you later."
+"{V1102}{F2}{Ec}Iya! Sampai nanti."
 
 @ASU_FEV:653 PLY 73403ada
-(I ended up at the Pool without really meaning to...)
+(Entah kenapa aku berakhir di kolam renang...)
 
 @ASU_FEV:654 ASU a5f37807
-"{V1103}{F4}Huh?{B100}{W40} Ah... {Nm}..."
+"{V1103}{F4}Hah?{B100}{W40} Ah... {Nm}..."
 
 @ASU_FEV:655 ASU c1500590
-"{V1104}{B40}W-{W30}why are you here?"
+"{V1104}{B40}K-{W30}kenapa kamu di sini?"
 
 @ASU_FEV:656 PLY 2a678d6f
-"Ah, no... it's just... hahaha... no real reason..."
+"Ah, bukan... cuma... hahaha... tidak ada alasan khusus..."
 
 @ASU_FEV:657 ASU fec12d60
-"{V1105}{Ec}{Fe2m3}{B20}Hehe,{W40} I see.{Eo}"
+"{V1105}{Ec}{Fe2m3}{B20}Hehe,{W40} begitu.{Eo}"
 
 @ASU_FEV:658 PLY 0d80b9d5
 "......"
@@ -1448,103 +1448,103 @@ Even if it's from a girl, getting a letter at all... I'm jealous.
 "{V1106}{B100}......"
 
 @ASU_FEV:661 PLY cd45ec39
-(T-this is bad, what do I talk about...)
+(G-gawat, harus bicara apa...)
 
 @ASU_FEV:662 ASU 8882a1ae
-"{V1107}{F9}D-{W30}don't stare so much..."
+"{V1107}{F9}J-{W30}jangan menatapku terus..."
 
 @ASU_FEV:663 ASU b705fb3c
-"{V1108}{Ec}{Fm3}If you look at me like that,{W40} I get embarrassed..."
+"{V1108}{Ec}{Fm3}Kalau kamu melihatku begitu{W40}, aku jadi malu..."
 
 @ASU_FEV:664 PLY 77e38448
-"Ah, s-sorry!"
+"Ah, m-maaf!"
 
 @ASU_FEV:665 ASU ceee4bd5
-"{V1109}W-{W10}well, see ya.{Eo}{W25} I have to get changed."
+"{V1109}Y-{W10}yah, sampai nanti{Eo}{W25}. Aku harus ganti baju."
 
 @ASU_FEV:666 PLY 1ea1b704
-"Y-yeah."
+"I-iya."
 
 @ASU_FEV:667 PLY 8a145ebe
-(She's gone... I didn't think she was the type to get shy about being seen in a swimsuit...)
+(Dia sudah pergi... Tak kusangka dia malu dilihat memakai baju renang...)
 
 @ASU_FEV:668 PLY 9640de02
-(Maybe I stared a bit too much...?)
+(Mungkin tadi aku menatapnya terlalu lama...?)
 
 @ASU_FEV:670 TOM 4e370d0d
-"{V0113}Ah, {Nm}, good timing."
+"{V0113}Ah, ,{Nm} kebetulan sekali."
 
 @ASU_FEV:671 PLY a386ad31
-"Oh, Ms. Kawada. Do you need something?"
+"Oh, Bu Kawada. Ada perlu?"
 
 @ASU_FEV:672 TOM 2a16de93
-"{V0114}{Fe9}It's not really something{W5} I need,{W40} but I want to ask you something."
+"{V0114}{Fe9}Sebenarnya tidak ada urusan{W5}, tapi{W40} aku ingin bertanya sesuatu."
 
 @ASU_FEV:673 PLY 23af3f0f
-"What is it?"
+"Apa?"
 
 @ASU_FEV:674 TOM a4ac999d
-"{V0115}{F3}{Nm}...{W50} did something happen{W30} between you and Sakino?"
+"{V0115}{F3}{Nm}...{W50} apa terjadi sesuatu{W30} antara kamu dan Sakino?"
 
 @ASU_FEV:675 PLY 67bb80c4
-"What?! W-why do you ask?"
+"Apa?! K-kenapa Ibu bertanya begitu?"
 
 @ASU_FEV:676 TOM 7e91fe5e
-"{V0116}Lately{W5} she talks about{W5} you{W40} a lot.{Fe9}{W45} And with{W40} sparkling eyes, too."
+"{V0116}Akhir-akhir{W5} ini dia sering{W5} membicarakanmu{W40}{Fe9}{W45}. Matanya{W40} juga berbinar-binar."
 
 @ASU_FEV:677 PLY fecab4a5
-"R-really...?"
+"B-benarkah...?"
 
 @ASU_FEV:678 TOM 0af8c9c7
-"{V0117}Those are the eyes{W35} of a girl{W5} in{W10} love{W10}..."
+"{V0117}Itu tatapan gadis yang{W35} sedang jatuh{W5}{W10} cinta{W10}..."
 
 @ASU_FEV:679 TOM d8564770
-"{V0118}{Eo}Fufu,{W40} being liked by such a nice girl,{W45}{Ec} you{W10} are{W10} something, {Nm}."
+"{V0118}{Eo}Fufu{W40}, disukai gadis semanis itu, {W45}{Ec}kamu{W10} hebat{W10} juga, {Nm}."
 
 @ASU_FEV:680 PLY 293925ce
-"Hahahaha. Ms. Kawada..."
+"Hahahaha. Bu Kawada..."
 
 @ASU_FEV:681 TOM 5b31870d
-"{V0119}{Eo}{F4}What?"
+"{V0119}{Eo}{F4}Apa?"
 
 @ASU_FEV:682 PLY f7cd6177
-"Did you stop me just to tell me that?"
+"Kamu menghentikanku hanya untuk mengatakan itu?"
 
 @ASU_FEV:683 TOM 8e664686
-"{V0120}{F3}Yes, I did.{Fe9}{W50} Sakino is oblivious,{Ec}{W40} and you seem pretty oblivious too,{W50} so I thought I'd say a word."
+"{V0120}{F3}Iya. Sakino{Fe9}{W50} tidak peka, dan kamu{Ec}{W40} juga kelihatannya begitu, jadi{W50} kupikir perlu kuingatkan."
 
 @ASU_FEV:684 PLY 334b8e1b
-"Hahaha... thank you."
+"Hahaha... terima kasih."
 
 @ASU_FEV:685 TOM 613c46e0
-"{V0121}{Eo}Maybe it's because{W40} she's fulfilled,{F3}{W30} but her swimming is so free{W10} and wonderful."
+"{V0121}{Eo}Mungkin karena dia {W40}puas dengan dirinya{F3}{W30}, tapi gaya renangnya bebas dan{W10} indah sekali."
 
 @ASU_FEV:686 TOM e74c5e54
-"{V0122}{F6}I wish she'd join the Swim Club,{W15} but{W50} not if she has no interest...{Ec}"
+"{V0122}{F6}Aku berharap dia bergabung dengan Klub Renang{W15}, tapi{W50} tidak kalau dia sendiri tidak tertarik...{Ec}"
 
 @ASU_FEV:687 TOM fe0ee798
-"{V0123}{Eo}{F3}Well, see you, {Nm}.{W20} Do your best!{Ec}"
+"{V0123}{Eo}{F3}Baiklah, sampai jumpa{Nm}{W20}, . Semangat!{Ec}"
 
 @ASU_FEV:688 PLY 82d01c25
-"Y-yes. Excuse me."
+"I-iya. Permisi."
 
 @ASU_FEV:689 PLY 853279b7
-(Ms. Kawada really doesn't act like a teacher...)
+(Bu Kawada benar-benar tidak bersikap seperti guru...)
 
 @ASU_FEV:690 PLY f3203f40
-(I'm a little late... Is Sakino here already?)
+(Aku agak terlambat... Apa Sakino sudah di sini?)
 
 @ASU_FEV:691 PLY e965b169
-(Ah, there she is. ...Ah.)
+(Ah, itu dia. ...Ah.)
 
 @ASU_FEV:695 PLY e6e3ed9b
-(Hahahaha... asleep on her textbook again.)
+(Hahahaha... tertidur di atas buku pelajarannya lagi.)
 
 @ASU_FEV:696 PLY cd9d20b6
-(Did she study late into the night yesterday...?)
+(Apa dia belajar sampai larut malam kemarin...?)
 
 @ASU_FEV:697.1 - 41efb310
-{Ti0}- Wake her up／- Let her sleep
+{Ti0}- Bangunkan dia／- Biarkan dia tidur
 
 @ASU_FEV:698 PLY 64b79313
 "Sakino! Sakino!"
@@ -1556,235 +1556,235 @@ Even if it's from a girl, getting a letter at all... I'm jealous.
 "Sakino!"
 
 @ASU_FEV:701 ASU b878d745
-"{V1111}Hehe,{W80} I solved{W15} this{W15} many..."
+"{V1111}Hehe, aku{W80} menyelesaikan{W15} sebanyak{W15} ini..."
 
 @ASU_FEV:702 PLY 3393707d
-"It's no use, she won't wake up. I'll give up on studying today."
+"Percuma, dia tidak akan bangun. Hari ini aku menyerah belajar."
 
 @ASU_FEV:703 PLY 8aa2bdf5
-(It'd be cruel to wake her. I'll let her sleep a while.)
+(Tidak tega membangunkannya. Kubiar saja dia tidur sebentar.)
 
 @ASU_FEV:704 PLY 8d59ac22
-(I'll study in the meantime, so I can teach Sakino more...)
+(Sementara itu aku akan belajar, supaya bisa mengajari Sakino lebih banyak...)
 
 @ASU_FEV:705 SYS fd1da66b
-...And so I studied alone for a while.
+...Begitulah aku belajar sendirian sebentar.
 
 @ASU_FEV:706 ASU 5f370547
-"{V1112}{W10}Ah, {Nm}...{W28} Was I{W20} asleep?"
+"{V1112}{W10}Ah, ..{Nm}. apa{W28} tadi aku{W20} tertidur?"
 
 @ASU_FEV:707 PLY 77846fa9
-"Yeah, you were sleeping soundly."
+"Iya, kamu tidur nyenyak sekali."
 
 @ASU_FEV:708 ASU 6fc6e9bb
-"{V1113}{W10}Sorry, falling asleep like that.{Fm6}{W45} I should be trying harder."
+"{V1113}{W10}Maaf aku sampai tertidur begitu. Aku{Fm6}{W45} harus berusaha lebih keras."
 
 @ASU_FEV:709 PLY 16c787cf
-"No, I think you're doing your best. I'm sure the quiz will go well."
+"Tidak, menurutku kamu sudah berusaha keras. Kuisnya pasti berjalan lancar."
 
 @ASU_FEV:710 ASU f185c4aa
-"{V1114}{Fm3}You think so...?"
+"{V1114}{Fm3}Menurutmu begitu...?"
 
 @ASU_FEV:711 PLY 8422b3f8
-"I do."
+"Iya."
 
 @ASU_FEV:712 ASU aa0e1b89
-"{V1115}...Mm,{W75} talking to you, {Nm},{W35} woke me up.{Fe8m4}{W70} Al{W20}right,{W50} one more push!"
+"{V1115}Mm, bicara{W75} denganmu, , membuatku{Nm}{W35} sadar. {Fe8m4}{W70}Baiklah{W20}, satu{W50} putaran lagi!"
 
 @ASU_FEV:713 PLY 90fbe5ca
-"Are you okay?"
+"Kamu tidak apa-apa?"
 
 @ASU_FEV:714 ASU a4a6b106
-"{V1116}{Ec}{Fe2m3}Yeah!{W30}{Eo}{Fe3m4} Right away, then,{W40} how do I translate this part,{W18} can you show me?{Fm3}"
+"{V1116}{Ec}{Fe2m3}Iya! {W30}{Eo}{Fe3m4}Kalau begitu, bisa{W40} tunjukkan cara menerjemahkan{W18} bagian ini?{Fm3}"
 
 @ASU_FEV:715 ASU 70b3063a
-"{V1117}{F9}I couldn't figure it out,{W35} and while I was thinking I got sleepy..."
+"{V1117}{F9}Aku tidak bisa memahaminya{W35}, lalu mengantuk saat memikirkannya..."
 
 @ASU_FEV:716 PLY 16089b78
-"I thought so, so I was looking into it just now. Here, it goes like this..."
+"Kuduga begitu, jadi tadi aku memeriksanya. Begini caranya..."
 
 @ASU_FEV:717 ASU 053a7448
-"{V1118}{B40}{Nm}...{Fe2m3}{Ec}thanks..."
+".{V1118}{B40}{Nm}.. terima{Fe2m3}{Ec} kasih..."
 
 @ASU_FEV:718 SYS f4cc27e9
-...And so we studied together.
+...Begitulah kami belajar bersama.
 
 @ASU_FEV:721 ASU f3a35e9c
 "{V1119}Ah, {Nm}."
 
 @ASU_FEV:722 PLY a20a3924
-"Wah! S-Sakino! Why are you dressed like that..."
+"Wah! S-Sakino! Kenapa kamu berpakaian begitu..."
 
 @ASU_FEV:723 ASU ee55c174
-"{V1120}Ehehe,{W50} I hung a towel on the Pool window{W30} and the wind blew it away."
+"{V1120}Ehehe,{W50} aku menjemur handuk di jendela {W30}kolam, lalu tertiup angin."
 
 @ASU_FEV:725 ASU 1a71792e
-"{V1121}{Fe2m3}See ya,{Ec}{W20} later!"
+"{V1121}{Fe2m3}Sampai {Ec}{W20}nanti!"
 
 @ASU_FEV:726 ASU 20c48d29
-"{V1122}{Fm4}Since I'm skipping club activities,{Fe2m3}{W40} I'm{W10} really looking forward to PE class!{Ec}"
+"{V1122}{Fm4}Karena aku bolos kegiatan klub, aku {Fe2m3}{W40}jadi {W10}sangat menantikan pelajaran olahraga!{Ec}"
 
 @ASU_FEV:727 PLY 1aa06287
-(I see... she does love exercise...)
+(Begitu... dia memang suka berolahraga...)
 
 @ASU_FEV:728 ASU 14e314af
-"{V1123}{Eo}{F2}Alright,{W10} now{W50} let's swim{W10} as hard as I can!"
+"{V1123}{Eo}{F2}Baiklah, sekarang{W10}{W50} aku akan berenang{W10} sekuat tenaga!"
 
 @ASU_FEV:729 PLY 57953ca6
-(Sorry, Sakino. But just a little longer...)
+(Maaf, Sakino. Tapi sedikit lebih lama lagi...)
 
 @ASU_FEV:733 - 64c62dc2
-Girl
+Gadis
 
 @ASU_FEV:734 ASU 5f2f9305
-"{V5048}Okay,{W10} now,{W40} PE,{W20} PE!{W45} Today is fun{W5} volleyball!"
+"Oke{V5048}, sekarang{W10}, olahraga{W40}{W20}! Olahraga{W45}! Hari ini seru,{W5} kita bermain voli!"
 
 @ASU_FEV:735 ASU c4a477f1
-"{V5049}Let's see,{W10}{W45} how many balls{W10} should I bring?"
+"{V5049}Coba kulihat{W10}{W45}, berapa bola yang{W10} harus kubawa?"
 
 @ASU_FEV:736 ASU 512082a2
-"{V5050}Take the whole basket and do a thousand{W30} receives?{W30} Hehe,{W40} sounds{W5} fun!"
+"{V5050}Bawa seluruh keranjangnya lalu lakukan seribu {W30}penerimaan bola{W30}? Hehe{W40}, seru{W5} juga!"
 
 @ASU_FEV:737 PLY 0d0ab461
-(Huh! That voice... Don't tell me class has already started?)
+(Hah! Suara itu... jangan-jangan kelasnya sudah mulai?)
 
 @ASU_FEV:738 PLY 1851532d
-"{Ts1}Let's see what's going on outside..."
+"{Ts1}Coba kulihat keadaan di luar..."
 
 @ASU_FEV:751 PLY f303d5d9
-({Ts3}Whoa!)
+({Ts3}Wah!)
 
 @ASU_FEV:752 PLY a259b30b
-(B-bloomers, so close!)
+(C-celana olahraganya dekat sekali!)
 
 @ASU_FEV:753 ASU 044540bc
-"{V5051}Huh?{W30} Only three is enough?{W45} Aw,{W30} what a shame."
+"{V5051}Hah?{W30} Cuma tiga cukup? Yah{W45}, sayang{W30} sekali."
 
 @ASU_FEV:754 PLY a7479877
-(Ugh... w-who is it? Should I peek at the other tiers too?)
+(Aduh... s-siapa itu? Apa aku harus mengintip tingkat yang lain juga?)
 
 @ASU_FEV:755.1 - df527432
-{Ti0}- Upper tier／- Lower tier
+{Ti0}- Tingkat atas／- Tingkat bawah
 
 @ASU_FEV:756 PLY 8533d1ba
-(The upper tier...)
+(Tingkat atas...)
 
 @ASU_FEV:763 PLY b2a3edad
-(Whoa! A-a chest!)
+(Wah! D-dadanya!)
 
 @ASU_FEV:764 PLY 3f3ce258
-(The lower tier...)
+(Tingkat bawah...)
 
 @ASU_FEV:768 PLY 1e936bf8
-(Whoa! T-thighs!)
+(Wah! P-pahanya!)
 
 @ASU_FEV:769 PLY 0a159107
-(Huh! ...Wait, this is exactly like peeping!)
+(Hah! ...Tunggu, ini benar-benar seperti mengintip!)
 
 @ASU_FEV:770 SYS dc2db933
-Clunk!
+Brak!
 
 @ASU_FEV:771 PLY 571cde3a
-(D-damn!)
+(Sial!)
 
 @ASU_FEV:772 ASU 22239c89
-"{V5052}W-{W30}who's there?!{W45} Is someone inside the vaulting box?"
+"{V5052}S-{W30}siapa di sana{W45}?! Ada orang di dalam peti lompat?"
 
 @ASU_FEV:773 ASU ed728a24
-"{V5053}Who is it?!"
+"{V5053}Siapa itu?!"
 
 @ASU_FEV:774 PLY f7852b2b
-(There's no way I can answer...)
+(Mana mungkin aku menjawab...)
 
 @ASU_FEV:775 ASU 10fc3a88
 "{V5054}......"
 
 @ASU_FEV:778 ASU 1a20106e
-"{V1124}That's strange,{W70} I{W30} definitely heard a noise..."
+"{V1124}Aneh, aku yakin{W70}{W30} tadi mendengar suara..."
 
 @ASU_FEV:779 PLY 7b4942c2
-(S-Sakino! If she sees me here, I'm finished!)
+(S-Sakino! Kalau dia melihatku di sini, tamatlah aku!)
 
 @ASU_FEV:780 ASU 72546cf0
-"{V1125}{Fe8}Okay,{W50} let's lift{W10} the first tier off."
+"{V1125}{Fe8}Oke, {W50}kita angkat{W10} tingkat pertama."
 
 @ASU_FEV:781 PLY 4701593b
-(Huh?!)
+(Hah?!)
 
 @ASU_FEV:785 PLY 3119223d
-(This is bad... really bad! I have to keep it from being lifted! ...Okay, I found a spot to hook my hands!)
+(Gawat... gawat sekali! Aku harus mencegahnya terangkat! ...Oke, kutemukan tempat untuk mengaitkan tangan!)
 
 @ASU_FEV:786 ASU 678fa7e1
-"{V1126}Heave-ho{W20}!"
+"{V1126}Hup!{W20}"
 
 @ASU_FEV:788 PLY 6d450b05
-(Not a chance!)
+(Tidak akan kubiarkan!)
 
 @ASU_FEV:789 ASU 19ffd47e
-"{V1127}Huh?{W40} It's heavy.{W60} Is something caught?"
+"{V1127}Hah? {W40}Berat sekali. {W60}Apa ada yang tersangkut?"
 
 @ASU_FEV:790 PLY a38e8a0e
 (Huff, huff, huff...)
 
 @ASU_FEV:791 ASU 8162c57e
-"{V1128}Okay,{W10}{W45} one more time!"
+"{V1128}Oke,{W10}{W45} sekali lagi!"
 
 @ASU_FEV:792 PLY fe70bfdf
-(What?! Again?!)
+(Apa?! Lagi?!)
 
 @ASU_FEV:793 ASU 2420eea7
-"{V1129}Hyaaaaaaah{W20}!{W60}"
+"{V1129}Hyaaa!{W20}{W60}"
 
 @ASU_FEV:794 PLY 4cc80b95
-(Uoooooooooh!)
+(Uwaaa!)
 
 @ASU_FEV:795 ASU d1409709
-"{V1130}Nnnnnnnnnng{W10}!{W40}"
+"{V1130}"Nngh!{W10}{W40}"
 
 @ASU_FEV:796 PLY 675ac2b5
-(Whoa, she's so strong...)
+(Wah, dia kuat sekali...)
 
 @ASU_FEV:797 PLY 7911bd06
-(I-it's no use...)
+(T-tidak kuat lagi...)
 
 @ASU_FEV:799 SYS 655aa84f
-{Ts4}Clunk!
+{Ts4}Brak!
 
 @ASU_FEV:800 ASU d09266bf
-"{V1131}I did it!{W10}{W30} It came off!{W10}"
+"{V1131}Berhasil{W10}{W30}! Terangkat!{W10}"
 
 @ASU_FEV:801 PLY ca7a57ad
-(Ah... it's over...)
+(Ah... sudah berakhir...)
 
 @ASU_FEV:802 ASU 7dba985f
-"{V1132}...Ah,{W30} yes!{W30} I'll{W8} bring it{W8} right{W5} away!{W25} Sorry!"
+"{V1132}...Ah{W30}, iya{W30}! Akan{W8} kubawa{W8} sekarang{W5}!{W25} Maaf!"
 
 @ASU_FEV:803 SYS 8e4f0fa6
-Clunk!
+Brak!
 
 @ASU_FEV:806 PLY 9b949d17
-(...Hahaha, she put it back without looking inside. I-I'm saved.)
+(...Hahaha, dia memasangnya kembali tanpa melihat ke dalam. S-selamatlah aku.)
 
 @ASU_FEV:807 PLY 2b9e2eff
-(Honestly, I thought I was going to die...)
+(Sungguh, kukira aku akan mati...)
 
 @ASU_FEV:808 PLY 4608b9ec
-(I'll stay here until things cool down...)
+(Aku diam di sini sampai keadaan tenang...)
 
 @ASU_FEV:809 SYS 3b476999
-...And so I spent the time inside the vaulting box.
+...Begitulah aku menghabiskan waktu di dalam peti lompat.
 
 @ASU_FEV:810 NAR 060d8d76
-"{V1255}{W20}Asuka,{W20} thank you so much!{W25} You saved me!"
+"{V1255}{W20}Asuka, terima{W20} kasih banyak! Kamu{W25} menyelamatkanku!"
 
 @ASU_FEV:811 ASU 20c03b3b
-"{V1133}{W20}You're welcome."
+"{V1133}{W20}Sama-sama."
 
 @ASU_FEV:812 PLY 4109a7e7
-(Hm? Voices from the Home Ec Room... That voice is...)
+(Hm? Ada suara dari ruang tata boga... Itu suara...)
 
 @ASU_FEV:815 PLY 2089b296
-"Narumi and Sakino."
+"Narumi dan Sakino."
 
 @ASU_FEV:816 NAR 9e8c18e3
 "{V1256}{W20}Ah, Senpai!"
@@ -1793,73 +1793,73 @@ Clunk!
 "{V1134}{W10}{F4}{Nm}."
 
 @ASU_FEV:818 PLY 099c93c7
-"Do you two know each other?"
+"Kalian berdua saling kenal?"
 
 @ASU_FEV:819 NAR b8d534fb
-"{V1257}{Fm4}{W20}Know each other, well...{F3}{W25} every girl in Year 1{W25} looks up to Asuka..."
+"{V1257}{Fm4}{W20}Kenal, sih... semua siswi{F3}{W25} tahun pertama {W25}mengagumi Asuka..."
 
 @ASU_FEV:820 ASU 5c0e85ca
-"{V1135}{Fe9m4}Geez,{W30} don't say that..."
+"{V1135}{Fe9m4}Aduh, {W30}jangan bilang begitu..."
 
 @ASU_FEV:821 PLY 54a3786b
-"Ah, right!"
+"Ah, benar!"
 
 @ASU_FEV:822 ASU 1a89da9b
-"{V1136}{W10}Geez! {W20}Not you too, {Nm}!"
+"{V1136}{W10}Aduh!{W20} Kamu juga, {Nm}!"
 
 @ASU_FEV:823 PLY ef586f43
-"Sorry, sorry."
+"Maaf, maaf."
 
 @ASU_FEV:824 PLY de77d909
-"...So, what were you two doing?"
+"...Jadi, kalian berdua sedang apa?"
 
 @ASU_FEV:825 NAR d86d8b8f
-"{V1258}{W20}Asuka{W25} opened a jar of doubanjiang for me{Fe2}{Ec}."
+"{V1258}{W20}Asuka {W25}membukakan stoples doubanjiang untukku{Fe2}{Ec}."
 
 @ASU_FEV:826 ASU 20fdcfc9
-"{V1137}{Ts1}{F4}Ah! {Fe6}{Ec}{W20}You didn't have to say that..."
+"{V1137}{Ts1}{F4}Ah!{Fe6}{Ec}{W20} Tidak perlu diceritakan..."
 
 @ASU_FEV:827 NAR 26f8f221
-"{V1259}{Eo}{Fe6m4}You hardly ever use doubanjiang, and it's sticky,{Fe9}{W20} so {Fm3}{W20}I couldn't get the lid off with my strength..."
+"{V1259}{Eo}{Fe6m4}Kamu jarang memakai doubanjiang, dan tutupnya{Fe9}{W20} lengket{Fm3}{W20}, jadi aku tidak kuat membukanya..."
 
 @ASU_FEV:828 NAR cf8256f3
-"{V1260}{F3}But then {W10}Asuka walked by{W10} and gave it a little twist, {F4}and it just went pop, {F2}{Ec}{W5}right open~!"
+"{V1260}{F3}Tapi Asuka{W10} lewat {W10}dan memutarnya sedikit{F4}, lalu langsung {F2}{Ec}{W5}terbuka!"
 
 @ASU_FEV:829 PLY a1218c0c
-"Ahahaha, that's good."
+"Ahahaha, lucu sekali."
 
 @ASU_FEV:830 NAR a67612ef
-"{V1261}Yes!"
+"{V1261}Iya!"
 
 @ASU_FEV:831 ASU 8a94c51e
-"{V1138}{Fe8m4}Geez! {W15}Why would you tell him that?!"
+"{V1138}{Fe8m4}Aduh! Kenapa{W15} kamu menceritakan itu kepadanya?!"
 
 @ASU_FEV:832 NAR 63649dd0
-"{V1262}{Eo}{F4}Huh? {Fe9m6}{W80}Was that bad{W10}...{W30} of me?"
+"{V1262}{Eo}{F4}Hah? {Fe9m6}{W80}Memangnya itu{W10}...{W30} salah?"
 
 @ASU_FEV:833 ASU 199a37a5
-"{V1139}{F6}It's not bad{W10}...{Fe9m4}{W30} but being strong even{W10} though I'm a girl,{Ec}{Fe6}{W20} that's nothing to brag about..."
+"{V1139}{F6}Bukan salah..{W10}. tapi{Fe9m4}{W30} kekuatan seperti itu {W10}bukan sesuatu yang bisa{Ec}{Fe6}{W20} kubanggakan sebagai perempuan..."
 
 @ASU_FEV:834 NAR be13b726
-"{V1263}{W30}Really? ...{Fm4}{W25}I think you're wonderful, Asuka...{Fm3}{W15}"
+"{V1263}{W30}Benarkah? {Fm4}{W25}Menurutku kamu hebat, Asuka...{Fm3}{W15}"
 
 @ASU_FEV:835 ASU 9490783d
-"{V1140}Oh, {W40}thanks. {Fm4}{W70}That makes me happy, but {Ec}{Fm9}that's not the point{W20}...{Eo}{W30} Geez..."
+"{V1140}Oh, terima{W40} kasih{Fm4}{W70}. Aku senang mendengarnya,{Ec}{Fm9} tapi bukan itu maksudku{W20}..{Eo}{W30}. Aduh..."
 
 @ASU_FEV:836 PLY bf3a1bc0
-"Ahaha, that's so Narumi."
+"Ahaha, itu memang Narumi."
 
 @ASU_FEV:837 ASU a95bc90c
-"{V1141}{Fe6m4}{Ts1}...Why in front of you...{W30} {Nm}...{Ec}"
+"{V1141}{Fe6m4}{Ts1}...Kenapa harus di depanmu..{W30}.{Nm} ...{Ec}"
 
 @ASU_FEV:838 PLY a13079bb
-(It's hot already this morning...)
+(Pagi ini sudah panas...)
 
 @ASU_FEV:839 PLY f3b9e05a
-(If only a breeze would blow, it'd cool down a little...)
+(Andai angin bertiup, pasti sedikit lebih sejuk...)
 
 @ASU_FEV:840 PLY 26ab2977
-(Well, things don't go that well...)
+(Yah, mana bisa berharap begitu...)
 
 @ASU_FEV:845 ASU 6ceb6beb
 "{V1142}{W10}Eek!"
@@ -1868,169 +1868,169 @@ Clunk!
 "Ah?!"
 
 @ASU_FEV:848 PLY 4fa82b16
-(A d-divine wind!!)
+(Angin ilahi!!)
 
 @ASU_FEV:849 ASU 4e6e3fbc
-"{V1143}{W20}Geez...{W30} blowing up out of nowhere..."
+"{V1143}{W20}Aduh...{W30} tiba-tiba bertiup dari mana..."
 
 @ASU_FEV:850 ASU 7bd65c12
 "{V1144}{F4}Ah! {Nm}..."
 
 @ASU_FEV:851 PLY 5b508514
-"H-hey."
+"H-hai."
 
 @ASU_FEV:852 ASU ae43754f
-"{V1145}{W10}Ahaha, {S}{W40}did you see?"
+"{V1145}{W10}Ahaha, kamu{S}{W40} melihatnya?"
 
 @ASU_FEV:853 PLY 37d310f2
-"A-a little..."
+"S-sedikit..."
 
 @ASU_FEV:854 ASU 38c36791
-"{V1146}{Sd}R-{W25}right. {Ec}{W30}Sorry."
+"{V1146}{Sd}B-{W25}benar.{Ec}{W30} Maaf."
 
 @ASU_FEV:855 PLY 2aea87e5
-"N-no, you don't need to apologize."
+"T-tidak perlu minta maaf."
 
 @ASU_FEV:856 ASU a7ca3c24
-"{V1147}Ahaha, {W20}right."
+"{V1147}Ahaha, benar{W20} juga."
 
 @ASU_FEV:857 ASU 6ccfc4d3
-"{V1148}W-{W30}well, see ya{Ec}."
+"{V1148}Y-yah{W30}, sampai nanti{Ec}."
 
 @ASU_FEV:858 PLY 4c7ff2b4
-(I got lucky there, yeah.)
+(Tadi aku beruntung, ya.)
 
 @ASU_FEV:860 NAN 99060636
-"{V0613}{W10}Ah, {W15}Big Bro! {W20}{Ec}Perfect timing~!"
+"{V0613}{W10}Ah,{W15} Kakak!{W20}{Ec} Pas sekali~!"
 
 @ASU_FEV:861 PLY 8df06e92
-"Nana? What's up?"
+"Nana? Ada apa?"
 
 @ASU_FEV:862 NAN c1109a1f
-"{V0614}I borrowed a puzzle ring{W20} from Naru, but {W30}{Fm6}it's too hard and I can't solve it. {W40}{Fm4}Big Bro, {W10}you try~!"
+"{V0614}Aku meminjam cincin teka-teki{W20} dari Naru, tapi {W30}{Fm6}susah sekali dan aku tidak bisa membukanya{W40}{Fm4}. Kakak, {W10}coba deh~!"
 
 @ASU_FEV:863 PLY 072acabd
-"Oh, a puzzle ring. Let's see..."
+"Oh, cincin teka-teki. Coba kulihat..."
 
 @ASU_FEV:864 PLY 60ab8506
-"What is this, a sculpture...? Is this really a puzzle ring?"
+"Apa ini, patung...? Ini benar cincin teka-teki?"
 
 @ASU_FEV:865 NAN 11604834
-"{V0615}Yep! {W25}It is. {Fm4}{W15}They say all the {W5}new {W5}puzzle rings {W20}{F3}look like this now."
+"{V0615}Iya! Benar{W25}. Katanya{Fm4}{W15} cincin teka-teki{W5} {W5}yang baru sekarang{W20}{F3} bentuknya begini."
 
 @ASU_FEV:867 PLY feba7c2b
-"Oh, is that so? Cool."
+"Oh, begitu? Keren."
 
 @ASU_FEV:868 PLY 50b47e04
-"But weren't you working on that same puzzle ring the other day, too?"
+"Tapi bukankah tempo hari kamu mengerjakan cincin teka-teki yang sama?"
 
 @ASU_FEV:869 NAN 0f921500
-"{V0616}Ehehe, {W40}{Ec}because {W20}I can't solve it..."
+"{V0616}Ehehe, soalnya{W40}{Ec} aku {W20}tidak bisa membukanya..."
 
 @ASU_FEV:870 PLY 666769b0
-"Can't be helped. Let me try."
+"Tidak apa-apa. Biar kucoba."
 
 @ASU_FEV:871 PLY 6120c506
-"Let's see..."
+"Coba kulihat..."
 
 @ASU_FEV:872 SYS 99181656
-{Ti0}{Ti2}Clink clink clink...
+{Ti0}{Ti2}Klink klink klink...
 
 @ASU_FEV:873 PLY 0538ddb1
-"Hmm... it's tough......"
+"Hmm... susah sekali..."
 
 @ASU_FEV:874 PLY 91820b6e
-"Push this in here... and like this..."
+"Dorong bagian ini ke dalam... lalu begini..."
 
 @ASU_FEV:875 PLY 657b12df
-"No good? Then the other way, like this..."
+"Tidak bisa? Kalau begitu, arah sebaliknya... begini..."
 
 @ASU_FEV:876 NAN e1c72544
-"{V0617}{Mo}{W10}Big Bro, {W40}{Ec}aren't you done yeeet~?"
+"{V0617}{Mo}{W10}Kakak, belum{W40}{Ec} selesai juga~?"
 
 @ASU_FEV:877 PLY 63372e20
-"You're noisy, just wait quietly... Hm? That's it!"
+"Jangan berisik, tunggu saja... Hm? Ketemu!"
 
 @ASU_FEV:879 PLY f4fec691
-"Nana, lend me this for a bit!"
+"Nana, pinjam ini sebentar!"
 
 @ASU_FEV:880 NAN 97b5c779
-"{V0618}...Okay, {W15}but it's Naru's, {F3}so give it back properly."
+"{V0618}...Oke, tapi{W15} ini punya Naru,{F3} jadi kembalikan baik-baik."
 
 @ASU_FEV:881 PLY e5b4715d
-"I know. I'll take it apart perfectly and return it."
+"Tahu. Akan kubongkar sampai tuntas lalu kukembalikan."
 
 @ASU_FEV:882 NAN 28da0a39
-"{V0619}{F2}Really?! {W15}{Ec}Then I'll look forward to it."
+"{V0619}{F2}Benarkah?!{W15}{Ec} Kalau begitu, aku menantikannya."
 
 @ASU_FEV:883 PLY 1dbc66aa
-(Hiiragi should definitely be able to solve it...)
+(Hiiragi pasti bisa memecahkannya...)
 
 @ASU_FEV:884 ASU 9355a069
-"{V1149}Oh, {Nm}, what are you doing?"
+"{V1149}Oh,{Nm} , sedang apa?"
 
 @ASU_FEV:885 PLY 60e77a75
-"Oh, Sakino. Well... a puzzle ring..."
+"Oh, Sakino. Begini... cincin teka-teki..."
 
 @ASU_FEV:886 ASU 0a184ebe
-"{V1150}Huh? {Fm3}{W25}A puzzle ring? {Ec}{Fe2}{W25}Let me try, let me try! {Eo}{W30}I love those!"
+"{V1150}Hah? {Fm3}{W25}Cincin teka-teki{Ec}{Fe2}{W25}? Coba kulihat! Aku suka {Eo}{W30}benda begitu!"
 
 @ASU_FEV:887 PLY f8accfc9
-"Really? So you're good at them...?"
+"Benarkah? Berarti kamu pandai memecahkannya...?"
 
 @ASU_FEV:888 ASU 451993ce
-"{V1151}Nope, {W20}not at all."
+"{V1151}Tidak, sama{W20} sekali tidak."
 
 @ASU_FEV:889 ASU c2031e74
-"{V1152}{W10}Not that I'm proud of it, {W30}but I've never gotten one apart."
+"{V1152}{W10}Bukan untuk dibanggakan, tapi aku {W30}belum pernah berhasil membongkar satu pun."
 
 @ASU_FEV:890 PLY 04733997
 "Hahaha."
 
 @ASU_FEV:891 ASU 0578a80b
-"{V1153}But {W5}let me try! Please!"
+"{V1153}Tapi {W5}biar kucoba! Kumohon!"
 
 @ASU_FEV:892 PLY af3fd175
-"Sure, but it's hard."
+"Boleh, tapi susah."
 
 @ASU_FEV:893 PLY 524bf020
-"Here."
+"Nih."
 
 @ASU_FEV:894 ASU 8828b6ea
-"{V1154}Whoa, {W30}cool! {Fe9m6}{W40}It's not {W25}like the puzzle rings {W15}I imagined."
+"{V1154}Wah, keren{W30}! Tidak{Fe9m6}{W40} seperti{W25} cincin teka-teki yang {W15}kubayangkan."
 
 @ASU_FEV:895 ASU fa6e576c
-"{V1155}{Fe9m3}{Ec}Look the other way. {W40}{Eo}It's hard {W30}with you watching..."
+"{V1155}{Fe9m3}{Ec}Lihat ke arah lain.{W40}{Eo} Susah kalau{W30} kamu menonton..."
 
 @ASU_FEV:896 PLY 5b4bd151
-"R-really? Okay..."
+"B-benarkah? Oke..."
 
 @ASU_FEV:897 ASU 0c891316
-"{V1156}Let's {W30}see, {W40}this part {W30}goes like this..."
+"{V1156}Coba {W30}kulihat{W40}, bagian{W30} ini begini..."
 
 @ASU_FEV:898 ASU fa8cb0aa
-"{V1157}This part goes like this, so..."
+"{V1157}Bagian ini begini, jadi..."
 
 @ASU_FEV:899 ASU 36ded92e
-"{V1158}Hmm{W20}... {W20}it's not working..."
+"{V1158}Hmm{W20}...{W20} tidak berhasil..."
 
 @ASU_FEV:900 ASU 69f18904
-"{V1159}Geez{W25}, {W25}I'm getting mad..."
+"{V1159}Aduh{W25}, {W25}aku mulai kesal..."
 
 @ASU_FEV:901 ASU 295ee26e
-"{V1160}Come on{W15}, {W25}you!"
+"Ayo{V1160} dong, terbukalah{W15}{W25}!"
 
 @ASU_FEV:902 PLY d7f69e49
-"Ah! Sakino! Pulling on it won't get it apart!"
+"Ah! Sakino! Menarik-nariknya tidak akan membuatnya terbuka!"
 
 @ASU_FEV:903 ASU e1d3ec0e
-"{V1161}{W20}Ahaha, {S}{Eo}{Fe9}{W40}you're right."
+"{V1161}{W20}Ahaha,{S}{Eo}{Fe9}{W40} benar juga."
 
 @ASU_FEV:904 ASU a2508b2d
-"{V1162}{W10}Here, take it back. {Ec}{W30}It won't {W5}come apart at all. {Eo}{W15}Boring."
+"{V1162}{W10}Nih, ambil kembali. Sama{Ec}{W30} sekali tidak{W5} bisa dibongkar. Membosankan{Eo}{W15}."
 
 @ASU_FEV:905 ASU 93c42851
-"{V1163}{F3}See ya, {Nm}."
+"Sampai{V1163}{F3} nanti,{Nm} ."
 
 @ASU_FEV:906 PLY d36729f3
-(Ah, she's gone... Hiiragi, where are you?)
+(Ah, dia sudah pergi... Hiiragi, kamu di mana?)

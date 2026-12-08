@@ -1,305 +1,305 @@
-# ASU_MW2_A -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_MW2_A -- Indonesian (in progress: entries 1-100 of 916).
 # Format: docs/translation-format.md
 
 @ASU_MW2_A:20 PLY 8736b660
-"I hear the sports shop in front of the station is having a sale soon."
+"Katanya toko olahraga di depan stasiun akan mengadakan obral sebentar lagi."
 
 @ASU_MW2_A:25 ASU 56c8c67c
-"{V1837}Huh?{W20}{Fm3} Really?"
+"{V1837}Hah?{W20}{Fm3} Benarkah?"
 
 @ASU_MW2_A:27 ASU 1e52fd8e
-"{V1838}{Ec}{Fe2}Thanks for telling me{Fm4}!{W30}{Eo}{F2} I have to go!"
+"{V1838}{Ec}{Fe2}Terima kasih sudah memberitahuku{Fm4}!{W30}{Eo}{F2} Aku harus segera ke sana!"
 
 @ASU_MW2_A:28 PLY 2781f08c
-"Training wear these days is pretty fashionable, isn't it?"
+"Pakaian latihan zaman sekarang modis sekali, ya?"
 
 @ASU_MW2_A:29 ASU 42a68da5
-"{V1839}Yeah,{W5} it is."
+"{V1839}Iya,{W5} benar."
 
 @ASU_MW2_A:31 ASU d6e66f8f
-"{V1840}I'd better not look all flash{W10}{Fe9m3} and no substance, though.{Fm2}"
+"{V1840}Jangan sampai penampilanku cuma gaya{W10}{Fe9m3} tanpa kemampuan, ya.{Fm2}"
 
 @ASU_MW2_A:32 PLY 59b464a8
 "Hahaha."
 
 @ASU_MW2_A:33 PLY a014999f
-"Soccer players' hairstyles are pretty flashy, aren't they?"
+"Gaya rambut pemain sepak bola mencolok, ya?"
 
 @ASU_MW2_A:34 ASU b27573b0
-"{V1841}{Ec}{F2}Ahaha,{W20} they are."
+"{V1841}{Ec}{F2}Ahaha,{W20} benar."
 
 @ASU_MW2_A:36 ASU 87d5f069
-"{V1842}Blond,{W5}{Fm4} dreadlocks,{W20}{Fm2} mohawks...{W30}{F2} everyone does their own thing."
+"{V1842}Pirang,{W5}{Fm4} rambut gimbal,{W20}{Fm2} mohawk...{W30}{F2} masing-masing punya gaya sendiri."
 
 @ASU_MW2_A:37 ASU 09b9b40c
-"{V1843}{Ec}{Fe3m4}I bet it's because{W20} soccer is a sport{W20}{Eo}{F3} with no caps or helmets."
+"{V1843}{Ec}{Fe3m4}Mungkin karena{W20} sepak bola adalah olahraga{W20}{Eo}{F3} yang tidak memakai topi atau helm."
 
 @ASU_MW2_A:38 PLY a9af57f2
-"I see, maybe so."
+"Oh, mungkin juga."
 
 @ASU_MW2_A:39 PLY c1808170
-"Have you ever thought about getting a tattoo?"
+"Kamu pernah terpikir untuk membuat tato?"
 
 @ASU_MW2_A:40 ASU d98a15f9
-"{V1844}{F4}Huh?{W30}{Fe9} N-{W20}no, but{Fm3} why?"
+"{V1844}{F4}Hah?{W30}{Fe9} T-{W20}tidak pernah, tapi{Fm3} kenapa?"
 
 @ASU_MW2_A:41 PLY 4693579f
-"Well, athletes often have tattoos."
+"Soalnya banyak atlet yang punya tato."
 
 @ASU_MW2_A:42 ASU 4b7af673
-"{V1845}{F4}Oh,{W10} right.{W25}{F3} They do."
+"{V1845}{F4}Oh,{W10} benar juga.{W25}{F3} Banyak, ya."
 
 @ASU_MW2_A:43 ASU 969c4bfd
-"{V1846}I think they look cool, but{W30}{Ec} I wouldn't like{W5} not being able to remove it."
+"{V1846}Kelihatannya keren, tapi{W30}{Ec} aku tidak suka{W5} kalau tidak bisa menghapusnya."
 
 @ASU_MW2_A:44 PLY 851b6dc4
-"Right."
+"Benar."
 
 @ASU_MW2_A:45 ASU cd173a17
-"{V1847}{Eo}{Fe7m4}Besides,{W10} once I got one,{W20}{F3} I'd probably lose control{W20}{Ec}{Fe9m2} and cover my whole body."
+"{V1847}{Eo}{Fe7m4}Lagi pula,{W10} kalau sudah punya satu,{W20}{F3} mungkin aku tidak bisa mengendalikan diri{W20}{Ec}{Fe9m2} dan menato seluruh tubuhku."
 
 @ASU_MW2_A:46 PLY 04733997
 "Hahaha."
 
 @ASU_MW2_A:47 PLY d86febb4
-"Athletes' fashion is..."
+"Soal gaya berpakaian atlet..."
 
 @ASU_MW2_A:48 ASU 605c212e
 "{V1848}......"
 
 @ASU_MW2_A:49 ASU 22e8177a
-"{V1849}Ahaha,{W20}{Fe9} you're right.{W25}{Ec}{Fe9} ...But{W40}{Eo} I think soccer players{W3} get off easy{W3}."
+"{V1849}Ahaha,{W20}{Fe9}benar juga.{W25}{Ec}{Fe9} ...Tapi{W40}{Eo} menurutku pemain sepak bola{W3} masih cukup wajar{W3}."
 
 @ASU_MW2_A:50 PLY 9175b50a
-"Soccer players often wear something on their wrists, don't they?"
+"Pemain sepak bola sering memakai sesuatu di pergelangan tangan, ya?"
 
 @ASU_MW2_A:51 ASU 98281e76
-"{V1850}{Fe4}Oh,{Fe3} a misanga."
+"{V1850}{Fe4}Oh,{Fe3} gelang misanga."
 
 @ASU_MW2_A:52 ASU e4f38a91
-"{V1851}{F2}You know what? It's {Fm4}better when it breaks."
+"{V1851}{F2}Tahu tidak? Katanya {Fm4}lebih baik kalau putus."
 
 @ASU_MW2_A:53 PLY d9372ba1
-"Why?"
+"Kenapa?"
 
 @ASU_MW2_A:54 ASU f5be1603
-"{V1852}Because your wish{W5} comes true."
+"{V1852}Karena permohonanmu{W5} akan terkabul."
 
 @ASU_MW2_A:55 ASU 23f8475a
-"{V1853}{Fm4}You weave a misanga yourself,{W15}{Ec}{Fe6m3} putting a wish into it,{W25}{Eo}{Fe3} and when it breaks naturally, the wish comes true."
+"{V1853}{Fm4}Kamu merajut gelang misanga sendiri,{W15}{Ec}{Fe6m3} sambil menyelipkan harapan ke dalamnya,{W25}{Eo}{Fe3} lalu kalau gelangnya putus dengan sendirinya, harapan itu akan terkabul."
 
 @ASU_MW2_A:56 PLY 5cf5173c
-"Oh, really?"
+"Oh, benarkah?"
 
 @ASU_MW2_A:57 ASU 92b54ba8
-"{V1854}I wear them a lot too.{W30}{F2} ...My wishes just don't come true easily.{Ec}"
+"{V1854}Aku juga sering memakainya.{W30}{F2} ...Tapi harapanku tidak mudah terkabul.{Ec}"
 
 @ASU_MW2_A:58 PLY 0f07241b
-"What's your key chain, Sakino?"
+"Gantungan kuncimu apa, Sakino?"
 
 @ASU_MW2_A:59 ASU 3512f4d1
-"{V1855}A soccer ball. Why?"
+"{V1855}Bola sepak. Kenapa?"
 
 @ASU_MW2_A:60 PLY c24ebcf0
-"I knew it."
+"Sudah kuduga."
 
 @ASU_MW2_A:61 ASU b795d428
-"{V1856}{Ec}{F2}Ahaha,{W20}{Eo}{F4} didn't I tell you before?"
+"{V1856}{Ec}{F2}Ahaha,{W20}{Eo}{F4} bukankah aku pernah bilang?"
 
 @ASU_MW2_A:62 PLY 3358608b
-"It's so you."
+"Memang cocok denganmu."
 
 @ASU_MW2_A:64 ASU 5d034d38
-"{V1857}Hehe,{W30}{Eo}{F3} ...but you wouldn't guess I have three of them,{W15} right?{Fe4}"
+"{V1857}Hehe,{W30}{Eo}{F3} ...tapi kamu mungkin tidak menyangka aku punya tiga,{W15} kan?{Fe4}"
 
 @ASU_MW2_A:65 PLY 1885d67e
-"Huh? Three?"
+"Hah? Tiga?"
 
 @ASU_MW2_A:66 ASU 81d87b11
-"{V1858}{F3}Yeah.{W30}{Fm4} ...But actually, I didn't buy{Fm3} a single one myself..."
+"{V1858}{F3}Iya.{W30}{Fm4} ...Tapi sebenarnya, aku tidak membeli{Fm3} satu pun sendiri..."
 
 @ASU_MW2_A:67 ASU b982ca14
-"{V1859}{Fm4}{Ec}All sorts of people gave them to me{W10}{Eo}{Fm4} as presents, figuring I'd like them.{Ec}"
+"{V1859}{Fm4}{Ec}Banyak orang memberikannya kepadaku{W10}{Eo}{Fm4} sebagai hadiah, karena mereka tahu aku menyukainya.{Ec}"
 
 @ASU_MW2_A:68 ASU c0bb24cb
-"{V1860}{Fe9}I can't exactly not use them,{W30}{Eo}{Fm4} so before I knew it, I had three.{Fm3}"
+"{V1860}{Fe9}Aku tidak enak kalau tidak memakainya,{W30}{Eo}{Fm4} jadi tahu-tahu jumlahnya sudah tiga.{Fm3}"
 
 @ASU_MW2_A:69 PLY 9d6abc0b
-"Hahaha, I see."
+"Hahaha, begitu, ya."
 
 @ASU_MW2_A:70 PLY 4d8e9976
-(I'd better be careful not to give her a soccer ball key chain...)
+(Jangan sampai aku memberinya gantungan kunci berbentuk bola sepak...)
 
 @ASU_MW2_A:71 PLY a793d9a6
-"Accessories show your taste, don't they..."
+"Aksesori mencerminkan selera pemakainya, ya..."
 
 @ASU_MW2_A:72 ASU b234cae2
 "{V1861}......"
 
 @ASU_MW2_A:73 ASU 313b72b3
-"{V1862}{Ec}{F2}Ahaha,{W30} they do.{W30}{Fe9}{Eo} Mine are{W5} all soccer stuff.{Ec}{F2}"
+"{V1862}{Ec}{F2}Ahaha,{W30} benar.{W30}{Fe9}{Eo} Aksesori milikku{W5} semuanya bertema sepak bola.{Ec}{F2}"
 
 @ASU_MW2_A:74 PLY 7533ded6
-"I bet a swimsuit would look good on you, Sakino."
+"Sepertinya kamu cocok memakai baju renang, Sakino."
 
 @ASU_MW2_A:75 ASU f4f5ebde
-"{V1863}{B80}{F4}Huh?!{W30}{P1}{Ec}{Fe9m4} W-{W40}{Fm3}you think so?"
+"{V1863}{B80}{F4}Hah?!{W30}{P1}{Ec}{Fe9m4} K-kamu{W40}{Fm3} pikir begitu?"
 
 @ASU_MW2_A:76 PLY f2bc2ac3
-"Yeah. Like a racing one."
+"Iya. Misalnya model racing."
 
 @ASU_MW2_A:78 ASU 599c2c55
-"{V1864}{B40}{F3}I have a racing one.{W20}{B10} I use it at the swimming club.{Ec}{F2}"
+"{V1864}{B40}{F3}Aku punya baju renang model racing.{W20}{B10} Kupakai saat latihan renang.{Ec}{F2}"
 
 @ASU_MW2_A:79 PLY e3f583dd
-"Huh? You belong to a swimming club?"
+"Hah? Kamu ikut klub renang?"
 
 @ASU_MW2_A:81 ASU 37516ab8
-"{V1865}No.{W20}{Eo} I'm not a member,{Fe3} just a visitor.{W30}{Fm4} I swim there sometimes as training.{Fm3}"
+"{V1865}Tidak.{W20}{Eo} Aku bukan anggota,{Fe3} cuma tamu.{W30}{Fm4} Kadang aku berenang di sana untuk latihan.{Fm3}"
 
 @ASU_MW2_A:82 PLY ab17afa6
-"What kind of men's swimsuit do you think looks cool?"
+"Menurutmu baju renang pria seperti apa yang keren?"
 
 @ASU_MW2_A:83 ASU a1faf433
-"{V1866}{F4}Huh?{W60} Men's swimsuits?"
+"{V1866}{F4}Hah?{W60} Baju renang pria?"
 
 @ASU_MW2_A:84 ASU 26ce55d5
-"{V1867}Hmm...{W85}{Fm4} if it were you, {Nm},{W40}{Eo}{F3} a bikini type would be good, don't you think?"
+"{V1867}Hmm...{W85}{Fm4} kalau itu kamu, {Nm},{W40}{Eo}{F3} model bikini sepertinya cocok, ya?"
 
 @ASU_MW2_A:85 PLY c39c9d78
-"A bikini type?! Why?"
+"Model bikini?! Kenapa?"
 
 @ASU_MW2_A:86 ASU 6ca2b39e
-"{V1868}{Fm4}{B80}I just thought{F2} it'd look cool.{Ec}"
+"{V1868}{Fm4}{B80}Entahlah, kupikir{F2} itu akan terlihat keren.{Ec}"
 
 @ASU_MW2_A:87 PLY 27677af5
-"What do you think of the school swimsuit design?"
+"Bagaimana menurutmu desain baju renang sekolah?"
 
 @ASU_MW2_A:88 ASU cc518c0c
-"{V1869}{Ec}{Fe9}Ahaha,{W20} it's so childish.{W30}{Eo} It's the same design since elementary school."
+"{V1869}{Ec}{Fe9}Ahaha,{W20} kekanak-kanakan sekali.{W30}{Eo} Desainnya sama sejak sekolah dasar."
 
 @ASU_MW2_A:89 PLY 1b758669
-"Hahaha, true."
+"Hahaha, benar juga."
 
 @ASU_MW2_A:90 ASU e870db6c
-"{V1870}That said,{W20}{F3} ours has a pretty daring cut{W30} in the back.{Ec}"
+"{V1870}Tapi,{W20}{F3} potongan bagian belakangnya cukup terbuka{W30}{Ec}."
 
 @ASU_MW2_A:91 ASU 243c5c2e
-"{V1871}{Fm4}See?"
+"{V1871}{Fm4}Lihat, kan?"
 
 @ASU_MW2_A:98 PLY 511b320d
-"Y-yeah."
+"I-iya."
 
 @ASU_MW2_A:110 PLY 6e4d9651
-(I-I can't see well...)
+(A-aku tidak bisa melihat dengan jelas...)
 
 @ASU_MW2_A:114 PLY 37ec85a6
-"There are all kinds of swimsuits, but..."
+"Baju renang itu macam-macam, tapi..."
 
 @ASU_MW2_A:115 ASU 0891b1a8
 "{V1872}......"
 
 @ASU_MW2_A:116 ASU 055f7441
-"{V1873}{Ec}{F2}Yeah.{W45} I like{W3} the simple ones."
+"{V1873}{Ec}{F2}Iya.{W45} Aku suka{W3} yang sederhana."
 
 @ASU_MW2_A:117 PLY 519371c3
-"Don't you lose your appetite after hard practice on a hot day?"
+"Kalau hari panas dan latihan berat, kamu jadi tidak nafsu makan?"
 
 @ASU_MW2_A:118 ASU 9cdad5fc
-"{V1874}Not me.{W5}{W35}{Fm4} No matter how tired I am,{W25}{Ec}{F2} I get hungry."
+"{V1874}Aku tidak begitu.{W5}{W35}{Fm4} Seberapa lelah pun aku,{W25}{Ec}{F2} aku tetap lapar."
 
 @ASU_MW2_A:119 PLY adaeb24e
-"Hahaha, I see."
+"Hahaha, begitu, ya."
 
 @ASU_MW2_A:120 ASU 4919d4ac
-"{V1875}{Eo}{Fe9}If anything,{W30} I have to watch{W3} that I don't overeat.{Ec}"
+"{V1875}{Eo}{Fe9}Malah,{W30} aku harus menjaga{W3} supaya tidak makan berlebihan.{Ec}"
 
 @ASU_MW2_A:121 PLY bdf6520e
-"Do you watch what you eat for soccer?"
+"Kamu menjaga pola makan demi sepak bola?"
 
 @ASU_MW2_A:122 ASU 1dc4a8ac
-"{V1876}{F7}They say carbs before{W10} and on game day are good,{W20} but{W40}{S}{Ec}{Fe6m3} I{W5} don't get to play..."
+"{V1876}{F7}Katanya karbohidrat sebelum{W10} dan pada hari pertandingan bagus,{W20} tapi{W40}{S}{Ec}{Fe6m3} aku{W5} tidak pernah dimainkan..."
 
 @ASU_MW2_A:123 PLY 6c6b1e77
-"R-right..."
+"B-begitu..."
 
 @ASU_MW2_A:124 ASU 1d80941c
-"{Sd}{V1877}{Eo}{F3}Just in case,{W5} I avoid greasy food{W5} and stick to rice and pasta."
+"{Sd}{V1877}{Eo}{F3}Untuk berjaga-jaga,{W5} aku menghindari makanan berminyak{W5} dan memilih nasi serta pasta."
 
 @ASU_MW2_A:125 PLY be48ac9f
-"What's your favorite thing to eat with rice, Sakino?"
+"Lauk favoritmu untuk dimakan dengan nasi apa, Sakino?"
 
 @ASU_MW2_A:126 ASU ef6980c2
-"{V1878}Small fish furikake!{W25}{Eo}{Fm4} It's full of calcium,{W10}{Fm3} so it makes your bones strong!"
+"{V1878}Furikake ikan teri!{W25}{Eo}{Fm4} Banyak kalsiumnya,{W10}{Fm3} jadi tulangmu kuat!"
 
 @ASU_MW2_A:127 PLY 72c1dd8f
-"Soup curry's been popular lately, hasn't it?"
+"Sup kari sedang populer belakangan ini, ya?"
 
 @ASU_MW2_A:128 ASU d98a02c4
-"{V1879}{F4}Oh,{W10}{Fm3} really?{W15}{F3} What's it like?"
+"{V1879}{F4}Oh,{W10}{Fm3} benarkah?{W15}{F3} Seperti apa rasanya?"
 
 @ASU_MW2_A:129 PLY b85b9040
-"Like curry thinned out into a soup. It apparently started in Hokkaido."
+"Seperti kari yang diencerkan menjadi sup. Katanya awalnya dari Hokkaido."
 
 @ASU_MW2_A:130 ASU ff90633c
-"{V1880}{F4}Hmm...{W35}{F2} I'll{W3} try it sometime.{Ec}"
+"{V1880}{F4}Hmm...{W35}{F2} Nanti{W3} kucoba.{Ec}"
 
 @ASU_MW2_A:131 PLY 5419cd0f
-"How often does your family eat out in a month?"
+"Keluargamu makan di luar berapa kali sebulan?"
 
 @ASU_MW2_A:132 ASU 26a86e3b
-"{V1881}{Ec}{Fe7}Hmm,{W50}{Eo}{F3} once,{W10} twice,{W10} maybe?"
+"{V1881}{Ec}{Fe7}Hmm,{W50}{Eo}{F3} sekali,{W10} atau dua kali{W10}, mungkin."
 
 @ASU_MW2_A:133 PLY e6f3ecbb
-"That's not much."
+"Tidak terlalu sering, ya."
 
 @ASU_MW2_A:134 ASU a6783859
-"{V1882}Ahaha,{W30}{Fe9} it'd be a problem if I got tired{W30}{Eo} and fell asleep in the restaurant."
+"{V1882}Ahaha,{W30}{Fe9} bisa gawat kalau aku kelelahan{W30}{Eo} lalu tertidur di restoran."
 
 @ASU_MW2_A:135 PLY e7d29201
-"I ate this the other day..."
+"Aku makan ini tempo hari..."
 
 @ASU_MW2_A:136 ASU 5ba76158
 "{V1883}{Fe4}......"
 
 @ASU_MW2_A:137 ASU a8f4259e
-"{V1884}{Ec}{F2}Yeah, yeah,{W30} that's{Eo}{Fm4} so good!"
+"{V1884}{Ec}{F2}Iya, iya,{W30} itu{Eo}{Fm4} enak sekali!"
 
 @ASU_MW2_A:138 PLY ed4ecbac
-"What's your favorite cake?"
+"Kue favoritmu apa?"
 
 @ASU_MW2_A:139 ASU ec9e60b8
-"{V1885}{Ec}{F2}Cream puffs!"
+"{V1885}{Ec}{F2}Kue sus!"
 
 @ASU_MW2_A:140 ASU 82e7f7c3
-"{V1886}I love stuffing my face{W5} with them, cream all around my mouth.{W10}{Eo}{Fm4}{Eo}{Fm2}"
+"{V1886}Aku suka melahapnya{W5} sampai krimnya belepotan di sekitar mulut.{W10}{Eo}{Fm4}{Eo}{Fm2}"
 
 @ASU_MW2_A:141 PLY 04057174
-"How often do you eat sweets in a week?"
+"Dalam seminggu, seberapa sering kamu makan camilan manis?"
 
 @ASU_MW2_A:142 ASU d05ba919
-"{V1887}Ehehe,{W40}{Eo} every other{W5} day, maybe."
+"{V1887}Ehehe,{W40}{Eo} mungkin selang{W5} sehari."
 
 @ASU_MW2_A:143 PLY 222edb87
-"That's quite a lot."
+"Lumayan sering."
 
 @ASU_MW2_A:144 ASU 26989fd7
-"{V1888}My mom likes them too,{W3}{Eo} so the fridge{W3} often has waffles and pudding.{W10}{B80}{S}{Ec}{Fe9} So,{W20} before I know it..."
+"{V1888}Ibuku juga suka makanan manis,{W3}{Eo} jadi kulkas{W3} sering berisi wafel dan puding.{W10}{B80}{S}{Ec}{Fe9} Jadi,{W20} tahu-tahu..."
 
 @ASU_MW2_A:145 PLY 2749f5fe
-"Your favorite sweet is..."
+"Camilan manis favoritmu..."
 
 @ASU_MW2_A:146 ASU d8c51ea4
-"{V1889}Cream puffs!"
+"{V1889}Kue sus!"
 
 @ASU_MW2_A:147 PLY 65eaefb3
-"How many can you eat at once?"
+"Sekali makan, kamu bisa menghabiskan berapa?"
 
 @ASU_MW2_A:148 ASU e62327b2
-"{V1890}{Eo}{Fe7m4}...If I'm serious,{W20}{F2} eight."
+"{V1890}{Eo}{Fe7m4}...Kalau serius,{W20}{F2} delapan."
 
 @ASU_MW2_A:149 PLY cea4e229
-"Huh? That many? ...Don't you gain weight?"
+"Hah? Sebanyak itu? ...Kamu tidak jadi gemuk?"
 
 @ASU_MW2_A:150 ASU 38f84584
 "{V1891}{Ec}I work out, so I'm fine!{W35}{Eo}{Fm4} ...is what I'd like to say,{Fe9} but{W25}{Fm2} that'd be bad,{W10}{Ec}{Fm4} so I hold it to{W3} two{W3} or three."

@@ -1,125 +1,125 @@
-# ASU_MKI -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_MKI -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @ASU_MKI:49 ASU 898bd6b0
-"{V1355}Sorry,{W5}{W5}{W52} that topic{W33} is too hard for me.{Ec}"
+"{V1355}Maaf,{W5}{W5}{W52} topik itu{W33} terlalu sulit buatku.{Ec}"
 
 @ASU_MKI:52 ASU fce696f7
-"{V1356}Ahaha...{W10}{W5}{W50} I have no idea what we're even talking about...{F2}{Ec}"
+"{V1356}Ahaha...{W10}{W5}{W50} Aku bahkan tidak tahu kita sedang membicarakan apa...{F2}{Ec}"
 
 @ASU_MKI:53 ASU 0cbf0ae9
-"{V1357}Hmm...{W12}{W64} That{W1} sort{W2} of{W1} topic{W4} might{W6} be hard for me..."
+"{V1357}Hmm...{W12}{W64} Topik{W1} seperti{W2} itu{W1} mungkin{W4} terlalu{W6} sulit buatku..."
 
 @ASU_MKI:55 ASU 2048bdcd
-"{V1358}Sorry...{Sd}{W65} that topic,{W50} isn't it kind of boring?"
+"{V1358}Maaf...{Sd}{W65} topik itu,{W50} agak membosankan, ya?"
 
 @ASU_MKI:56 ASU f3411c0d
-"{V1359}Hey,{W10} instead of that,{W30} let's talk about something more fun!"
+"{V1359}Hei,{W10} daripada itu,{W30} ayo bicarakan hal yang lebih seru!"
 
 @ASU_MKI:58 ASU 4ac833b9
-"{V1360}H-huh?!{F8} Geez! Stop talking about that stuff."
+"{V1360}H-hah?!{F8} Aduh! Jangan bahas hal seperti itu."
 
 @ASU_MKI:59 ASU 7236ba51
-"{V1350}Hmm...{W5}{W70} I thought it sounded like a fun topic, though."
+"{V1350}Hmm...{W5}{W70} Padahal menurutku topiknya seru."
 
 @ASU_MKI:61 ASU 17b00a27
-"{V1351}Oh,{W10} I see...{W60} Sounds like a good topic, but{W60} {F9}{Sp}I'm just not in the mood right now..."
+"{V1351}Oh,{W10} begitu...{W60} Topiknya terdengar bagus, tapi{W60} {F9}{Sp}aku sedang tidak ingin membahasnya..."
 
 @ASU_MKI:62 ASU 1f4205cf
-"{V1352}I do think it's a good topic,{W45} but {F3}{Ec}{Sp}not right now..."
+"{V1352}Menurutku topiknya bagus,{W45} tapi {F3}{Ec}{Sp}jangan sekarang..."
 
 @ASU_MKI:63 ASU edae5959
-"{V1353}Hmm...{W10}{W62} I thought it sounded like fun, though."
+"{V1353}Hmm...{W10}{W62} Padahal kedengarannya seru."
 
 @ASU_MKI:69 ASU 45f77cfe
-"{V1354}What?!{W40} {Fe9m6}{Sp}N-{W40}now? You can't bring that up now..."
+"{V1354}Apa?!{W40} {Fe9m6}{Sp}S-{W40}sekarang? Jangan bahas itu sekarang..."
 
 @ASU_MKI:73 ASU 8eaa93a8
-"{V1373}Huh?!{W5} {F9}S-{W30}suddenly saying a thing like that..."
+"{V1373}Hah?!{W5} {F9}T-{W30}tiba-tiba membicarakan hal seperti itu..."
 
 @ASU_MKI:74 PLY 6c1b2754
-"S-sorry."
+"M-maaf."
 
 @ASU_MKI:79 ASU 0d80b9d5
 "......"
 
 @ASU_MKI:80 ASU ca00502d
-"{V1645}W-{W20}what's wrong?{W50} {F5}{B60}...Oh,{W35} don't tell me{W10} I've got sleep in my eyes?!{W20}{S}{Ec}{Fe9m3} I did doze off a bit earlier..."
+"{V1645}K-{W20}kenapa?{W50} {F5}{B60}...Oh,{W35} jangan-jangan{W10} ada belek di mataku?!{W20}{S}{Ec}{Fe9m3} Tadi aku memang sempat tertidur..."
 
 @ASU_MKI:81 PLY 1c80789b
-"N-no, that's not it..."
+"B-bukan begitu..."
 
 @ASU_MKI:82 ASU 8371ef4d
-"{V1646}{B0}{Sd}{Eo}{F4}Really?{W40} {Fe9m3}Then{W10} what is it?"
+"{V1646}{B0}{Sd}{Eo}{F4}Benarkah?{W40} {Fe9m3}Lalu{W10} ada apa?"
 
 @ASU_MKI:83 PLY b13e6efc
-"N-no, it's nothing."
+"B-bukan, tidak apa-apa."
 
 @ASU_MKI:85 ASU c49fdd41
-"{V1647}Hmm...{W5}{W35} How strange..."
+"{V1647}Hmm...{W5}{W35} Aneh sekali..."
 
 @ASU_MKI:86 PLY a5ece806
 "Sakino."
 
 @ASU_MKI:87 ASU e5d71d61
-"{V1648}What?"
+"{V1648}Apa?"
 
 @ASU_MKI:92 ASU 2bce8e7a
-"{V1649}W-{W40}why are you laughing?{W60} {Fe4m3}...Oh,{W15} do I have something on my face?{Fe9m3}"
+"{V1649}K-{W40}kenapa kamu tertawa?{W60} {Fe4m3}...Oh,{W15} ada sesuatu di wajahku?{Fe9m3}"
 
 @ASU_MKI:93 PLY ed921692
-"N-no, that's not it..."
+"B-bukan begitu..."
 
 @ASU_MKI:94 ASU 1a971509
-"{V1650}{F4}Then why?"
+"{V1650}{F4}Kalau begitu kenapa?"
 
 @ASU_MKI:95 PLY 6e1f8bf0
-"No, it's okay... It's nothing..."
+"Tidak, tidak apa-apa... Bukan apa-apa..."
 
 @ASU_MKI:96 ASU ebfb9d95
-"{V1651}...Really?"
+"{V1651}...Benarkah?"
 
 @ASU_MKI:98 ASU d89b6667
-"{V1652}What?"
+"{V1652}Apa?"
 
 @ASU_MKI:100 ASU f08968d2
 "{V1653}......"
 
 @ASU_MKI:101 ASU 2801deef
-"{Nm}, {V1654}if you need the bathroom,{W20}{B20}{Sp} I think you shouldn't hold it in."
+"{Nm}, {V1654}kalau kamu mau ke kamar kecil,{W20}{B20}{Sp} sebaiknya jangan ditahan."
 
 @ASU_MKI:102 PLY 599cdb77
-(W-why would she think that...?)
+(K-kenapa dia berpikir begitu...?)
 
 @ASU_MKI:108 ASU 75eb4f7e
 "{V1655}Hm?"
 
 @ASU_MKI:109 ASU 99137a09
-"{Nm}, {V1656}why are you holding my hand?"
+"{Nm}, {V1656}kenapa kamu memegang tanganku?"
 
 @ASU_MKI:110 PLY 6014b260
-"Ah... no, no reason, really..."
+"Ah... bukan, tidak ada alasan khusus..."
 
 @ASU_MKI:112 ASU 93e91260
-"{V1657}I see..."
+"{V1657}Begitu..."
 
 @ASU_MKI:113 ASU cc67229c
-"{V1658}...Hey,{W15} could you let go?{W35} It's hard to{W5} talk like this."
+"{V1658}...Hei,{W15} bisa lepaskan tanganku?{W35} Susah bicara{W5} begini."
 
 @ASU_MKI:114 PLY 9ee89583
-"Y-yeah, you're right, hahaha..."
+"I-iya juga, hahaha..."
 
 @ASU_MKI:115 ASU a0ae417a
-"{V1361}Sorry...{W5}{W45} Talking{W1} to me,{W10} {F9}it's kind of boring, isn't it?"
+"{V1361}Maaf...{W5}{W45} Bicara{W1} denganku,{W10} {F9}agak membosankan, ya?"
 
 @ASU_MKI:117 PLY c95d71b5
-(The conversation isn't taking off... I need a topic that suits Sakino better...)
+(Obrolan ini tidak berkembang... Aku harus mencari topik yang lebih cocok untuk Sakino...)
 
 @ASU_MKI:118 ASU 76854210
-"{V1362}Hmm...{W5}{W10}{W60} The conversation's kind of flat, huh?"
+"{V1362}Hmm...{W5}{W10}{W60} Obrolan kita agak datar, ya?"
 
 @ASU_MKI:119 PLY fec6c656
-"Y-you think?"
+"M-masa?"
 
 @ASU_MKI:120 PLY 1436da25
-(It really isn't taking off... I need a topic that suits Sakino better...)
+(Obrolan ini benar-benar tidak berkembang... Aku harus mencari topik yang lebih cocok untuk Sakino...)

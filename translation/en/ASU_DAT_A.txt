@@ -1,50 +1,50 @@
-# ASU_DAT_A -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_DAT_A -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @ASU_DAT_A:16 SYS 101eca04
-...And so, with our entry safely completed, the beach volleyball tournament began.
+...Maka, setelah berhasil mendaftar, turnamen voli pantai pun dimulai.
 
 @ASU_DAT_A:24 SYS 10076335
-Ten pairs had entered.
+Ada sepuluh pasangan yang ikut.
 
 @ASU_DAT_A:25 SYS 857283a7
-Thanks to Sakino's great play, we advanced steadily.
+Berkat permainan apik Sakino, kami terus melaju.
 
 @ASU_DAT_A:26 SYS 3e436758
-...And then, finally, the semifinals!
+...Dan akhirnya, semifinal!
 
 @ASU_DAT_A:28 ASU e87c647b
-"{V0846}Nice receive!"
+"{V0846}Terimaannya bagus!"
 
 @ASU_DAT_A:29 PLY bc144b3d
-"Coming your way!"
+"Bola ke arahmu!"
 
 @ASU_DAT_A:30 ASU bd4204f5
-"{V0847}Leave it to me!"
+"{V0847}Serahkan padaku!"
 
 @ASU_DAT_A:52 ASU e555a69b
-"{V0848}Take that!"
+"{V0848}Rasakan ini!"
 
 @ASU_DAT_A:54 ASU 70502b68
-"{V0849}Yaaaah!"
+"{V0849}Hiaaaah!"
 
 @ASU_DAT_A:55 ASU 93b47a87
-"{V0850}Okinawa{W8}aaa!"
+"{V0850}Okinaw{W8}aaa!"
 
 @ASU_DAT_A:57 PLY ab0aa6e4
-"Nice spike!"
+"Smash-nya bagus!"
 
 @ASU_DAT_A:61 SYS 8bd16851
-We advanced to the finals.
+Kami berhasil masuk final.
 
 @ASU_DAT_A:62 SYS 3b580365
-...But we were no match for our opponents in the final, and lost easily...
+...Tapi kami bukan tandingan lawan di final dan kalah telak...
 
 @ASU_DAT_A:63 SYS 87e4071e
-Ah... goodbye, Okinawa trip...
+Ah... selamat tinggal, perjalanan ke Okinawa...
 
 @ASU_DAT_A:66 PLY 2990d23c
-(Right at nine o'clock. Now, where's Sakino...)
+(Pas jam sembilan. Sekarang, Sakino di mana, ya...)
 
 @ASU_DAT_A:75 ASU bd371cb8
 "{V0824}Oh, {Nm}."
@@ -53,295 +53,295 @@ Ah... goodbye, Okinawa trip...
 "Sakino."
 
 @ASU_DAT_A:78 ASU 8c589958
-"{V0825}Sorry!{W3} Did you wait long?"
+"{V0825}Maaf!{W3} Kamu sudah lama menunggu?"
 
 @ASU_DAT_A:79 PLY 658248e3
-"No, I just got here."
+"Belum, aku baru saja sampai."
 
 @ASU_DAT_A:81 ASU 71fc731f
-"{V0826}Oh good,{W20} that's a relief."
+"{V0826}Syukurlah,{W20} lega rasanya."
 
 @ASU_DAT_A:82 PLY 1de2ab51
-(Sakino in her own clothes... Pants, huh. Well, that fits her personality.)
+(Sakino pakai baju biasa... Celana, ya. Cocok dengan kepribadiannya.)
 
 @ASU_DAT_A:84 ASU 42e1941a
-"{V0827}Let's do our best today."
+"{V0827}Ayo berjuang hari ini."
 
 @ASU_DAT_A:85 PLY 739a8119
-"Of course! We're absolutely winning this!"
+"Tentu! Kita pasti menang!"
 
 @ASU_DAT_A:86 ASU c97b25ca
 "{V0828}Hehe,{W20} Okinawa,{W15} Okinawa."
 
 @ASU_DAT_A:87 PLY b3376227
-"Shall we go, then?"
+"Kalau begitu, ayo berangkat."
 
 @ASU_DAT_A:88 ASU d0bbdc67
-"{V0829}Yeah! Let's go!"
+"{V0829}Iya! Ayo!"
 
 @ASU_DAT_A:92 ASU c1a58239
-"{V0830}We're here,{W3} we're here!{W60} {F3}{Ec}Wow,{W30} the smell{W10} of the sea!"
+"{V0830}Sampai juga,{W3} sampai juga!{W60} {F3}{Ec}Wah,{W30} bau{W10} laut!"
 
 @ASU_DAT_A:93 ASU 636b38d5
-"{V0831}Good thing the weather's nice.{W35} {Ec}It's{W5} the perfect{W5} day for beach volleyball!"
+"{V0831}Untung cuacanya cerah.{W35} {Ec}Hari{W5} yang pas{W5} untuk voli pantai!"
 
 @ASU_DAT_A:94 ASU 5cb8d30d
-"{V0832}Let's see...{W13}{W45} where do we{W3} change..."
+"{V0832}Coba kulihat...{W13}{W45} ruang ganti{W3} di mana, ya..."
 
 @ASU_DAT_A:95 PLY 7c03edf1
-"It was over there."
+"Di sana."
 
 @ASU_DAT_A:96 PLY 06a44adf
-"Then, shall we change and meet on the sand?"
+"Kalau begitu, kita ganti baju lalu bertemu di pasir?"
 
 @ASU_DAT_A:97 ASU 57329c3a
-"{V0833}Yeah!"
+"{V0833}Iya!"
 
 @ASU_DAT_A:98 PLY b3e5483d
-(Sakino's... not here yet. Girls take a while to change...)
+(Sakino... belum datang juga. Perempuan memang lama kalau ganti baju...)
 
 @ASU_DAT_A:99 ASU a3160eb5
-"{Nm}, {V0834}sorry to keep you waiting!"
+"{Nm}, {V0834}maaf sudah membuatmu menunggu!"
 
 @ASU_DAT_A:101 PLY 634f9920
 "Ah..."
 
 @ASU_DAT_A:102 ASU 9f23dee2
-"{V0835}Hm?{W35} What's wrong?"
+"{V0835}Hm?{W35} Ada apa?"
 
 @ASU_DAT_A:103.1 - ccfd0ed1
-{Ti0}- That's a sporty swimsuit／- That swimsuit looks great on you／- Sakino, you've got a great figure
+{Ti0}- Baju renang sporty ya／- Baju renang itu cocok sekali buatmu／- Sakino, tubuhmu bagus sekali
 
 @ASU_DAT_A:104 PLY 374ac3dd
-"That's a sporty swimsuit."
+"Baju renang sporty ya."
 
 @ASU_DAT_A:106 ASU 83e151e1
-"{V0836}Yeah!{W20} I'll be jumping around a lot, after all."
+"{V0836}Iya!{W20} Soalnya nanti aku bakal banyak melompat."
 
 @ASU_DAT_A:107 PLY d905bbbf
-"I see."
+"Oh, begitu."
 
 @ASU_DAT_A:108 PLY 86ff5b8d
-"That swimsuit looks great on you."
+"Baju renang itu cocok sekali buatmu."
 
 @ASU_DAT_A:111 ASU 48f9ea3b
-"{V0837}Hehe,{W30} thanks."
+"{V0837}Hehe,{W30} makasih."
 
 @ASU_DAT_A:112 ASU f5613d90
-"{V0838}I'll be jumping around a lot,{W20} so I picked a sporty one."
+"{V0838}Aku bakal banyak melompat,{W20} jadi kupilih yang sporty."
 
 @ASU_DAT_A:113 PLY 6dc409ce
-"You're all fired up, huh."
+"Semangat sekali, ya."
 
 @ASU_DAT_A:114 ASU 2ed0ede9
-"{V0839}Of course!"
+"{V0839}Tentu saja!"
 
 @ASU_DAT_A:115 PLY 0951750b
-"Sakino, you've got a great figure."
+"Sakino, tubuhmu bagus sekali."
 
 @ASU_DAT_A:116 ASU 3994e878
 "{V0840}Eh?!"
 
 @ASU_DAT_A:117 ASU c94434d8
-"{V0841}T-{W40}that's not true...{W30} Not someone like me..."
+"{V0841}I-{W40}itu tidak benar...{W30} Aku tidak seperti itu..."
 
 @ASU_DAT_A:118 PLY 26a8276d
-"...No, I think it's really great. ...Yeah."
+"...Tidak, menurutku memang bagus. ...Iya."
 
 @ASU_DAT_A:119 ASU 01df39f7
-"{V0842}R-{W33}really?{W45} {F9}Thanks..."
+"{V0842}B-{W33}benarkah?{W45} {F9}Makasih..."
 
 @ASU_DAT_A:120 PLY 3b980227
-"By the way, have you already registered for the beach volleyball?"
+"Ngomong-ngomong, kamu sudah mendaftar turnamen voli pantai?"
 
 @ASU_DAT_A:121 ASU 42c645c5
-"{V0843}Not yet,{W10} we'll do it now."
+"{V0843}Belum,{W10} kita daftar sekarang."
 
 @ASU_DAT_A:122 ASU 9e1e5904
-"{V0844}I hope we{W5} can win{W3} it all."
+"{V0844}Semoga kita{W5} bisa jadi{W3} juara."
 
 @ASU_DAT_A:123 PLY 656e611c
-"No, we're going to win for sure and go to Okinawa!"
+"Tidak, kita pasti menang dan berangkat ke Okinawa!"
 
 @ASU_DAT_A:124 ASU 0a4f8560
-"{V0845}Yeah!{W20} {Ec}Let's do our best!"
+"{V0845}Iya!{W20} {Ec}Ayo berjuang!"
 
 @ASU_DAT_A:126 ASU 8c0fd7fd
-"{V0851}Aww,{W5} man,{W20} what a shame.{W80} Our opponents{W10} were too tough.{W80} {Ec}Just that one pair{W35} seemed to be on a different{W5} level."
+"{V0851}Yah,{W5} sayang{W20} sekali.{W80} Lawan kita{W10} terlalu tangguh.{W80} {Ec}Cuma pasangan itu{W35} yang levelnya{W5} berbeda."
 
 @ASU_DAT_A:127 PLY 11d5569b
-"You weren't outplayed at all, Sakino. I'm the one who held us back..."
+"Kamu sama sekali tidak kalah, Sakino. Aku yang menghambat kita..."
 
 @ASU_DAT_A:128 ASU fb885178
-"{V0852}No,{W10} that's not true."
+"{V0852}Tidak,{W10} bukan begitu."
 
 @ASU_DAT_A:130 ASU 0cae208c
-"{V0853}Because you and I{W80} were more{W20} in sync than they were."
+"{V0853}Kita berdua{W80} lebih kompak{W20} daripada mereka."
 
 @ASU_DAT_A:131 PLY 98d86410
 "Sakino..."
 
 @ASU_DAT_A:132 PLY 37487707
-"Yeah, you're right. We were in sync."
+"Iya, kamu benar. Kita kompak."
 
 @ASU_DAT_A:133 ASU 78ce9d73
 "{V0854}Hehe."
 
 @ASU_DAT_A:134 ASU 0d11f638
-"{V0855}We lost,{W20} but it was fun."
+"{V0855}Kita kalah,{W20} tapi seru."
 
 @ASU_DAT_A:135 PLY 851b6dc4
-"It was."
+"Benar."
 
 @ASU_DAT_A:136 PLY 125ff97d
-"...Shall we head home?"
+"...Kita pulang?"
 
 @ASU_DAT_A:137 ASU 89e53489
-"{V0856}Yeah."
+"{V0856}Iya."
 
 @ASU_DAT_A:139 ASU 887ae42c
-"{Nm}, {V0857}thank you so much for today.{W20} I had so much{W3} fun."
+"{Nm}, {V0857}makasih banyak untuk hari ini.{W20} Aku senang{W3} sekali."
 
 @ASU_DAT_A:140 PLY a6edfb5d
-"Me too."
+"Aku juga."
 
 @ASU_DAT_A:141 PLY 59a3d269
-"...Sakino, if you want, how about we go to the riverbank? It'd feel odd to just say goodbye like this..."
+"...Sakino, kalau kamu mau, bagaimana kalau kita ke tepi sungai? Rasanya aneh kalau langsung berpisah begitu saja..."
 
 @ASU_DAT_A:142 ASU 337104fc
 "{V0858}Ah..."
 
 @ASU_DAT_A:143 ASU 699c3797
-"{V0859}Yeah.{W60} Me too,{W70} {F7}{Ec}{B60}I wanted to be with you a little{W40} longer, {Nm}."
+"{V0859}Iya.{W60} Aku juga,{W70} {F7}{Ec}{B60}ingin lebih lama{W40} bersamamu, {Nm}."
 
 @ASU_DAT_A:144 PLY 057b5c4b
-"The wind feels nice in the evening."
+"Angin sore ini terasa enak."
 
 @ASU_DAT_A:145 ASU 00f50695
-"{V0860}Yeah...{W55} Well,{W15} summer's almost over, huh."
+"{V0860}Iya...{W55} Yah,{W15} musim panas hampir berakhir, ya."
 
 @ASU_DAT_A:146 PLY a9bebc32
-"Yeah..."
+"Iya..."
 
 @ASU_DAT_A:147 ASU 3f55a87e
-"{V0861}This summer,{W55} I practiced here{W5} so{W3} much."
+"{V0861}Musim panas ini,{W55} aku banyak sekali latihan{W5} di{W3} sini."
 
 @ASU_DAT_A:148 ASU 20b4b5e5
-"{V0862}Thanks for keeping me company, {Nm}."
+"{V0862}Makasih sudah menemaniku, {Nm}."
 
 @ASU_DAT_A:149 PLY e7c3e7ec
-"You're welcome."
+"Sama-sama."
 
 @ASU_DAT_A:150 ASU e9aa5c92
-"{V0863}Hey, {Nm}...{W45} I{W60} {Ec}told you about my dream{W10} for the future...{W50} didn't I?"
+"{V0863}Hei, {Nm}...{W45} Aku{W60} {Ec}pernah cerita soal impianku{W10} di masa depan...{W50} kan?"
 
 @ASU_DAT_A:151 PLY 56b0fab5
-"You mean becoming a pro soccer player?"
+"Maksudmu jadi pemain sepak bola profesional?"
 
 @ASU_DAT_A:152 ASU f59c083c
-"{V0864}Right."
+"{V0864}Betul."
 
 @ASU_DAT_A:153 PLY 17608dcd
-"Yeah, I remember. If it's you, Sakino, I'm sure you'll make it."
+"Iya, aku ingat. Kalau kamu, Sakino, aku yakin kamu bisa."
 
 @ASU_DAT_A:154 ASU c744481b
-"{V0865}Thanks."
+"{V0865}Makasih."
 
 @ASU_DAT_A:155 ASU ca230a53
-"{V0866}Listen...{W60} actually,{W45} {F9}there's{W10} more to that story."
+"{V0866}Dengar...{W60} sebenarnya,{W45} {F9}masih ada{W10} kelanjutannya."
 
 @ASU_DAT_A:156 PLY d1a871fd
-"More?"
+"Kelanjutannya?"
 
 @ASU_DAT_A:157 ASU 15214ad0
-"{V0867}Yeah...{W60} It's such a huge dream,{W40} {Ec}I'm too embarrassed{W20} to tell anyone, but..."
+"{V0867}Iya...{W60} Impian ini besar sekali,{W40} {Ec}aku malu{W20} menceritakannya ke siapa pun, tapi..."
 
 @ASU_DAT_A:158 ASU ae16dba0
-"{V0868}{Nm},{W40} I'd like you to hear it."
+"{V0868}{Nm},{W40} aku ingin kamu mendengarnya."
 
 @ASU_DAT_A:159 ASU 55e81e0e
-"{V0869}Will you listen?"
+"{V0869}Maukah kamu mendengarkan?"
 
 @ASU_DAT_A:160 PLY b81065be
-"Of course."
+"Tentu."
 
 @ASU_DAT_A:161 ASU fdad81d9
-"{V0870}I,{W70} said I want to be a pro player,{W55} but the league I'm aiming for{W40} isn't in Japan."
+"{V0870}Aku{W70} memang bilang ingin jadi pemain profesional,{W55} tapi liga yang kuincar{W40} bukan di Jepang."
 
 @ASU_DAT_A:162 PLY 122df4f6
-"Huh?"
+"Hah?"
 
 @ASU_DAT_A:164 ASU 37b3af76
-"{V0872}Someday...{W60} someday...{W50} it may be a dream that can't come true,{W65} {Eo}{F8}{m6}but I want to stand on the pitch in Italy's league."
+"{V0872}Suatu hari...{W60} entah kapan...{W50} mungkin ini mimpi yang mustahil terwujud,{W65} {Eo}{F8}{m6}tapi aku ingin bermain di liga Italia."
 
 @ASU_DAT_A:165 PLY e65ccc9b
-"Eeh?! Italy's league?! Even I know that one. It's the best league in the world, isn't it?"
+"Hah?! Liga Italia?! Bahkan aku tahu liga itu. Itu liga terbaik di dunia, kan?"
 
 @ASU_DAT_A:166 ASU 2fcc9232
-"{V0873}Yeah.{W40} I want to stand on that pitch."
+"{V0873}Iya.{W40} Aku ingin bermain di sana."
 
 @ASU_DAT_A:167 PLY 8001be83
-"Even though you're a girl?"
+"Meski kamu perempuan?"
 
 @ASU_DAT_A:168 ASU cffb83f6
-"{V0874}Yeah,{W65} even though I'm a girl."
+"{V0874}Iya,{W65} meski aku perempuan."
 
 @ASU_DAT_A:169 PLY 9a39d6ce
-"Sorry, I didn't mean it like that..."
+"Maaf, bukan maksudku begitu..."
 
 @ASU_DAT_A:170 ASU 2a2da4b6
-"{V0875}Hehe,{W30} you don't have to say it, I know."
+"{V0875}Hehe,{W30} tidak perlu bilang begitu, aku tahu."
 
 @ASU_DAT_A:171 ASU 8a354ea9
-"{V0876}...Do{W10} you think it's silly?"
+"{V0876}...Menurutmu{W10} itu konyol?"
 
 @ASU_DAT_A:172 PLY d2e9ccc4
-"...I don't. But..."
+"...Tidak. Tapi..."
 
 @ASU_DAT_A:173 ASU 8a533279
-"{V0877}But?"
+"{V0877}Tapi?"
 
 @ASU_DAT_A:174 PLY 5acf7b51
-"You'll have to work even harder than you do now."
+"Kamu harus berusaha lebih keras lagi."
 
 @ASU_DAT_A:175 ASU eb82b13b
-"{V0878}Yeah!{W30} I'll do my best!"
+"{V0878}Iya!{W30} Aku akan berusaha!"
 
 @ASU_DAT_A:176 ASU f8303b0b
-"{V0879}...Me,{W55} from now on, too...{W65} will you keep watching over me?"
+"{V0879}...Mulai{W55} sekarang juga...{W65} kamu akan terus mendukungku?"
 
 @ASU_DAT_A:177 PLY f57edbd8
-"Of course!"
+"Tentu!"
 
 @ASU_DAT_A:178 ASU f2bf1ea6
-"{V0880}No matter what?"
+"{V0880}Apa pun yang terjadi?"
 
 @ASU_DAT_A:179 PLY f16d57c0
-"Of course!!"
+"Tentu!!"
 
 @ASU_DAT_A:180 PLY 2069dbbf
-"Remember? I said I'm player Sakino's number one fan."
+"Ingat? Kataku, aku penggemar nomor satu pemain Sakino."
 
 @ASU_DAT_A:181 ASU 4fb971c5
 "{V0881}{Nm}..."
 
 @ASU_DAT_A:182 ASU c7a8f3ec
-"{V0882}I,{W120} if you're by my side, {Nm},{W30} {Ec}no matter how hard the pass,{W50} {Eo}or how much pressure the shot has..."
+"{V0882}Aku,{W120} kalau kamu ada di sisiku, {Nm},{W30} {Ec}sekeras apa pun umpannya,{W50} {Eo}atau sekuat apa pun tendangannya..."
 
 @ASU_DAT_A:183 ASU 520d1218
-"{V0883}I feel like I could nail it."
+"{V0883}Rasanya aku bisa melakukannya dengan sempurna."
 
 @ASU_DAT_A:184 ASU ea3bb05b
-"{V0884}For listening{W5} to my{W5} dream,{W50} {F2}{Ec}{B6}thanks..."
+"{V0884}Makasih sudah{W5} mendengarkan{W5} impianku,{W50} {F2}{Ec}{B6}ya..."
 
 @ASU_DAT_A:186 SYS de5a0d7e
-...And so, I spent the day with Sakino.
+...Dan hari itu kuhabiskan bersama Sakino.
 
 @ASU_DAT_A:187 PLY ba518efe
-(Italy's league... What a tremendously big dream.)
+(Liga Italia... Impian yang besar sekali.)
 
 @ASU_DAT_A:188 PLY 370754ce
-(What can I do for Sakino...? What is it...?)
+(Apa yang bisa kulakukan untuk Sakino...? Apa, ya...?)
 
 @ASU_DAT_A:190 SYS 712172d7
-"!?" ...Just one isn't enough, dammit!
+"!?" ...Satu saja tidak cukup, sial!

@@ -1,305 +1,305 @@
-# ASU_MW1_A -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_MW1_A -- Indonesian (in progress: entries 1-100 of 750).
 # Format: docs/translation-format.md
 
 @ASU_MW1_A:43 PLY 6706f16b
-"It's still hot even though it's September."
+"Padahal sudah bulan September, cuacanya masih panas."
 
 @ASU_MW1_A:45 ASU 6de81bb5
-"{V1387}Yeah, it is.{W25} {Ec}But it feels nice, right?"
+"{V1387}Iya, benar.{W25} {Ec}Tapi rasanya enak, kan?"
 
 @ASU_MW1_A:46 PLY 02c92521
-"Where do you go most often at school, Sakino?"
+"Di sekolah, kamu paling sering pergi ke mana, Sakino?"
 
 @ASU_MW1_A:47 ASU 7d6d1a8b
-"{V1388}During{W3} breaks{W3} and{W5} lunch{W3} break,{W35} {F3}I'm{W3} usually{W3} out{W3} in the Schoolyard practicing soccer."
+"{V1388}Saat{W3} jam istirahat{W3} dan{W5} istirahat makan{W3} siang,{W35} {F3}aku{W3} biasanya{W3} di{W3} lapangan sekolah berlatih sepak bola."
 
 @ASU_MW1_A:48 PLY 0cc70462
-"Are you over the summer vacation blues yet?"
+"Kamu sudah tidak sedih karena liburan musim panas berakhir?"
 
 @ASU_MW1_A:49 ASU 792ed254
-"{V1389}I{W2} came{W5} to{W2} club activities every day,{W20} from the morning,{W25} so summer vacation{W5} was just like usual."
+"{V1389}Aku{W2} datang{W5} ke{W2} kegiatan klub setiap hari,{W20} sejak pagi,{W25} jadi liburan musim panas{W5} terasa seperti biasanya."
 
 @ASU_MW1_A:51 ASU 88b5dda6
-"{V1390}{Fe7m4}I got to play soccer{W5} all day,{W15} {Ec}{F2}and it was so much fun!"
+"{V1390}{Fe7m4}Aku bisa bermain sepak bola{W5} sepanjang hari,{W15} {Ec}{F2}dan itu menyenangkan sekali!"
 
 @ASU_MW1_A:52 PLY add05375
-"Do you eat a bento for lunch? Or the Cafeteria?"
+"Kamu makan bekal untuk makan siang? Atau makan di kantin?"
 
 @ASU_MW1_A:53 ASU 5f9c6f98
-"{V1391}Both.{W35} {Ec}About half{W5} and half?"
+"{V1391}Dua-duanya.{W35} {Ec}Kurang lebih separuh{W5}-separuh?"
 
 @ASU_MW1_A:54 ASU 06cf2a30
-"{V1392}{F7}{Eo}...Sometimes{W10} I eat both, too."
+"{V1392}{F7}{Eo}...Kadang-kadang{W10} aku makan keduanya juga."
 
 @ASU_MW1_A:55 PLY cb1f2d21
-"That much?!"
+"Sebanyak itu?!"
 
 @ASU_MW1_A:57 ASU 2e05198c
-"{V1393}{B60}Well,{W40} I get hungry!"
+"{V1393}{B60}Yah,{W40} aku memang cepat lapar!"
 
 @ASU_MW1_A:58 PLY a2e04798
-"What's your favorite class, Sakino?"
+"Pelajaran favoritmu apa, Sakino?"
 
 @ASU_MW1_A:59 ASU 34008b07
-"{V1394}PE!"
+"{V1394}Olahraga!"
 
 @ASU_MW1_A:60 PLY 5cc24c9e
-"I knew it..."
+"Sudah kuduga..."
 
 @ASU_MW1_A:62 ASU d21126c5
 "{V1395}Ehehe."
 
 @ASU_MW1_A:63 PLY 60500cfb
-"Do you care about trends, Sakino?"
+"Sakino, kamu mengikuti tren?"
 
 @ASU_MW1_A:64 ASU 84d5e19e
-"{V1396}{F7}Not{W5} really{W15}... {W55}{F9}I don't{W5} care about clothes{W10} either."
+"{V1396}{F7}Tidak{W5} juga{W15}... {W55}{F9}Aku juga tidak{W5} terlalu peduli soal pakaian{W10}."
 
 @ASU_MW1_A:65 PLY 6c6b1e77
-"R-right..."
+"B-begitu..."
 
 @ASU_MW1_A:66 PLY 0a2720bd
-"You're always so full of energy, Sakino."
+"Kamu selalu penuh energi, Sakino."
 
 @ASU_MW1_A:68 ASU 08b641b5
-"{V1397}{S}Ahaha,{W30} {F9}{Eo}I get told that a lot."
+"{V1397}{S}Ahaha,{W30} {F9}{Eo}aku sering dibilang begitu."
 
 @ASU_MW1_A:69 ASU 6234612f
-"{V1398}{F4}Maybe it's because I exercise a lot,{W20} {F3}eat a lot,{W30} {Ec}{Fe9m2}and sleep a lot?"
+"{V1398}{F4}Mungkin karena aku banyak berolahraga,{W20} {F3}banyak makan,{W30} {Ec}{Fe9m2}dan banyak tidur?"
 
 @ASU_MW1_A:70 PLY 1514b532
-"Is your seat near the front or the back, Sakino?"
+"Tempat dudukmu di depan atau belakang, Sakino?"
 
 @ASU_MW1_A:72 ASU cc0b274d
-"{V1399}{W5}In the back,{W5} by the window."
+"{V1399}{W5}Di belakang,{W5} dekat jendela."
 
 @ASU_MW1_A:73 PLY 129598a2
-"Oh, nice."
+"Oh, enak sekali."
 
 @ASU_MW1_A:74 ASU 517cd71f
-"{V1400}{Ec}{Fe9m3}Yeah.{W20} {P3}{Eo}If I let my guard down,{W10} I end up napping{S}{Ec}."
+"{V1400}{Ec}{Fe9m3}Iya.{W20} {P3}{Eo}Kalau lengah sedikit,{W10} aku malah tertidur{S}{Ec}."
 
 @ASU_MW1_A:75 PLY 04733997
 "Hahaha."
 
 @ASU_MW1_A:76 PLY 16f53be5
-"Oh right, thanks to running with you, Sakino, I wasn't late."
+"Oh iya, berkat lari bersamamu, Sakino, aku jadi tidak terlambat."
 
 @ASU_MW1_A:77 ASU fffae176
-"{V1401}{F2}Ahaha,{W15} {Ec}that's good."
+"{V1401}{F2}Ahaha,{W15} {Ec}syukurlah."
 
 @ASU_MW1_A:78 ASU 94bb8637
-"{V1402}I made it{W5} in time{W5} too.{F2} {Ec}Lucky!"
+"{V1402}Aku juga{W5} berhasil tepat waktu{W5}.{F2} {Ec}Untung!"
 
 @ASU_MW1_A:79 PLY 22783539
-"What were you doing alone in the Library?"
+"Kamu sedang apa sendirian di perpustakaan?"
 
 @ASU_MW1_A:80 ASU 6c8cb7b1
-"{V1403}{Ec}Noth{W5}ing.{W55} {P5}{Eo}{F3}It's cool{W5} and quiet in here,{W15} so{W30} I was just relaxing.{F3}"
+"{V1403}{Ec}Tidak{W5} ada apa-apa.{W55} {P5}{Eo}{F3}Di sini sejuk{W5} dan tenang,{W15} jadi{W30} aku cuma bersantai.{F3}"
 
 @ASU_MW1_A:81 PLY 9d6abc0b
-"Hahaha, I see."
+"Hahaha, begitu, ya."
 
 @ASU_MW1_A:82 ASU c64aee18
 "{V1404}{F2}{Ec}Ehehe."
 
 @ASU_MW1_A:83 PLY 135edf21
-"Come to think of it, you were asleep here holding your textbook upside down."
+"Ngomong-ngomong, kamu pernah tertidur di sini sambil memegang buku pelajaran terbalik."
 
 @ASU_MW1_A:86 ASU 362eb19f
-"{V1405}What?!{W30} You saw that?"
+"{V1405}Apa?!{W30} Kamu melihatnya?"
 
 @ASU_MW1_A:87 PLY db1fe897
-"By chance."
+"Kebetulan saja."
 
 @ASU_MW1_A:88 ASU 4f060d9c
-"{V1406}A{W2}ha{W2}ha,{W30} {Eo}{Fe9m3}you could've woken me up."
+"{V1406}A{W2}ha{W2}ha,{W30} {Eo}{Fe9m3}harusnya kamu membangunkanku."
 
 @ASU_MW1_A:89 PLY 070433aa
-"You looked so comfortable that I left you alone."
+"Kamu kelihatan tidur nyenyak sekali, jadi kubiarkan saja."
 
 @ASU_MW1_A:90 ASU 2abf5f42
-"{V1407}I was{W2} sleeping{W2} that{W2} soundly?{W45} {Ec}{Fe9}How embarrassing!"
+"{V1407}Aku{W2} tidur{W2} senyenyak{W2} itu?{W45} {Ec}{Fe9}Malu sekali!"
 
 @ASU_MW1_A:91 PLY 861f952c
-"What were you doing alone in the Science Lab?"
+"Kamu sedang apa sendirian di laboratorium sains?"
 
 @ASU_MW1_A:92 ASU 91f84c1e
-"{V1408}Oh,{W30} next{W10} is chemistry class."
+"{V1408}Oh,{W30} sebentar lagi{W10} ada pelajaran kimia."
 
 @ASU_MW1_A:93 PLY e43f389d
-"I see."
+"Begitu."
 
 @ASU_MW1_A:94 ASU bf92f632
-"{V1409}{F4}Why are you here, {Nm}?"
+"{V1409}{F4}Kenapa kamu ada di sini, {Nm}?"
 
 @ASU_MW1_A:95 PLY 99c53365
-"Um... I was just passing by."
+"Hmm... aku cuma kebetulan lewat."
 
 @ASU_MW1_A:96 ASU 3006d631
-"{V1410}{F2}I see.{Ec}"
+"{V1410}{F2}Begitu.{Ec}"
 
 @ASU_MW1_A:97 PLY eeadc656
-"The Rooftop feels nice, doesn't it?"
+"Atap sekolah ini nyaman, ya?"
 
 @ASU_MW1_A:98 ASU 3273de22
-"{V1411}{Ec}Yeah,{W5} it does."
+"{V1411}{Ec}Iya,{W5} nyaman."
 
 @ASU_MW1_A:99 ASU 390d9497
-"{V1412}{Eo}Hey,{W30} why do you{W5} think that is?"
+"{V1412}{Eo}Hei,{W30} menurutmu kenapa{W5} bisa begitu?"
 
 @ASU_MW1_A:100 PLY 73269687
-"Huh? Why is it..."
+"Hah? Kenapa, ya..."
 
 @ASU_MW1_A:101 ASU e6efaf1c
-"{V1413}It's because,{W65} I{W5} think,{W45} we get closer to{W5} the sky.{Ec}"
+"{V1413}Karena,{W65} menurutku{W5},{W45} kita jadi lebih dekat dengan{W5} langit.{Ec}"
 
 @ASU_MW1_A:102 PLY b45dedd1
-"The sky?"
+"Langit?"
 
 @ASU_MW1_A:103 ASU 88a31f9a
-"{V1414}{Eo}{F3}Yep."
+"{V1414}{Eo}{F3}Betul."
 
 @ASU_MW1_A:104 ASU 0789fd3b
-"{V1415}If the Rooftop feels this good,{W35} flying in the sky{W35} must feel {Ec}amazing.{Eo}"
+"{V1415}Kalau atap sekolah saja terasa seenak ini,{W35} terbang di langit{W35} pasti terasa {Ec}menakjubkan.{Eo}"
 
 @ASU_MW1_A:105 PLY 96d4bf3b
-"It's rare for a school to have a Terrace, isn't it?"
+"Jarang ada sekolah yang punya teras, ya?"
 
 @ASU_MW1_A:106 ASU 8bac44f9
-"{V1416}Yeah,{W5} it is."
+"{V1416}Iya,{W5} benar."
 
 @ASU_MW1_A:107 ASU a3a3851b
-"{V1417}{Fm4}Everyone chats while drinking juice,{W10} {F2}and{W5} they look happy."
+"{V1417}{Fm4}Semua orang mengobrol sambil minum jus,{W10} {F2}dan{W5} kelihatannya bahagia."
 
 @ASU_MW1_A:108 PLY cc17d815
-"Do you come to the Fountain often?"
+"Kamu sering datang ke air mancur?"
 
 @ASU_MW1_A:109 ASU 25e7e935
-"{V1418}{F7}Hmm{W10}...{W90} not{W10} that often.{W50} {Fe9m3}It'd be bad if I dropped the ball in the water."
+"{V1418}{F7}Hmm{W10}...{W90} tidak{W10} terlalu sering.{W50} {Fe9m3}Nanti bolanya bisa jatuh ke air."
 
 @ASU_MW1_A:110 PLY 7f4c7eaf
-"Have you had lunch yet, Sakino?"
+"Kamu sudah makan siang, Sakino?"
 
 @ASU_MW1_A:111 ASU fcef3f74
-"{V1419}Yep."
+"{V1419}Sudah."
 
 @ASU_MW1_A:112 PLY d0e4154f
-"What did you eat?"
+"Kamu makan apa?"
 
 @ASU_MW1_A:114 ASU 950c18b1
-"{V1420}A large curry and{W15} ramen!"
+"{V1420}Kari porsi besar dan{W15} ramen!"
 
 @ASU_MW1_A:115 ASU d00d26a8
-"{V1421}A large spaghetti and{W15} a sandwich!"
+"{V1421}Spageti porsi besar dan{W15} roti lapis!"
 
 @ASU_MW1_A:116 ASU dd032891
-"{V1422}A jumbo hamburger steak and croquettes!"
+"{V1422}Steik hamburger jumbo dan kroket!"
 
 @ASU_MW1_A:117 ASU 6bb2fef4
-"{V1423}A large beef bowl and{W15} curry rice!"
+"{V1423}Gyudon porsi besar dan{W15} nasi kari!"
 
 @ASU_MW1_A:118 PLY 738e133c
-"That much?"
+"Sebanyak itu?"
 
 @ASU_MW1_A:119 ASU cc16cf1b
-"{V1424}T-{W35}today's special!{W30} {S}{F9}I just got really hungry."
+"{V1424}M-{W35}menu spesial hari ini!{W30} {S}{F9}Tiba-tiba aku lapar sekali."
 
 @ASU_MW1_A:120 PLY 12ead286
 "Hmm..."
 
 @ASU_MW1_A:121 ASU 83ba3b2f
-"{V1425}{Sd}{B80}{Fm4}I-{W50}it's true, okay!"
+"{V1425}{Sd}{B80}{Fm4}B-{W50}benar, kok!"
 
 @ASU_MW1_A:122 PLY d504c36d
-"What were you doing alone behind the school?"
+"Kamu sedang apa sendirian di belakang sekolah?"
 
 @ASU_MW1_A:123 ASU e49bd91b
-"{V1426}Jug{W3}gling.{W20} No one's around here,{W10} {Ec}so it's handy for practice."
+"{V1426}Sedang{W3} menimang bola.{W20} Di sini tidak ada orang,{W10} {Ec}jadi enak untuk berlatih."
 
 @ASU_MW1_A:124 ASU 1f4759f5
 "{V1427}{F2}Ehehe."
 
 @ASU_MW1_A:125 PLY 24ec883b
-"Speaking of school..."
+"Ngomong-ngomong soal sekolah..."
 
 @ASU_MW1_A:126 ASU 29d140ea
-"{V1428}{Fm4}Uh-huh..."
+"{V1428}{Fm4}He-eh..."
 
 @ASU_MW1_A:127 ASU 0a786a68
-"{V1429}Oh,{W5} really?{W40} {Fm3}I didn't know{W5} that."
+"{V1429}Oh,{W5} benarkah?{W40} {Fm3}Aku baru tahu{W5} soal itu."
 
 @ASU_MW1_A:128 PLY 29345444
-"Does the soccer club practice every day?"
+"Klub sepak bola berlatih setiap hari?"
 
 @ASU_MW1_A:129 ASU 440c3859
-"{V1430}Of course!"
+"{V1430}Tentu saja!"
 
 @ASU_MW1_A:130 PLY 0ed0b3f7
-"That's tough."
+"Berat juga, ya."
 
 @ASU_MW1_A:131 ASU 95acc851
-"{V1431}Nope,{W20} not at all.{W40} {Eo}I'd even like to practice during the day.{Ec}"
+"{V1431}Tidak sama sekali,{W20} kok.{W40} {Eo}Malah aku ingin berlatih siang hari.{Ec}"
 
 @ASU_MW1_A:132 PLY 59b464a8
 "Hahaha."
 
 @ASU_MW1_A:133 PLY 5f59dbd8
-"Did the soccer club practice the whole summer vacation?"
+"Klub sepak bola berlatih sepanjang liburan musim panas?"
 
 @ASU_MW1_A:134 ASU ae2ef15a
-"{V1432}Yeah.{W40} {F7}{Eo}We only rested{W5} {F3}around Obon."
+"{V1432}Iya.{W40} {F7}{Eo}Kami cuma libur{W5} {F3}sekitar Obon."
 
 @ASU_MW1_A:135 PLY c8168834
-"Then you couldn't play at all."
+"Berarti kamu sama sekali tidak bisa bermain."
 
 @ASU_MW1_A:136 ASU a1eacd23
-"{V1433}Nope.{W30} {Eo}On days off I went{W10} to the sea,{W5} the mountains,{W5} {Ec}and had a great time."
+"{V1433}Tidak juga.{W30} {Eo}Saat libur aku pergi{W10} ke pantai,{W5} ke gunung,{W5} {Ec}dan bersenang-senang."
 
 @ASU_MW1_A:137 PLY ecb557dc
-"What's fun about soccer?"
+"Apa serunya bermain sepak bola?"
 
 @ASU_MW1_A:138 ASU 62ff4708
-"{V1434}Probably{W25} the moment you score?{W55} {F3}I want to stick to{W25} carrying the ball in myself{W10} and taking the shot."
+"{V1434}Mungkin{W25} saat mencetak gol?{W55} {F3}Aku ingin terus{W25} membawa bola sendiri{W10} lalu menendangnya ke gawang."
 
 @ASU_MW1_A:139 PLY 7b48cd44
-"I hope you perfect the Asuka Turn."
+"Semoga kamu bisa menyempurnakan Putaran Asuka."
 
 @ASU_MW1_A:140 ASU 93d8e4c6
-"{V1435}{Ec}Yeah,{W10} {Eo}thanks."
+"{V1435}{Ec}Iya,{W10} {Eo}terima kasih."
 
 @ASU_MW1_A:141 PLY b9239262
-"About how many people are in the soccer club?"
+"Ada berapa orang di klub sepak bola?"
 
 @ASU_MW1_A:142 ASU 9888e478
-"{V1436}Let{W15}'s see,{W40} {F3}about thirty."
+"{V1436}Coba{W15} kupikir,{W40} {F3}sekitar tiga puluh orang."
 
 @ASU_MW1_A:143 PLY 654728e1
-"Wow, that's quite a lot."
+"Wah, banyak juga."
 
 @ASU_MW1_A:145 ASU 85d4ff68
-"{V1437}Soccer's popular right now.{F2}{Ec}"
+"{V1437}Sepak bola sedang populer sekarang.{F2}{Ec}"
 
 @ASU_MW1_A:146 PLY b1385d7d
-"How many hours is practice?"
+"Berapa lama kalian berlatih?"
 
 @ASU_MW1_A:147 ASU c23db413
-"{V1438}Two to{W20} three hours."
+"{V1438}Dua sampai{W20} tiga jam."
 
 @ASU_MW1_A:148 PLY e71e8191
-"That's pretty hard."
+"Lumayan berat."
 
 @ASU_MW1_A:149 ASU 72556559
-"{V1439}Yeah.{W30} {P5}{Fe9}But if we don't do this much,{W5} {Ec}we can't get stronger."
+"{V1439}Iya.{W30} {P5}{Fe9}Tapi kalau tidak sebanyak ini,{W5} {Ec}kami tidak akan jadi lebih kuat."
 
 @ASU_MW1_A:150 PLY 6b82fac7
-"Does the soccer club have morning practice?"
+"Klub sepak bola juga latihan pagi?"
 
 @ASU_MW1_A:151 ASU 723db8d1
-"{V1440}Yeah,{W5} sometimes."
+"{V1440}Iya,{W5} kadang-kadang."
 
 @ASU_MW1_A:152 PLY a7e7727a
-"Isn't that rough?"
+"Tidak berat?"
 
 @ASU_MW1_A:153 ASU ae5ea66f
 "{V1441}Not at all.{W30} {Eo}Playing soccer from the morning{W10} {Ec}gets me so excited."

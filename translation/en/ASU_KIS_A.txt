@@ -1,386 +1,386 @@
-# ASU_KIS_A -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# ASU_KIS_A -- Indonesian translation complete (332 records).
 # Format: docs/translation-format.md
 
 @ASU_KIS_A:38 PLY e4cfa1fe
-"Sakino, can I ask you something?"
+"Sakino, boleh tanya sesuatu?"
 
 @ASU_KIS_A:42 ASU dd34f8eb
-"{V0210}{W12}A{W3} question?{W50} Sure,{W19} {F3}what{W3} is it?"
+"{V0210}{W12}Pertanyaan{W3}{W50}? Tentu{W19}{F3}, ada{W3} apa?"
 
 @ASU_KIS_A:44 PLY 85685a2b
-"It's kind of hard to ask..."
+"Agak sulit untuk ditanyakan..."
 
 @ASU_KIS_A:46 ASU f90d794d
-"{V0211}{W12}Hard to ask?"
+"{V0211}{W12}Sulit ditanyakan?"
 
 @ASU_KIS_A:47 PLY cc4af171
-"Yeah."
+"Iya."
 
 @ASU_KIS_A:50 ASU ca4e4e84
-"{V0212}{W15}Hmm...{W81} I can't{W2} even{W2} imagine{W5} what{W2} it{W2} is,{W75} {Ec}{W5}{F9}{Eo}but{W5} anyway,{W10} go ahead and ask."
+"{V0212}{W15}Hmm... aku{W81} bahkan{W2} tidak {W2}bisa membayangkan{W5}{W2} apa{W2} pertanyaannya{W75}{Ec}{W5}{F9}{Eo}{W5}, tapi{W10} silakan tanya saja."
 
 @ASU_KIS_A:51 PLY 5b4bd151
-"R-really? Well then..."
+"B-benarkah? Kalau begitu..."
 
 @ASU_KIS_A:52 PLY 599d7a42
-"Sakino, have you ever been in love?"
+"Sakino, apa kamu pernah jatuh cinta?"
 
 @ASU_KIS_A:53 ASU 3a2ece42
-"{V0213}{W12}Huh?!"
+"{V0213}{W12}Hah?!"
 
 @ASU_KIS_A:57 ASU 3bd5c5cf
-"{V0214}{W10}W-{W45}why would you ask that?"
+"{V0214}{W10}K-{W45}kenapa kamu menanyakan itu?"
 
 @ASU_KIS_A:58 PLY 435935f6
-"N-no, it's just... you're so active, or so full of energy..."
+"B-bukan, cuma... kamu begitu aktif dan bersemangat..."
 
 @ASU_KIS_A:59 PLY 630268cf
-"I got the feeling that kind of thing has nothing to do with you..."
+"Aku merasa hal seperti itu tidak cocok denganmu..."
 
 @ASU_KIS_A:60 ASU 0c11bfd0
-"{V0215}{W8}Th-{W40}that's not{W4} true.{W23} {Ec}I'm{W6} a girl{W1} too,{W6} you know.{W64} {F6}{Eo}I've even{W5} had{W5} a confession...{W56} before...{W50} actually..."
+"{V0215}{W8}B-bukan{W40} begitu. {W4}Aku juga{W23} {Ec}perempuan{W6}, tahu{W1}. Bahkan{W6} pernah {W64}ada{F6}{Eo} yang menyatakan{W5}{W5} cinta kepadaku...{W56} sebelumnya..{W50}. sebenarnya..."
 
 @ASU_KIS_A:61 PLY 7e1085be
-"Huh! Really?!"
+"Hah! Benarkah?!"
 
 @ASU_KIS_A:62 ASU f6c4f42a
-"{V0216}{W12}Yeah.{W95} {F9}...{W6}It was{W3} a{W6} girl,{W12} though..."
+"Iya{V0216}{W12}. ...{W95}Tapi{F9} yang{W6} menyatakan{W3}{W6} cinta {W12}itu perempuan..."
 
 @ASU_KIS_A:63 PLY 0c0625c8
-"A girl?"
+"Perempuan?"
 
 @ASU_KIS_A:64 PLY 8940c07c
 "Hahahahaha."
 
 @ASU_KIS_A:65 ASU 40a98279
-"{V0217}{W10}D-{W28}don't laugh{W3} so much,{W1} come{W1} on...{W5}"
+"{V0217}{W10}J-{W28}jangan tertawa{W3} keras-keras{W1} begitu{W1}...{W5}"
 
 @ASU_KIS_A:66 PLY a5c5684b
-"Hahaha... sorry, sorry."
+"Hahaha... maaf, maaf."
 
 @ASU_KIS_A:67 PLY ca39d489
-(She is the type girls would admire, after all...)
+(Bagaimanapun juga, dia tipe perempuan yang dikagumi gadis-gadis...)
 
 @ASU_KIS_A:69 ASU e23ff410
-"{V0218}{W10}Every guy I get a little close to{W20} says the same{W3} thing.{W45} {Ec}{W5}{F9}{Eo}"You'll{W3} always{W5} be{W3} a{W3} friend.""
+"{V0218}{W10}Setiap cowok yang mulai dekat denganku{W20} selalu bilang hal{W3} yang {W45}sama{Ec}{W5}{F9}{Eo}: Kamu{W3} akan selalu{W5}{W3} {W3}jadi teman."
 
 @ASU_KIS_A:70 ASU b53863a8
-"{V0219}{W12}What{W1} is{W1} that{W1} supposed{W1} to mean,{W5} honestly..."
+"{V0219}{W12}Apa{W1} sebenarnya{W1}{W1} maksudnya{W1}{W5}, sih..."
 
 @ASU_KIS_A:71 PLY 12ead286
 "Hmm..."
 
 @ASU_KIS_A:72.1 - 163c037b
-{Ti0}- I kind of understand that feeling／- I wouldn't say that／- That's the opposite of what he feels
+{Ti0}- Aku agak memahami perasaan itu／- Aku tidak akan bilang begitu／- Justru sebaliknya dari perasaannya
 
 @ASU_KIS_A:73 PLY 1b67f19f
-"I kind of understand that feeling..."
+"Aku agak memahami perasaan itu..."
 
 @ASU_KIS_A:74 ASU ab347a0f
-"{V0220}{W12}You{W3} do?{W25} Why?{W3}"
+"Kamu{V0220}{W12} {W3}paham?{W25} Kenapa?{W3}"
 
 @ASU_KIS_A:75 PLY 98d2d946
-"It's hard to say why, but somehow I get that feeling."
+"Entah kenapa, tapi aku bisa mengerti perasaan itu."
 
 @ASU_KIS_A:76 ASU c3387f50
 "{V0221}{W12}Hmm{W8}...{W8}{W8}"
 
 @ASU_KIS_A:77 PLY 6b8ddfe1
-"I wouldn't say that."
+"Aku tidak akan bilang begitu."
 
 @ASU_KIS_A:78 ASU 8b7b1359
-"{V0222}{W15}Oh?{W55} {F9}Then{W15} what would you say?"
+"Oh{V0222}{W15}? Kalau{W55}{F9} begitu{W15}, apa yang akan kamu katakan?"
 
 @ASU_KIS_A:79 PLY f2658ff2
-"I'd think, if we could just get closer..."
+"Aku akan berpikir, kalau saja kami bisa lebih dekat..."
 
 @ASU_KIS_A:80 ASU e7202131
-"{Nm}{V0223}...{W3}Th{W1}an{W1}ks{W1}.{W1}"
+".{Nm}{V0223}.. t-{W3}terima{W1} {W1}kasih{W1}{W1}."
 
 @ASU_KIS_A:81 PLY 32a33911
-"That's... the opposite of what he really feels."
+"Itu... justru kebalikan dari perasaan sebenarnya."
 
 @ASU_KIS_A:82 ASU e2f0c6dd
-"{V0224}{W10}Huh?!"
+"{V0224}{W10}Hah?!"
 
 @ASU_KIS_A:83 PLY 8715fe3a
-"Maybe that guy liked you, Sakino? And so he said something he didn't mean..."
+"Mungkin cowok itu menyukaimu, Sakino. Jadi dia mengatakan sesuatu yang sebenarnya tidak dia maksud..."
 
 @ASU_KIS_A:84 ASU 0dcdc677
-"{V0225}{W15}Hmm{W3}...{W3}{W50} it didn't{W3} feel{W3} like{W3} that,{W5} though?"
+"{V0225}{W15}Hmm{W3}..{W3}{W50}. rasanya{W3} bukan{W3} {W3}begitu{W5}, sih."
 
 @ASU_KIS_A:85 PLY e2d51d78
-"R-really? Hahaha..."
+"B-benarkah? Hahaha..."
 
 @ASU_KIS_A:86 ASU 59bf5249
-"{V0226}{W12}Hey{W10},{W5} {Nm},{W5} let's{W5} shake{W2} hands."
+"{V0226}{W12}Hei{W10},{W5} {Nm}, {W5}ayo berjabat{W5}{W2} tangan."
 
 @ASU_KIS_A:87 PLY 1796a34e
-"Huh? Shake hands?"
+"Hah? Berjabat tangan?"
 
 @ASU_KIS_A:88 ASU f53b106d
-"{V0227}{W12}Yeah.{W67} {Eo}Hold out your hand."
+"{V0227}{W12}Iya.{W67} {Eo}Ulurkan tanganmu."
 
 @ASU_KIS_A:94 ASU 415f6aad
-"{V0228}{W12}Let's keep{W3} getting along, {Nm}."
+"{V0228}{W12}Mari kita{W3} terus akur, {Nm}."
 
 @ASU_KIS_A:95 PLY 803594cd
-"Likewise."
+"Kamu juga."
 
 @ASU_KIS_A:96 ASU 060cd0f8
-"{V0229}{W10}A{W3} handshake{W3} is{W40} a{W3} sign{W3} of friendship."
+"{V0229}{W10}Jabat{W3} tangan{W3} adalah{W40}{W3} tanda{W3} persahabatan."
 
 @ASU_KIS_A:97 PLY 0880ae5c
-"I see... Yeah, that's true."
+"Begitu... iya, benar."
 
 @ASU_KIS_A:106 ASU 2bc4beab
-"{V0230}{W8}See you{W3} later."
+"{V0230}{W8}Sampai {W3}nanti."
 
 @ASU_KIS_A:107 PLY dac1331f
-"See you later."
+"Sampai nanti."
 
 @ASU_KIS_A:109 PLY 9c0f1df1
-(A handshake is a sign of friendship, huh? That's so Sakino...)
+(Jabat tangan adalah tanda persahabatan, ya? Memang khas Sakino...)
 
 @ASU_KIS_A:110 PLY 5c4dfe87
-"Sakino, want to shake hands again?"
+"Sakino, mau berjabat tangan lagi?"
 
 @ASU_KIS_A:111 ASU b137a8bd
-"{V7500}Shake hands?{W50} Why?"
+"{V7500}Berjabat tangan? {W50}Kenapa?"
 
 @ASU_KIS_A:112 PLY 1afe7e6a
-"Hmm... no reason, really."
+"Hmm... sebenarnya tidak ada alasan."
 
 @ASU_KIS_A:113 ASU 2278430d
-"{V7501}Okay...{W40} {Sp}that's weird."
+"{V7501}Oke...{W40}{Sp} aneh juga."
 
 @ASU_KIS_A:114 PLY 7aa469c1
 "Hahaha..."
 
 @ASU_KIS_A:115 ASU f22203ba
-"{V7502}Here, shake.{W30} Is this okay?"
+"{V7502}Nih, jabat. {W30}Begini benar?"
 
 @ASU_KIS_A:116 PLY 7d68aa58
-"Y-yeah..."
+"I-iya..."
 
 @ASU_KIS_A:117 ASU a98f4ff1
-"{V7503}Hehe,{W40} see you{W5} later."
+"{V7503}Hehe,{W40} sampai{W5} nanti."
 
 @ASU_KIS_A:118 PLY 6224bdbd
-"See you later, Sakino."
+"Sampai nanti, Sakino."
 
 @ASU_KIS_A:120 ASU 2a45c66b
-"{V0231}{W12}Hey,{W5} {Nm},{W10} can{W3} I ask{W3} you something?"
+"{V0231}{W12}Hei{W5},{Nm} {W10}, boleh{W3} tanya{W3} sesuatu?"
 
 @ASU_KIS_A:121 PLY a70057b4
-"Huh? Sure?"
+"Hah? Tentu."
 
 @ASU_KIS_A:123 ASU 3fff162c
-"{Nm}, {V0235}{W20}have you...{W102} {Ec}{W5}{F9}{Eo}ever{W5} been{W53} in love?"
+"{Nm}, {V0235}{W20}apa kamu...{W102} {Ec}{W5}{F9}{Eo}pernah{W5} jatuh{W53} cinta?"
 
 @ASU_KIS_A:124 PLY 687af426
-"Huh? Th-that's what I asked you before, isn't it?"
+"Hah? I-itu yang kutanyakan kepadamu sebelumnya, kan?"
 
 @ASU_KIS_A:126 ASU 2cf2d900
-"{V0236}{W12}Right.{W44} {Eo}That's why I wanted to ask you."
+"{V0236}{W12}Benar. Itu{W44}{Eo} sebabnya aku ingin bertanya kepadamu."
 
 @ASU_KIS_A:127 PLY e7c63180
-"...But when I asked, you didn't answer, Sakino."
+"...Tapi waktu kutanya, kamu tidak menjawab, Sakino."
 
 @ASU_KIS_A:128 ASU 3d81b075
-"{V0237}{W12}Huh?{W46} D-{W43}did I not?"
+"Hah{V0237}{W12}? A-{W46}apa aku{W43} tidak menjawab?"
 
 @ASU_KIS_A:129 PLY 8422b3f8
-"You didn't."
+"Tidak."
 
 @ASU_KIS_A:130 PLY 9ed00bbe
-"If you tell me, I'll tell you. You're an athlete, so it has to be fair."
+"Kalau kamu cerita, aku juga akan cerita. Kamu atlet, jadi harus adil."
 
 @ASU_KIS_A:131 ASU eeeafeb5
-"{V0238}{W10}Ugh...{W70} you{W3} know{W5} where to hit me."
+"{V0238}{W10}Aduh... kamu{W70} tahu{W3} cara {W5}menyerang titik lemahnya."
 
 @ASU_KIS_A:132 PLY a2283db5
-(That should make her give up on this question...)
+(Seharusnya itu membuatnya berhenti bertanya...)
 
 @ASU_KIS_A:133 ASU 040b0c92
-"{V0239}...{W6}I haven't."
+"{V0239}...Belum{W6} pernah."
 
 @ASU_KIS_A:134 PLY 122df4f6
-"Huh?"
+"Hah?"
 
 @ASU_KIS_A:135 ASU 5f77e92b
-"{V0240}{W12}Gee{W5}...{W55} I haven't.{W60} {Ec}I've never{W10} been in{W5} love{W5} yet..."
+"{V0240}{W12}Yah.{W5}.. memang{W55} belum pernah{W60}{Ec}. Aku belum{W10} pernah{W5} jatuh{W5} cinta..."
 
 @ASU_KIS_A:136 PLY df6b2731
-"I-I see..."
+"B-begitu..."
 
 @ASU_KIS_A:137 ASU 0f20e0bb
-"{V0241}{W15}So,{W35} what about you, {Nm}?{W45} {Ec}{W5}{F3}{Eo}Have you{W25} been in love?"
+"{V0241}{W15}Jadi{W35}, bagaimana denganmu,{Nm} ?{W45} {Ec}{W5}{F3}{Eo}Apa kamu pernah{W25} jatuh cinta?"
 
 @ASU_KIS_A:138 PLY 8f66644e
-"Ugh... I have, um... been in love, but I've never gone out with anyone."
+"Aduh... pernah, um... jatuh cinta, tapi belum pernah berpacaran."
 
 @ASU_KIS_A:139 PLY 060e156b
-(Sigh... what am I being made to say...)
+(Huft... kenapa aku harus mengatakan semua ini...)
 
 @ASU_KIS_A:140 ASU 04c99507
-"{V0242}{W10}I{W3} see{W3}.{W68} {F3}Since{W3} you've{W3} been{W3} in{W3} love,{W25} {Fe2m3}{Ec}you're{W6} a step{W8} ahead of me."
+"{V0242}{W10}Begitu{W3}{W3}.{W68} Karena{F3} {W3}kamu pernah{W3} jatuh{W3} {W3}cinta, {W25}kamu{Fe2m3}{Ec} selangkah{W6} lebih{W8} maju dariku."
 
 @ASU_KIS_A:141 PLY ba084245
-"Hmm... maybe so..."
+"Hmm... mungkin begitu..."
 
 @ASU_KIS_A:142 ASU d8eecef4
-"{V0243}{W12}Hehe...{W68} {F8}{Eo}Love,{W5} huh...{W75} I{W3} really{W18} don't{W3} get{W3} it.{W3}{W2}"
+"{V0243}{W12}Hehe... cinta{W68}{F8}{Eo}, ya{W5}... aku benar{W75}{W3}-benar {W18}tidak memahaminya{W3}{W3}.{W3}{W2}"
 
 @ASU_KIS_A:144 ASU 896da430
 "{V0244}{W10}......"
 
 @ASU_KIS_A:145 ASU 3e7d34e7
-"{V0245}{W5}...Oh!{W33} I know!{W7} {Nm},{W60} {F3}if you don't{W6} mind,{W50} would{W3} you{W3} be my{W17} love{W3} coach?"
+"{V0245}{W5}...Oh! {W33}Aku tahu!{W7} {Nm},{W60} {F3}kalau kamu tidak{W6} keberatan{W50}, {W3}mau {W3}jadi pelatih{W17} {W3}cintaku?"
 
 @ASU_KIS_A:146 PLY fb4f63d0
-"Huh?! A love coach?!"
+"Hah?! Pelatih cinta?!"
 
 @ASU_KIS_A:147 ASU 0caeddf0
-"{V0246}{W10}Yeah."
+"{V0246}{W10}Iya."
 
 @ASU_KIS_A:148 PLY 9dee4d04
-"I-I can't, I don't know anything about romance either..."
+"A-aku tidak bisa, aku juga tidak tahu apa-apa tentang cinta..."
 
 @ASU_KIS_A:149 ASU 4e953396
-"{V0247}{W12}But{W22} you{W6} know more than I do, right?"
+"{V0247}{W12}Tapi{W22} kamu{W6} lebih tahu daripada aku, kan?"
 
 @ASU_KIS_A:150 PLY 3d4b76ea
-"Hmm... probably, I guess..."
+"Hmm... mungkin, kurasa..."
 
 @ASU_KIS_A:152 ASU 9d8a5844
-"{V0248}{W5}Right!{W35} {Eo}That's just the right level!"
+"{V0248}{W5}Benar{W35}!{Eo} Pas sekali tingkatnya!"
 
 @ASU_KIS_A:154 ASU e646efea
-"{V0249}{W5}I mean, look,{W38} if some amazing coach{W5} suddenly{W3} taught me,{W20} I just couldn't keep up, right?"
+"{V0249}{W5}Maksudku, kalau{W38} tiba-tiba pelatih hebat{W5} mengajariku{W3}, aku tidak{W20} akan sanggup mengikutinya, kan?"
 
 @ASU_KIS_A:155 ASU 9b5095b9
-"{V0250}{W12}First,{W29} I need a coach{W3} who fits my own level."
+"{V0250}{W12}Pertama{W29}-tama, aku butuh pelatih{W3} yang setara denganku."
 
 @ASU_KIS_A:156 ASU 908f237e
-"{V0251}{W12}So,{W10} Coach!{W10} Where{W3} do we start?{W25} {Ec}{W5}{F9}{Eo}The{W3} love{W3} feint?{W15} {F2}The free kick of love?"
+"{V0251}{W12}Jadi{W10}, Pelatih{W10}! Kita{W3} mulai dari {W25}mana{Ec}{W5}{F9}{Eo}{W3}? Tipuan{W3} cinta{W15}{F2}? Tendangan bebas cinta?"
 
 @ASU_KIS_A:157 PLY 67de02d6
-(She's got the wrong image in her head...)
+(Bayangannya tentang cinta melenceng...)
 
 @ASU_KIS_A:158 PLY fd5aea79
 "...Sakino."
 
 @ASU_KIS_A:159 ASU 0bbaa0cf
-"{V0252}{W12}What?"
+"{V0252}{W12}Apa?"
 
 @ASU_KIS_A:160 PLY 6cb76c6b
-"...When it comes to love lessons, doesn't it start with A?"
+"...Kalau belajar tentang cinta, bukankah dimulai dari A?"
 
 @ASU_KIS_A:161 ASU 1a2ddc03
-"{V0253}{W12}Whaat?!{W18} A?!"
+"{V0253}{W12}Apa?! {W18}A?!"
 
 @ASU_KIS_A:162 PLY 5791b6c8
-"Oh, you know it."
+"Oh, kamu tahu."
 
 @ASU_KIS_A:163 ASU 6b266996
-"{V0254}{W12}Of{W35} course I do,{W45} {Fe6}even{W7} I{W6} know...{W33} A, at least..."
+"{V0254}{W12}Tentu{W35} saja, bahkan{W45}{Fe6} aku{W7}{W6} tahu... {W33}setidaknya A..."
 
 @ASU_KIS_A:164 ASU 583c7843
-"{V0255}{W10}A{W6} is...{W43} {Eh}a-{W65} {Ec}a kiss, right?"
+"{V0255}{W10}A{W6} itu.{W43}.{Eh}. {W65}c{Ec}-ciuman, kan?"
 
 @ASU_KIS_A:165 PLY b6cc8474
-"Yeah, right."
+"Iya, benar."
 
 @ASU_KIS_A:166 ASU 0f14a4ad
-"{V0256}{W12}Coach!{W18} That's{W15} {Eo}way{W5} too high a level!"
+"{V0256}{W12}Pelatih{W18}! Itu tingkatnya{W15}{Eo}{W5} terlalu tinggi!"
 
 @ASU_KIS_A:167 PLY de10a91b
-"Hahaha, of course it is. Sorry, sorry, just kidding."
+"Hahaha, tentu saja. Maaf, maaf, aku cuma bercanda."
 
 @ASU_KIS_A:168 PLY 225eed83
-"I thought maybe you didn't even know the ABCs of love."
+"Kupikir mungkin kamu bahkan belum tahu dasar-dasar cinta."
 
 @ASU_KIS_A:169 ASU 47056d25
-"{V0257}{W12}Gee{W5}...{W60} teasing{W5} me...{W80} {Ec}I'm{W6} being{W8} serious.{W3}{W3}{W2}{W2}"
+"{V0257}{W12}Aduh{W5}...{W60} kamu menggodaku...{W5}{W80}{Ec}padahal{W6} {W8}aku serius.{W3}{W3}{W2}{W2}"
 
 @ASU_KIS_A:170 PLY 681cfb44
-"Hmm... then, something before A..."
+"Hmm... kalau begitu, sesuatu sebelum A..."
 
 @ASU_KIS_A:173 ASU 30568363
-"{V0258}{W5}...Before A,{W8} you said?"
+"{V0258}{W5}...Sebelum {W8}A, katamu?"
 
 @ASU_KIS_A:174 PLY ddf7eb4c
-"How about shaking hands again?"
+"Bagaimana kalau berjabat tangan lagi?"
 
 @ASU_KIS_A:175 ASU 4f951c28
-"{V0259}{W12}I'm in!"
+"{V0259}{W12}Aku mau!"
 
 @ASU_KIS_A:176 ASU 60b5434a
-"{V0260}{W10}Coach!{W10} I'm counting on you from now on!"
+"{V0260}{W10}Pelatih{W10}! Mulai sekarang aku mengandalkanmu!"
 
 @ASU_KIS_A:177 PLY 59b464a8
 "Hahaha."
 
 @ASU_KIS_A:178 ASU bba56628
-"{V0261}{W12}Well then,{W5} {Nm},{W10} {Ec}take care of me{W3} again!"
+"{V0261}{W12}Kalau begitu,{W5} {Nm},{W10} {Ec}mohon bantuannya{W3} lagi!"
 
 @ASU_KIS_A:179 PLY 40ecdf50
-(A love coach... I'm the one who needs lessons.)
+(Pelatih cinta... seharusnya aku yang perlu belajar.)
 
 @ASU_KIS_A:181 ASU 7d2e8dc4
-"{Nm}, {V0262}{W10}you{W3} remember{W3} the{W3} love coach{W3} thing,{W39} right?"
+"{Nm}, {V0262}{W10}kamu{W3} masih ingat{W3} soal{W3} pelatih {W3}cinta itu{W39}, kan?"
 
 @ASU_KIS_A:182 PLY 4b88b400
-"Huh? That's still going?"
+"Hah? Masih berlanjut?"
 
 @ASU_KIS_A:183 ASU e8eb956e
-"{V0263}{W5}Of course!"
+"{V0263}{W5}Tentu saja!"
 
 @ASU_KIS_A:184 ASU c1613198
-"{V0264}{W12}From now on,{W48} teach me{W8} lots of things."
+"{V0264}{W12}Mulai sekarang{W48}, ajari{W8} aku banyak hal."
 
 @ASU_KIS_A:185 PLY 98d86410
 "Sakino..."
 
 @ASU_KIS_A:186 ASU 449c1498
-"{V0265}{W12}See you later,{W10} {Nm}.{W12} I had fun talking with you."
+"{V0265}{W12}Sampai nanti,{W10} {Nm}.{W12} Senang bisa mengobrol denganmu."
 
 @ASU_KIS_A:187 PLY 5eb864ba
 "Ah... Sakino..."
 
 @ASU_KIS_A:188 PLY ba59a03d
-(She's gone... She's so full of energy.)
+(Dia sudah pergi... energinya luar biasa.)
 
 @ASU_KIS_A:189 ASU a1a9df92
-"{V0268}{W12}Hey, {Nm}."
+"{V0268}{W12}Hei, {Nm}."
 
 @ASU_KIS_A:190 PLY 3150f24e
-"What?"
+"Ada apa?"
 
 @ASU_KIS_A:191 ASU 72b92ca5
-"{V0269}{W12}That{W6} time{W30} we shared{W3} an umbrella,{W50} {Sp}that was embarrassing."
+"{V0269}{W12}Waktu{W6} kita{W30} berbagi{W3} payung itu{W50}{Sp}, aku merasa malu."
 
 @ASU_KIS_A:192 PLY 33360868
-"Huh? ...Was it that embarrassing?"
+"Hah? ...Memalukan sekali, ya?"
 
 @ASU_KIS_A:193 ASU a248fc6f
-"{V0270}{W10}Yeah.{W65} ...I'm{W25} still not used{W3} to romantic moods...{W8} {Ec}you{W3} know..."
+"{V0270}{W10}Iya.{W65} ...Aku masih{W25} belum terbiasa{W3} dengan suasana romantis...{W8} {Ec}begitu{W3}, tahu..."
 
 @ASU_KIS_A:194 ASU c25665cc
-"{V0271}{W12}I mean,{W48} {Nm}, your{W5} face{W3} was{W25} right there, so close.{W45} {Ec}{W5}{Fe6}{Eo}...I didn't{W3} know what{W3} to talk about,{W15} you know?"
+"{V0271}{W12}Maksudku,{W48} {Nm}, wajahmu{W5} tadi{W3} begitu{W25} dekat.{W45} {Ec}{W5}{Fe6}{Eo}...Aku tidak{W3} tahu{W3} harus bicara apa,{W15} tahu?"
 
 @ASU_KIS_A:195 PLY 8a9c62e2
-"Yeah. ...Me neither."
+"Iya. ...Aku juga."
 
 @ASU_KIS_A:197 ASU 5fa3e235
-"{V0272}{W12}Love{W3} lessons{W5} are tough..."
+"{V0272}{W12}Pelajaran{W3} cinta{W5} itu sulit..."
 
 @ASU_KIS_A:198 PLY f372dde3
-"No, that wasn't a lesson..."
+"Tidak, tadi bukan pelajaran..."
 
 @ASU_KIS_A:199 ASU d98fceed
-"{V0273}{W12}Then what was it?"
+"{V0273}{W12}Lalu itu apa?"
 
 @ASU_KIS_A:200 PLY 0d80b9d5
 "......"
@@ -389,277 +389,277 @@
 "{V0274}{W15}Hm?"
 
 @ASU_KIS_A:202 PLY d2cc490c
-"Well... you and I... are friends..."
+"Yah... kamu dan aku... adalah teman..."
 
 @ASU_KIS_A:203 ASU 59e045be
-"{V0275}{W12}What!"
+"{V0275}{W12}Apa?!"
 
 @ASU_KIS_A:204 PLY 634f9920
 "Ah..."
 
 @ASU_KIS_A:205 ASU eeadab5f
-"{V0276}{W12}I knew it,{W65} {Nm},{W42} you're going to tell me to stay friends too..."
+"{V0276}{W12}Sudah kuduga,{W65} {Nm},{W42} kamu akan menyuruhku tetap berteman saja..."
 
 @ASU_KIS_A:206 PLY 595cbd24
-"N-no! That's not it! It's just that you're more amazing than I thought, and also..."
+"B-bukan! Bukan begitu! Kamu ternyata lebih hebat dari yang kukira, dan juga..."
 
 @ASU_KIS_A:207 PLY 4588eb62
-"You don't have to rush into love so much, we can still be friends..."
+"Kamu tidak perlu terburu-buru soal cinta. Kita masih bisa berteman..."
 
 @ASU_KIS_A:208 ASU caf2519e
-"{V0277}{W15}Ugh{W5}...{W70} what's{W6} wrong{W8} with{W5} me?{W45} Everyone{W13} says{W3} friends,{W3} friends...{W55} {Ec}Do{W5} I{W8} have{W35} no{W3} charm?{W3}{W3}{W3}{W2}"
+"{V0277}{W15}Aduh{W5}...{W70} ada apa {W6}denganku{W8}? Semua{W5} orang{W45} selalu {W13}bilang{W3} teman, teman{W3}... Apa aku{W55} {Ec}tidak{W5}{W8} punya{W35} daya{W3} tarik?{W3}{W3}{W3}{W2}"
 
 @ASU_KIS_A:209 PLY dc67e3f4
-"That's not true! But... we can't suddenly become close..."
+"Bukan begitu! Tapi... kita tidak bisa tiba-tiba menjadi dekat..."
 
 @ASU_KIS_A:210 ASU cec77c76
-"{V0278}{W10}...Right,{W70} you're right.{W67} {Ec}Sorry,{W35} I really don't{W6} understand{W25} {Eo}that kind of thing."
+"{V0278}{W10}...Benar{W70}, kamu benar.{W67} {Ec}Maaf, {W35}aku memang tidak{W6} memahami{W25}{Eo} hal seperti itu."
 
 @ASU_KIS_A:211 ASU a0496c41
-"{V0279}{W12}Getting{W3} friendly,{W30} {Ec}then{W3} getting close...{W85} {Fe8m3}{Eo}I can't{W30} really tell{W5} where{W6} the line is."
+"{V0279}{W12}Menjadi{W3} akrab,{W30} {Ec}lalu{W3} makin dekat...{W85} {Fe8m3}{Eo}aku benar-benar{W30} tidak tahu{W5} di mana{W6} batasnya."
 
 @ASU_KIS_A:212 ASU de35a1a2
-"{V0280}{W10}...So,{W23} if you don't mind,{W30} keep being my love coach."
+"{V0280}{W10}...Jadi, {W23}kalau kamu tidak keberatan{W30}, tetaplah menjadi pelatih cintaku."
 
 @ASU_KIS_A:213 ASU 8f4003e9
-"{V0281}{W12}I...{W83} want{W6} to get closer to you,{W30} {Nm}.{W55} {Ec}{W5}{Fe2m3}{Eo}Because{W60} I have fun with you!"
+"{V0281}{W12}Aku...{W83} ingin{W6} lebih dekat denganmu,{W30} {Nm}.{W55} {Ec}{W5}{Fe2m3}{Eo}Aku senang{W60} bersamamu!"
 
 @ASU_KIS_A:214 ASU 8242b697
-"{V0282}{W12}So,{W10} Coach!{W35} What do we do{W2} after the{W13} shared{W2} umbrella?{W45} {Fe8}The{W3} dribble{W3} of{W5} love?{W37} {F3}The triangle pass of love?"
+"{V0282}{W12}Jadi{W10}, Pelatih{W35}! Setelah berbagi{W2} payung{W13}, apa{W2} langkah{W45} {Fe8}berikutnya{W3}?{W3} Dribel{W5} cinta{W37}{F3}? Umpan segitiga cinta?"
 
 @ASU_KIS_A:215 PLY 200475b3
-(...W-what should I do?)
+(...A-apa yang harus kulakukan?)
 
 @ASU_KIS_A:216.1 - c3821a02
-{Ti0}- Then, A...／- Then, a handshake...
+{Ti0}- Kalau begitu, A...／- Kalau begitu, berjabat tangan...
 
 @ASU_KIS_A:217 PLY 29f5e241
-"Then, A..."
+"Kalau begitu, A..."
 
 @ASU_KIS_A:218 ASU 9f2cfbf1
-"{V0283}{W15}Whaat?!{W47} {Ec}{W5}{F9}{Eo}Th-{W45}that's impossible!"
+"{V0283}{W15}Apa?{W47}!{Ec}{W5}{F9}{Eo} Itu{W45} mustahil!"
 
 @ASU_KIS_A:219 PLY e07349c8
-"R-right..."
+"B-benar..."
 
 @ASU_KIS_A:220 PLY a02c595f
-(Ugh... now it looks like I'm the one rushing into love...)
+(Aduh... sekarang malah terlihat seolah aku yang terburu-buru soal cinta...)
 
 @ASU_KIS_A:221 PLY 1896e89d
-"Then, a handshake..."
+"Kalau begitu, berjabat tangan..."
 
 @ASU_KIS_A:222 ASU bf637679
-"{V0284}{W12}Whaa{W2}at,{W42} another{W5} handshake?!{W2}"
+"{V0284}{W12}Hah?{W2} Berjabat{W42} tangan{W5} lagi?!{W2}"
 
 @ASU_KIS_A:223 PLY f03df99c
-"Even if you say that... what should I do..."
+"Walaupun kamu bilang begitu... aku harus bagaimana..."
 
 @ASU_KIS_A:224 ASU b240c165
-"{V0285}...Fine,{W20} a{W8} handshake{W3} it{W3} is.{W60} {F3}I don't want you to hate me, {Nm}..."
+"{V0285}...Baiklah,{W20} kita{W8} berjabat{W3} tangan{W3} saja.{W60} {F3}Aku tidak mau kamu membenciku, {Nm}..."
 
 @ASU_KIS_A:225 ASU 6af7a0cc
-"{V0286}{W10}Hehe,{W48} a{W3} handshake{W3} isn't so bad, is it?"
+"{V0286}{W10}Hehe, {W48}berjabat{W3} tangan{W3} juga tidak buruk, kan?"
 
 @ASU_KIS_A:226 PLY 851b6dc4
-"Yeah."
+"Iya."
 
 @ASU_KIS_A:227 ASU 02b10715
-"{V0287}{W5}Let's keep up the good work, {Nm}."
+"{V0287}{W5}Mari kita terus berusaha bersama, {Nm}."
 
 @ASU_KIS_A:228 PLY c94e8e1e
-"Yeah. Same here."
+"Iya. Sama-sama."
 
 @ASU_KIS_A:229 ASU 072ea1be
-"{V0288}{W12}Well,{W3} I'm{W25} off."
+"Baiklah{V0288}{W12}, {W3}aku pergi{W25} dulu."
 
 @ASU_KIS_A:230 PLY d572cd93
-"Okay. See you, Sakino."
+"Oke. Sampai nanti, Sakino."
 
 @ASU_KIS_A:231 ASU 01a3067f
-"{V0289}{W12}See you, {Nm}."
+"{V0289}{W12}Sampai nanti, {Nm}."
 
 @ASU_KIS_A:232 ASU 2aab6c6b
-"{V0290}{W12}Hey, {Nm}."
+"{V0290}{W12}Hei, {Nm}."
 
 @ASU_KIS_A:233 PLY 2b3315bd
-"What is it, Sakino?"
+"Ada apa, Sakino?"
 
 @ASU_KIS_A:234 ASU 723cfe38
-"{V0291}{W12}Can I ask{W3} you a question?{W35}"
+"{V0291}{W12}Boleh aku {W3}bertanya sesuatu?{W35}"
 
 @ASU_KIS_A:235 PLY 9b856156
-"Sure?"
+"Tentu."
 
 @ASU_KIS_A:236 ASU d6603d8f
-"{V0292}{W8}Really?{W53} {F7}Then...{W3}"
+"{V0292}{W8}Benarkah?{W53} {F7}Kalau begitu...{W3}"
 
 @ASU_KIS_A:238 ASU 8b3780ff
-"{V0293}{W12}{Nm},{W5} what{W52} kind of girl{W6} do{W3} you{W5} like?"
+"{V0293}{W12}{Nm},{W5} gadis{W52} seperti apa yang{W6} {W3}kamu{W5} sukai?"
 
 @ASU_KIS_A:239 PLY 21e4acd1
-"Huh?!"
+"Hah?!"
 
 @ASU_KIS_A:240 ASU a9c995f0
-"{V0294}{W12}You know,{W20} there{W3} are{W2} all kinds.{W45} {F3}Girls who{W3} are{W5} good{W5} at{W5} studying,{W28} {Fe2}or girls who{W5} are good at sports."
+"{V0294}{W12}Kamu tahu{W20}, ada{W3} berbagai{W2} macam{W45}{F3}. Gadis{W3} yang{W5} {W5}pintar{W5} belajar{W28}{Fe2}, atau yang{W5} jago olahraga."
 
 @ASU_KIS_A:241 PLY 970e135c
-"Well..."
+"Yah..."
 
 @ASU_KIS_A:242.1 - b2257c13
-{Ti0}- A girl who's good at sports, maybe...／- A girl who's good at studying, maybe...／- A girl who's good at both, maybe...
+{Ti0}- Mungkin gadis yang jago olahraga...／- Mungkin gadis yang pintar belajar...／- Mungkin gadis yang jago keduanya...
 
 @ASU_KIS_A:243 PLY 91ece748
-"A girl who's good at sports, I guess."
+"Kurasa gadis yang jago olahraga."
 
 @ASU_KIS_A:244 ASU 8823d18c
-"{V0295}{W8}R-{W30}really?!"
+"{V0295}{W8}B-benarkah{W30}?!"
 
 @ASU_KIS_A:245 ASU e1f5b781
-"{V0296}{W12}I'm{W16} good{W3} at{W3} sports!{W8}"
+"{V0296}{W12}Aku{W16} jago{W3} olahraga{W3}!{W8}"
 
 @ASU_KIS_A:246 PLY a92db9ad
-"Y-yeah, I know."
+"I-iya, aku tahu."
 
 @ASU_KIS_A:247 PLY 849d85d1
-"A girl who's good at studying, I guess."
+"Kurasa gadis yang pintar belajar."
 
 @ASU_KIS_A:249 ASU d959f592
-"{V0297}{W12}I-{W65}I see..."
+"{V0297}{W12}B-{W65}begitu..."
 
 @ASU_KIS_A:250 PLY cc5c374f
-"Oh... but I think a girl who's good at sports is nice too."
+"Oh... tapi menurutku gadis yang jago olahraga juga menyenangkan."
 
 @ASU_KIS_A:251 ASU 818d59c5
-"{V0298}{W12}R-{W50}really{W3}?!{W3}"
+"{V0298}{W12}B-benarkah{W50}{W3}?!{W3}"
 
 @ASU_KIS_A:252 PLY ea8144ea
-"A girl who's good at both, maybe..."
+"Mungkin gadis yang jago keduanya..."
 
 @ASU_KIS_A:253 ASU 67ec692f
-"{V0299}Huh?!"
+"{V0299}Hah?!"
 
 @ASU_KIS_A:254 ASU e7ac813e
-"{V0300}{W8}Y-{W38}you've{W3} got{W3} high{W5} standards..."
+"{V0300}{W8}K-{W38}kamu punya{W3}{W3} standar{W5} tinggi..."
 
 @ASU_KIS_A:255 ASU 6c4a2560
-"{V0301}{W12}I guess{W3} I{W3} should{W5} study{W5} a little..."
+"{V0301}{W12}Kurasa {W3}aku{W3} harus{W5} belajar{W5} sedikit..."
 
 @ASU_KIS_A:256 PLY 15312fc6
-(Doesn't this mean she's really into me...? But with Sakino, I can never tell how serious she is...)
+(Apa ini berarti dia benar-benar menyukaiku...? Tapi dengan Sakino, aku tidak pernah tahu seberapa serius dia...)
 
 @ASU_KIS_A:257 ASU fed27b6b
-"{V0302}{W13}Thanks{W3} for{W3} answering{W3} my question,{W13} {Ec}{Nm}.{W12} Well,{W10} see you!"
+"{V0302}{W13}Terima kasih{W3} sudah{W3} menjawab{W3} pertanyaanku,{W13} {Ec}{Nm}.{W12} Baiklah,{W10} sampai nanti!"
 
 @ASU_KIS_A:258 PLY ec4ea6bf
-"Oh, okay... see you."
+"Oh, baiklah... sampai nanti."
 
 @ASU_KIS_A:259 ASU 72f06a4a
-"{V0303}{W12}What?"
+"{V0303}{W12}Apa?"
 
 @ASU_KIS_A:260 PLY d9d11b4d
-"Well... I peeked in at soccer club practice the other day, and it was really lively. Did you score?"
+"Tempo hari aku mengintip latihan klub sepak bola. Suasananya ramai sekali. Apa kamu mencetak gol?"
 
 @ASU_KIS_A:261 ASU dcb8aac6
-"{V0304}{W12}Oh,{W32} you saw?{W45} {Fe3}Then{W17} did you see me land the Asuka Turn too?{F2}{Ec}"
+"Oh{V0304}{W12}, kamu{W32} melihatnya{W45}?{Fe3} Kalau{W17} begitu, kamu juga melihatku berhasil melakukan Putaran Asuka{F2}{Ec}?"
 
 @ASU_KIS_A:262 PLY f596f20c
-"Huh? You did?"
+"Hah? Kamu berhasil?"
 
 @ASU_KIS_A:263 ASU 37ff3887
-"{V0305}{W10}Oh...{W73} you didn't see that part,{W30} {Ec}what a shame..."
+"{V0305}{W10}Oh...{W73} bagian itu tidak kamu lihat?{W30} {Ec}Sayang sekali..."
 
 @ASU_KIS_A:264 PLY abb98ab6
-"I see, you landed it... That's great."
+"Begitu, kamu berhasil melakukannya... Hebat."
 
 @ASU_KIS_A:265 ASU b5bbb1e2
-"{V0306}Yeah!"
+"{V0306}Iya!"
 
 @ASU_KIS_A:266 ASU 457ad734
-"{V0307}{W12}Everyone was surprised.{W25} {Ec}They said it was amazing."
+"{V0307}{W12}Semua orang terkejut. {W25}Katanya{Ec} gerakannya hebat."
 
 @ASU_KIS_A:267 ASU b8f8d1ea
-"{V0308}{W18}So I told them.{W65} {Fe2m3}I said I{W5} managed it{W5} thanks to you, {Nm}."
+"{V0308}{W18}Jadi aku bilang{W65}{Fe2m3}, aku{W5} berhasil {W5}berkat kamu, {Nm}."
 
 @ASU_KIS_A:268 PLY 5a0a97d6
-"What?! You said that?"
+"Apa?! Kamu bilang begitu?"
 
 @ASU_KIS_A:269 ASU eb494fe1
-"{V0309}Was that bad?"
+"{V0309}Memangnya itu buruk?"
 
 @ASU_KIS_A:270.1 - 64f55f58
-{Ti0}- No, it's fine...／- No, I'm happy／- Everyone's going to be jealous...
+{Ti0}- Tidak, tidak apa-apa...／- Tidak, aku senang／- Semua orang akan iri...
 
 @ASU_KIS_A:271 PLY 0a56d179
-"No, it's fine... What I did was only a tiny thing, so you didn't need to say anything..."
+"Tidak, tidak apa-apa... Yang kulakukan cuma hal kecil, jadi kamu tidak perlu bilang apa-apa..."
 
 @ASU_KIS_A:272 ASU 3641c1c8
-"{V0310}{W12}N{W2}o{W2}.{W42} {Eo}I want to tell everyone{W40} the Asuka Turn was born from{W6} me{W6} and {Nm},{W28} {Fe2}the{W3} two of{W5} us{W6} together,{W35} {W5}
+"{V0310}{W12}Tidak{W2}...{W2}.{W42} {Eo}Aku ingin bilang kepada semua orang{W40} bahwa Putaran Asuka lahir{W6} dari{W6} aku dan {Nm},{W28} {Fe2}kami{W3} berdua{W5} bekerja{W6} bersama-sama,{W35} {W5}
 
 @ASU_KIS_A:273 PLY 72c54e75
-"No, I'm happy."
+"Tidak, aku senang."
 
 @ASU_KIS_A:274 ASU 749fb534
-"{V0311}{W12}Really?{W20} {Ec}Good.{W3}{W3}"
+"{V0311}{W12}Benarkah? Syukurlah{W20}{Ec}.{W3}{W3}"
 
 @ASU_KIS_A:275 ASU 215aef4c
-"{V0312}{W12}I{W54} want to tell everyone{W35} the Asuka Turn was{W6} born{W6} from{W8} me and {Nm},{W23} {Fe2}the{W3} two of us,{W33} {W3}together."
+"{V0312}{W12}Aku{W54} ingin memberi tahu semua orang{W35} kalau Putaran Asuka{W6} lahir{W6} dari{W8} aku dan {Nm},{W23} {Fe2}kami{W3} berdua,{W33} {W3}bersama-sama."
 
 @ASU_KIS_A:276 PLY e9bf03f5
-"Everyone's going to be jealous..."
+"Semua orang pasti iri..."
 
 @ASU_KIS_A:277 ASU fc0bc11b
-"{V0313}{W12}Oh...{W45} {Ec}{W5}{F9}{Eo}sorry,{W5} was that{W3} a{W8} bother?"
+"{V0313}{W12}Oh...{W45} {Ec}{W5}{F9}{Eo}maaf,{W5} apa itu{W3} merepotkan?{W8}"
 
 @ASU_KIS_A:278 PLY ae3874ee
-"N-no, not at all."
+"T-tidak, sama sekali tidak."
 
 @ASU_KIS_A:279 PLY 653b0670
-"If it's fine with you, Sakino, then..."
+"Kalau Sakino tidak keberatan, aku..."
 
 @ASU_KIS_A:280 ASU 24b6871d
-"{V0314}{W12}You know...{W10}"
+"{V0314}{W12}Begini...{W10}"
 
 @ASU_KIS_A:281 ASU 2ec401d4
-"{V0315}{W12}I want to tell everyone{W48} the Asuka Turn was{W6} born{W6} from{W5} me and {Nm},{W28} {Fe2}the{W3} two of us,{W35} {W5}together."
+"{V0315}{W12}Aku ingin memberi tahu semua orang{W48} kalau Putaran Asuka{W6} lahir{W6} dari{W5} aku dan {Nm},{W28} {Fe2}kami{W3} berdua,{W35} {W5}bersama-sama."
 
 @ASU_KIS_A:282 ASU f846098f
-"{V0316}{W12}That it was born because I met you, {Nm}..."
+"{V0316}{W12}Putaran itu lahir karena aku bertemu denganmu, {Nm}..."
 
 @ASU_KIS_A:283 ASU e4db8c2d
 "{V0317}{Nm}..."
 
 @ASU_KIS_A:284 ASU 24539cbb
-"{V0318}{W12}I{W85} really am grateful{W5} to you, {Nm}..."
+"{V0318}{W12}Aku{W85} sungguh berterima kasih{W5} kepadamu, {Nm}..."
 
 @ASU_KIS_A:285 PLY 3f5903cd
-"It's nothing..."
+"Tidak apa-apa..."
 
 @ASU_KIS_A:286 ASU 5099cfe6
-"{V0319}{W18}No,{W3}{W3}{W63} {Eo}more{W3}{W3} than gratitude...{W79} something{W3}{W3} deeper...{W103} {Fe6}Maybe a feeling{W62} I never{W3} knew{W3} is{W105} {Ec}why I watch you{W60} like this.{W3}"
+"{V0319}{W18}Bukan,{W3}{W3}{W63} {Eo}lebih{W3}{W3} dari sekadar rasa terima kasih...{W79} ada sesuatu{W3}{W3} yang lebih dalam...{W103} {Fe6}Mungkin perasaan{W62} yang tak pernah{W3} kukenal{W3} inilah{W105} {Ec}alasan aku memandangmu{W60} seperti ini.{W3}"
 
 @ASU_KIS_A:287 ASU 4da70c3e
-"{V0320}{W12}Yeah,{W75} nobody{W8} is{W5} watching{W5}...{W28} right?"
+"{V0320}{W12}Iya,{W75} tidak ada yang{W8} sedang{W5} melihat...{W5} kan?{W28}"
 
 @ASU_KIS_A:288 PLY bb7e51c0
-"W-what's wrong?"
+"A-ada apa?"
 
 @ASU_KIS_A:289 ASU 31b41235
-"{V0321}{W15}Coach...{W95} teach me..."
+"{V0321}{W15}Pelatih...{W95} ajari aku..."
 
 @ASU_KIS_A:290 ASU 1db38a9f
-"{V0322}{W12}I{W6}...{W95} don't know what to say{W63} at a time like this..."
+"{V0322}{W12}Aku{W6}...{W95} tidak tahu harus berkata apa{W63} saat seperti ini..."
 
 @ASU_KIS_A:291 PLY 7cb658b8
-"Huh...?"
+"Hah...?"
 
 @ASU_KIS_A:292 ASU 71095de4
-"{V0323}{W15}Kiss...{W80} me..."
+"{V0323}{W15}Cium...{W80} aku..."
 
 @ASU_KIS_A:293 PLY 6783394f
-"Are you sure?"
+"Kamu yakin?"
 
 @ASU_KIS_A:294 ASU 505e02de
-"{V0324}Yeah..."
+"{V0324}Iya..."
 
 @ASU_KIS_A:302 ASU a72c986a
 "{V0325}{W12}Ah..."
@@ -668,331 +668,331 @@
 (Sakino...)
 
 @ASU_KIS_A:304 PLY 6b61b5d4
-(I really do...)
+(Aku memang...)
 
 @ASU_KIS_A:305 PLY bbbb75f4
-(She smells like the pool...)
+(Aromanya seperti kolam renang...)
 
 @ASU_KIS_A:306 PLY 94b27436
-(She smells like the schoolyard...)
+(Aromanya seperti halaman sekolah...)
 
 @ASU_KIS_A:309 ASU 2fa53f52
 "{V0326}{W23}...{W23}..."
 
 @ASU_KIS_A:310 ASU 472ab7c3
-"{V0327}{W12}Hehe,{W90} {Eo}we{W5} kissed...{W47} didn't{W5} we?{W32}"
+"{V0327}{W12}Hehe,{W90} {Eo}kita{W5} sudah berciuman...{W47} ya{W5} kan?{W32}"
 
 @ASU_KIS_A:311 PLY bad3355d
-"Yeah..."
+"Iya..."
 
 @ASU_KIS_A:312 ASU 6aa7bc59
 "{V0328}{W20}...{W20}..."
 
 @ASU_KIS_A:313 ASU cba3f05e
-"{V0329}{W13}Heh,{W148} {F3}{Eo}somehow{W3} it's{W5} more{W3} embarrassing{W60} {Fe8}afterward{W3} than{W5} before."
+"{V0329}{W13}Heh,{W148} {F3}{Eo}entah kenapa{W3} setelahnya{W5} terasa{W3} lebih{W60} memalukan{Fe8}daripada sebelumnya{W3}{W5}."
 
 @ASU_KIS_A:314 PLY 511b320d
-"Y-yeah."
+"I-iya."
 
 @ASU_KIS_A:315 ASU 1f71f504
 "{V0330}{W12}...{W3}..."
 
 @ASU_KIS_A:316 ASU 6a7b4bd0
-"{V0331}{W18}Come{W5} on...{W60} say{W3} something,{W5} {Nm}."
+"{V0331}{W18}Ayolah{W5}... katakan{W60} sesuatu{W3},{W5} {Nm}."
 
 @ASU_KIS_A:317 PLY 16731cdc
-"Y-you first..."
+"K-kamu dulu..."
 
 @ASU_KIS_A:318 ASU da122f7f
-"{V0332}...Hehe,{W65} {Eo}this{W8} feels{W8} kind{W8} of{W3} weird.{W3}{W3}{W5}{W5}"
+"{V0332}...Hehe,{W65} {Eo}rasanya{W8} agak{W8} aneh{W8} juga{W3}, ya.{W3}{W3}{W5}{W5}"
 
 @ASU_KIS_A:319 PLY 03ebb905
-"Hahaha, yeah."
+"Hahaha, iya."
 
 @ASU_KIS_A:320 ASU 0279615e
-"{V0333}{W12}Hey,{W10} {Nm},{W35} are you free{W10} this weekend?"
+"{V0333}{W12}Hei,{W10} {Nm},{W35} akhir pekan ini{W10} kamu ada waktu?"
 
 @ASU_KIS_A:321 PLY 9d23c296
-"Yeah, I'm free. Why?"
+"Iya, aku ada waktu. Kenapa?"
 
 @ASU_KIS_A:322 ASU a6834e5a
-"{V0334}{W12}Then{W28} {F3}{F}want to go{W3} to{W3} the{W3} beach{W3} with me?{W48} There's a beach volleyball tournament."
+"{V0334}{W12}Kalau begitu{W28} {F3}{F}mau pergi{W3} ke{W3} pantai{W3} bersamaku{W3}?{W48} Ada turnamen voli pantai."
 
 @ASU_KIS_A:323 PLY a96e2e23
-"Beach volleyball? I've never played."
+"Voli pantai? Aku belum pernah bermain."
 
 @ASU_KIS_A:325 ASU f5ef1248
-"{V0335}{W8}It's{W3} fine{W5}.{W27} {Fe3}Tournament{W3} or not,{W3} {W10}it's{W3} just{W2} an event{W2} for boy-girl{W5} pairs.{W5} {W50}{F2}{Ec}The{W5} prize{W3} is{W18} an{W3} Okinawa{W3} trip{W3} for{W3} two{W3}!"
+"{V0335}{W8}Tidak{W3} masalah{W5}.{W27} {Fe3}Ini turnamen{W3} atau bukan,{W3} {W10}ini{W3} cuma{W2} acara{W2} untuk pasangan{W5} cowok dan cewek.{W5} {W50}{F2}{Ec}Hadiah{W5}nya{W3} adalah{W18} perjalanan{W3} ke{W3} Okinawa{W3} untuk{W3} berdua{W3}!"
 
 @ASU_KIS_A:326 PLY 987b6781
-"An Okinawa trip for two?! Th-that means, just the two of us?!"
+"Liburan berdua ke Okinawa?! B-berarti cuma kita berdua?!"
 
 @ASU_KIS_A:327 ASU da9fe186
-"{V0336}{W12}If we{W3} win, yeah.{W45} {Sp}{Ec}{W5}{F7}{Eo}I don't{W5} think we will, though..."
+"{V0336}{W12}Kalau kita{W3} menang, iya.{W45} {Sp}{Ec}{W5}{F7}{Eo}Tapi kurasa{W5} kita tidak akan menang..."
 
 @ASU_KIS_A:328 PLY 7c10e64e
-"N-no, you never know until we try! Let's do our best! We're totally winning!"
+"T-tidak, kita tidak akan tahu sebelum mencoba! Ayo berusaha sebaik mungkin! Kita pasti menang!"
 
 @ASU_KIS_A:329 ASU 35f0f43d
-"{V0337}{W12}Ahaha,{W45} {Eo}that's{W10} the{W10} spirit!"
+"{V0337}{W12}Ahaha,{W45} {Eo}begitu{W10} dong{W10} semangatnya!"
 
 @ASU_KIS_A:330 ASU e0953b21
-"{V7905}{W10}Then,{W27} Sunday,{W33} 9{W1} a.m.{W33} in{W1} front{W2} of{W3} the{W3} station?{W15} Does that work?"
+"{V7905}{W10}Kalau begitu,{W27} hari Minggu,{W33} pukul 9{W1} pagi{W33} di{W1} depan{W2} stasiun{W3}?{W3} Bagaimana?{W15}"
 
 @ASU_KIS_A:331 PLY a8f1e068
-"Okay. Got it."
+"Oke. Mengerti."
 
 @ASU_KIS_A:333 ASU f140ccf1
-"{V0339}{W12}Hehe,{W68} I'm{W5} looking{W5} forward{W3} to it.{W70} {F2}{Ec}See you."
+"{V0339}{W12}Hehe,{W68} aku{W5} sudah{W5} tidak sabar{W3} menantikannya.{W70} {F2}{Ec}Sampai jumpa."
 
 @ASU_KIS_A:334 PLY c75c06d3
-"Yeah, see you."
+"Iya, sampai jumpa."
 
 @ASU_KIS_A:335 ASU db59ba84
-"{V0344}{W12}Hey, {Nm}."
+"{V0344}{W12}Hei, {Nm}."
 
 @ASU_KIS_A:336 ASU 0e8edd74
-"{V0345}{W12}I can't wait{W33} for the beach!"
+"{V0345}{W12}Aku sudah tidak sabar{W33} pergi ke pantai!"
 
 @ASU_KIS_A:337 ASU 492f6439
-"{V0346}{W12}Let's do our best{W3} and win the{W3} beach volleyball."
+"{V0346}{W12}Ayo berusaha sebaik mungkin{W3} dan menangkan{W3} voli pantai!"
 
 @ASU_KIS_A:338 PLY e3f8be68
-"Yeah, let's."
+"Iya, ayo."
 
 @ASU_KIS_A:339 ASU 77c5ae60
-"{V0347}{W15}Still...{W35} {Ec}{W5}{F7}{Eo}if{W2} it{W2} were{W2} beach{W2} soccer,{W2} I'm{W2} sure{W5} we{W5} could{W3} definitely{W3} win."
+"{V0347}{W15}Tapi...{W35} {Ec}{W5}{F7}{Eo}kalau{W2} ini{W2} sepak bola{W2} pantai,{W2} aku{W2} yakin{W2} kita{W5} pasti{W5} menang{W3} dengan mudah{W3}"
 
 @ASU_KIS_A:340 ASU 84456f8b
-"{V0348}{W10}But{W15} I'm{W3} pretty{W3} good{W3} at{W8} volleyball in{W3} gym{W3} class too,{W10} {Fe2}so I think we can{W5} go pretty{W3} far.{W5}"
+"{V0348}{W10}Tapi{W15} aku{W3} juga{W3} cukup{W3} jago{W8} bermain voli saat{W3} pelajaran{W3} olahraga,{W10} {Fe2}jadi kurasa kita bisa{W5} melaju cukup{W3} jauh.{W5}"
 
 @ASU_KIS_A:341 PLY 626b30ba
-"If we win, it's Okinawa... I want to go."
+"Kalau menang, kita bisa ke Okinawa... Aku ingin sekali pergi."
 
 @ASU_KIS_A:342 ASU 1cdd67ae
-"{V0349}{W12}Hehe,{W30} {Eo}let's{W3} do{W3} our{W3} best."
+"{V0349}{W12}Hehe,{W30} {Eo}ayo{W3} berusaha{W3} sebaik{W3} mungkin."
 
 @ASU_KIS_A:343 ASU ca673dc4
-"{V0350}{W12}See you, {Nm}."
+"{V0350}{W12}Sampai jumpa, {Nm}."
 
 @ASU_KIS_A:344 PLY e03a6130
-"Yeah, see you."
+"Iya, sampai jumpa."
 
 @ASU_KIS_A:345 ASU 2542fdc5
-"{V5064}{W12}What?"
+"{V5064}{W12}Apa?"
 
 @ASU_KIS_A:346 PLY 3f0ee07d
-"Sorry I couldn't make it last weekend... If it's okay, want to go to the beach this time?"
+"Maaf aku tidak bisa datang akhir pekan lalu... Kalau kamu tidak keberatan, mau pergi ke pantai kali ini?"
 
 @ASU_KIS_A:347 ASU ff507622
 "{V5065}Ah..."
 
 @ASU_KIS_A:348 PLY 7c690bc5
-"...But the beach volleyball tournament is already over, so there's nothing we can do, right?"
+"...Tapi turnamen voli pantainya sudah selesai, jadi tidak ada yang bisa kita lakukan, kan?"
 
 @ASU_KIS_A:349 ASU 43475d2f
-"{V5066}{W12}Actually,{W3} that's...{W3}{W3}"
+"{V5066}{W12}Sebenarnya,{W3} itu...{W3}{W3}"
 
 @ASU_KIS_A:350 ASU 38ccae73
-"{V5067}{W10}I heard the wind was too strong{W10} for{W3} beach{W3} volleyball,{W50} {F3}so{W3} the{W3} tournament{W3} got{W3} postponed{W3} by{W5} a week."
+"{V5067}{W10}Kudengar anginnya terlalu kencang{W10} untuk{W3} voli{W3} pantai,{W50} {F3}jadi{W3} turnamen{W3}nya{W3} ditunda{W3} selama{W3} seminggu{W5}."
 
 @ASU_KIS_A:351 PLY e957e661
-"Oh, really?!"
+"Oh, benarkah?!"
 
 @ASU_KIS_A:352 ASU 05db48b2
-"{V5068}{W12}Yeah.{W30} Lucky, right?"
+"{V5068}{W12}Iya.{W30} Kebetulan sekali, ya?"
 
 @ASU_KIS_A:353 ASU c77dd088
-"...{Nm}, {V5069}{W8}can{W6} you{W3} definitely{W3} make{W3} it{W5} this{W5} weekend?"
+"...{Nm}, {V5069}{W8}akhir pekan ini{W6} kamu{W3} benar-benar{W3} bisa{W3} datang{W5} kan{W5}?"
 
 @ASU_KIS_A:354 PLY aa84666c
-"Of course! I'll definitely be there!"
+"Tentu! Aku pasti datang!"
 
 @ASU_KIS_A:355 ASU 385a15b9
-"{V5070}{W12}Then{W30} let's do our best and win."
+"{V5070}{W12}Kalau begitu{W30} ayo berusaha sebaik mungkin dan menang."
 
 @ASU_KIS_A:356 PLY 6010a92c
-"Great... Then, Sunday at 9, meet in front of the station?"
+"Bagus... Kalau begitu, hari Minggu pukul 9, kita bertemu di depan stasiun?"
 
 @ASU_KIS_A:357 ASU fb190ff9
-"{V5071}{W13}Okay."
+"{V5071}{W13}Oke."
 
 @ASU_KIS_A:358 ASU 6ca834a8
-"{V5072}{W12}Hehe,{W13} I'm{W3} looking{W3} forward{W3} to it.{W30} {Ec}See you."
+"{V5072}{W12}Hehe,{W13} aku{W3} sudah{W3} tidak sabar{W3} menantikannya.{W30} {Ec}Sampai jumpa."
 
 @ASU_KIS_A:359 ASU 5c63c9aa
-"{V5073}{W12}What?"
+"{V5073}{W12}Apa?"
 
 @ASU_KIS_A:360 PLY bf929ece
-"I couldn't make it last weekend, but if you're okay with it, want to go to the beach with me this weekend?"
+"Aku tidak bisa datang akhir pekan lalu, tapi kalau kamu tidak keberatan, mau pergi ke pantai akhir pekan ini?"
 
 @ASU_KIS_A:361 ASU ce620a0c
 "{V5074}{W13}Ah..."
 
 @ASU_KIS_A:362 ASU 0a3c1d2b
-"{V5075}{W12}Sorry,{W25} I couldn't go{W6} last time{W3} because{W6} of{W3} my schedule...{W8}"
+"{V5075}{W12}Maaf,{W25} aku tidak bisa pergi{W6} terakhir kali{W3} karena{W6} jadwalku{W3}...{W8}"
 
 @ASU_KIS_A:363 PLY 50f2557e
-"Don't worry about it."
+"Tidak perlu dipikirkan."
 
 @ASU_KIS_A:364 PLY 7465af32
-"Oh... but the beach volleyball tournament is over, so is there any point in going to the beach now?"
+"Oh... tapi turnamen voli pantainya sudah selesai, jadi apa masih ada gunanya pergi ke pantai?"
 
 @ASU_KIS_A:365 ASU e4b9de97
-"{V5076}{W12}Actually,{W6} that's...{W3}{W3}"
+"{V5076}{W12}Sebenarnya,{W6} itu...{W3}{W3}"
 
 @ASU_KIS_A:366 ASU 92857be8
-"{V5077}{W10}I heard the wind was too{W5} strong{W15} for{W3} beach{W3} volleyball,{W37} {F3}so{W3} the{W3} tournament{W3} got{W3} postponed{W3} by{W3} a{W5} week."
+"{V5077}{W10}Kudengar anginnya terlalu{W5} kencang{W15} untuk{W3} voli{W3} pantai,{W37} {F3}jadi{W3} turnamen{W3}nya{W3} ditunda{W3} selama{W3} satu{W3} minggu{W5}."
 
 @ASU_KIS_A:367 ASU 16dd91e5
-"{V5078}{W12}Yeah.{W30} {Eo}Lucky, right?"
+"{V5078}{W12}Iya.{W30} {Eo}Kebetulan sekali, ya?"
 
 @ASU_KIS_A:368 PLY b11e2022
-"Then let's go this weekend, shall we?"
+"Kalau begitu, akhir pekan ini kita pergi, ya?"
 
 @ASU_KIS_A:369 ASU f7775385
-"{V5079}{W12}Yeah!{W3} I want to!"
+"{V5079}{W12}Iya!{W3} Aku mau!"
 
 @ASU_KIS_A:370 ASU 37fe7236
-"{V5080}{W12}Yeah,{W3} sure."
+"{V5080}{W12}Iya,{W3} tentu."
 
 @ASU_KIS_A:371 ASU d6457c78
-"{V5081}{Ec}{W10}Hehe,{W25} {Eo}I'm looking{W3} forward to it."
+"{V5081}{Ec}{W10}Hehe,{W25} {Eo}aku sudah tidak sabar{W3} menantikannya."
 
 @ASU_KIS_A:372 ASU 7aeb8a16
-"{V5082}{W12}See you."
+"{V5082}{W12}Sampai jumpa."
 
 @ASU_KIS_A:373 ASU 9b356390
-"{V0351}{W12}What?"
+"{V0351}{W12}Apa?"
 
 @ASU_KIS_A:374 PLY f052aaf1
-"Well... how do I put this..."
+"Hmm... bagaimana mengatakannya..."
 
 @ASU_KIS_A:375 ASU 6a498f89
 "{V0352}{W15}Hm?"
 
 @ASU_KIS_A:376 PLY e058c151
-(Sakino... Should I tell her how I feel now...?)
+(Sakino... Apa sekarang aku harus mengungkapkan perasaanku...?)
 
 @ASU_KIS_A:377 PLY 56418a99
-(Surely Sakino feels the same about me...)
+(Sakino pasti merasakan hal yang sama terhadapku...)
 
 @ASU_KIS_A:378 PLY bda9b3fd
-(...But she's someone special, aiming for the pro league in Italy...)
+(...Tapi dia orang istimewa yang bercita-cita bermain di liga profesional Italia...)
 
 @ASU_KIS_A:379 PLY 35fef354
-(And I'm just an ordinary guy you could find anywhere... We're not a match, are we?)
+(Sedangkan aku hanya pria biasa yang bisa ditemukan di mana saja... Kami tidak sepadan, ya?)
 
 @ASU_KIS_A:380 PLY 2511d282
-(But just watching over her... I can't...)
+(Tapi kalau hanya terus mengawasinya... aku tidak sanggup...)
 
 @ASU_KIS_A:381 ASU 11038f62
-"{V0353}{W12}Hey, {Nm}."
+"{V0353}{W12}Hei, {Nm}."
 
 @ASU_KIS_A:382 PLY c7f32ff4
-"Ah... W-what?"
+"Ah... A-ada apa?"
 
 @ASU_KIS_A:383 ASU 2fa7d2c6
-"{V0354}{W12}The school{W3} festival{W3} is{W3} coming{W3} up soon.{W40} What are you doing, {Nm}?"
+"{V0354}{W12}Festival{W3} sekolah{W3} sebentar lagi{W3} akan{W3} tiba.{W40} Kamu akan melakukan apa, {Nm}?"
 
 @ASU_KIS_A:384 PLY 10ae27b8
-"I haven't decided yet. Why?"
+"Aku belum memutuskan. Kenapa?"
 
 @ASU_KIS_A:385 ASU a48ec065
-"{V0355}{W12}I see.{W75} Then{W15} want to cheer{W3} on{W3} the soccer club{W3} together?"
+"{V0355}{W12}Begitu.{W75} Kalau begitu{W15} mau menyemangati{W3} klub{W3} sepak bola{W3} bersamaku?"
 
 @ASU_KIS_A:386 PLY d00b36d9
-"Cheer?"
+"Bersorak?"
 
 @ASU_KIS_A:387 ASU 38f700d9
-"{V0356}{W12}Yeah.{W60} Kibito{W3} Commercial,{W3} a top-eight{W3} national{W3} power,{W20} {W3}{W5}is{W5} coming{W5} for{W3} an{W5} invitational{W6} match."
+"{V0356}{W12}Iya.{W60} Kibito{W3} Commercial,{W3} salah satu{W3} tim terkuat{W3} di tingkat nasional,{W20} {W3}{W5}akan datang{W5} untuk{W5} berlaga{W3} dalam{W5} pertandingan undangan{W6}."
 
 @ASU_KIS_A:388 PLY d4cd3c17
-"Oh, right, the soccer club plays a match at the school festival every year, doesn't it?"
+"Oh, benar, setiap tahun klub sepak bola bertanding di festival sekolah, ya?"
 
 @ASU_KIS_A:389 ASU 46e0510b
-"{V0357}{W12}Yeah."
+"{V0357}{W12}Iya."
 
 @ASU_KIS_A:390 ASU a509d3d2
-"{V0358}{W10}This{W3} year's{W3} opponent{W3} is{W3} especially{W3} strong,{W25} so{W3} everyone's{W5} fired up."
+"{V0358}{W10}Lawan{W3} kami{W3} tahun{W3} ini{W3} sangat{W3} kuat,{W25} jadi{W3} semua orang{W5} bersemangat."
 
 @ASU_KIS_A:391 PLY 551f3675
-"I see. ...But cheer together? Can't you play, Sakino?"
+"Begitu... Tapi kita menyemangati mereka bersama? Kamu tidak bisa bermain, Sakino?"
 
 @ASU_KIS_A:392 ASU 1a721c49
-"{V0359}{W12}Oh,{W30} {Ec}me?{W6} No{W5} way!{W35} {Eo}It's not official,{W3}{W3}{W3}{W15} but{W5} it's a match{W3} against a{W3} powerhouse team.{W3}{W28} {F8}I can't play..."
+"{V0359}{W12}Oh,{W30} {Ec}aku?{W6} Tidak{W5} mungkin!{W35} {Eo}Ini bukan pertandingan resmi,{W3}{W3}{W3}{W15} tapi{W5} ini pertandingan{W3} melawan{W3} tim yang sangat kuat.{W3}{W28} {F8}Aku tidak bisa bermain..."
 
 @ASU_KIS_A:393 PLY 308d3155
-"I see... That's too bad."
+"Begitu... Sayang sekali."
 
 @ASU_KIS_A:394 ASU b06eb1e4
-"{V0360}{W15}B{W8}ut{W8}...{W63} if I got{W3} to play,{W5} {Ec}{W5}{Fe3}{Eo}I'd be so happy.{W77} {W1}Maybe{W1} I{W2} won't{W2} measure up,{W30} {Fe2}but I want to{W3} test{W3} my{W5} strength{W6}..."
+"{V0360}{W15}T{W8}api{W8}...{W63} kalau aku bisa{W3} ikut bermain{W5} {Ec}{W5}{Fe3}{Eo}aku pasti senang.{W77} {W1}Mungkin{W1} aku{W2} tidak{W2} akan cukup bagus,{W30} {Fe2}tapi aku ingin{W3} menguji{W3} kekuatanku{W5}...{W6}"
 
 @ASU_KIS_A:395 PLY 7f268c9c
-"I get it. I'll cheer for you."
+"Aku mengerti. Aku akan menyemangatimu."
 
 @ASU_KIS_A:396 ASU 02b9d909
-"{V0361}{W15}Thank you..."
+"{V0361}{W15}Terima kasih..."
 
 @ASU_KIS_A:398 ASU ac9180cb
-"{V0362}{W12}I{W10}...{W90} if you're{W3} watching{W3} over me, {Nm},{W45} I feel like I can do anything..."
+"{V0362}{W12}Aku{W10}...{W90} kalau kamu{W3} terus mengawasiku{W3}, {Nm},{W45} rasanya aku bisa melakukan apa pun..."
 
 @ASU_KIS_A:399 PLY 5e807dfd
-(Watching over her... huh...)
+(Menjaganya, ya...)
 
 @ASU_KIS_A:400 ASU 06e0f626
-"{V0363}{W12}Hey,{W120} hold me tight.{W110} So I'll{W6} find{W10} my{W3} courage.{W70} {F9}{Eh}So I... {W50}won't lose..."
+"{V0363}{W12}Hei,{W120} peluk aku erat-erat.{W110} Dengan begitu aku{W6} bisa{W10} menemukan{W3} keberanianku.{W70} {F9}{Eh}Jadi aku... {W50}tidak akan kalah..."
 
 @ASU_KIS_A:405 PLY 4fc31779
-"You can do it, Sakino. Do your best."
+"Kamu pasti bisa, Sakino. Semangat."
 
 @ASU_KIS_A:406 ASU df09063d
-"{V0364}{W12}Yeah..."
+"{V0364}{W12}Iya..."
 
 @ASU_KIS_A:410 ASU 4d89b03f
-"{V0365}{W13}Thank you, {Nm}."
+"{V0365}{W13}Terima kasih, {Nm}."
 
 @ASU_KIS_A:411 ASU ba2be53f
-"{V0366}...{W10}Well,{W20} I'm{W11} going now."
+"{V0366}...{W10}Kalau begitu,{W20} aku{W11} pergi dulu."
 
 @ASU_KIS_A:412 PLY 1a17a932
-"Okay. I'll always be watching over you."
+"Oke. Aku akan selalu mengawasimu."
 
 @ASU_KIS_A:413 ASU 0d97c33d
-"{V0367}Thanks!"
+"{V0367}Terima kasih!"
 
 @ASU_KIS_A:414 PLY 829182a9
-(Is this... really okay...?)
+(Apa ini... benar-benar tidak masalah...?)
 
 @ASU_KIS_A:415 ASU b730af0c
-"{V0368}{W12}What?"
+"{V0368}{W12}Apa?"
 
 @ASU_KIS_A:416 PLY abfec4d3
-"I hope you get to play in the match. I'm cheering for you."
+"Semoga kamu bisa bermain di pertandingan nanti. Aku akan menyemangatimu."
 
 @ASU_KIS_A:417 ASU a16aa287
-"{V0369}{W12}Thanks.{W35} {Ec}{W5}{F9}{Eo}...But{W20} I probably won't get to play."
+"{V0369}{W12}Terima kasih.{W35} {Ec}{W5}{F9}{Eo}...Tapi{W20} sepertinya aku tidak akan bisa bermain."
 
 @ASU_KIS_A:418 ASU f092aa75
-"{V0370}{W12}As long as{W3} everyone does their best{W6} for my share too,{W30}{W10} {Ec}that's enough for me."
+"{V0370}{W12}Asalkan{W3} semua orang berusaha sebaik mungkin{W6} untuk menggantikanku,{W30}{W10} {Ec}itu sudah cukup bagiku."
 
 @ASU_KIS_A:419 ASU e157c1b7
-"{V0371}...{W10}But you know,{W60} {Ec}{W5}{F7}{Eo}when I think about what if I{W3} did play,{W30} {Ec}my heart pounds."
+"{V0371}...{W10}Tapi tahu tidak,{W60} {Ec}{W5}{F7}{Eo}saat membayangkan seandainya aku{W3} benar-benar bermain,{W30} {Ec}jantungku berdebar kencang."
 
 @ASU_KIS_A:420 ASU 267786b8
-"{V0372}{W12}I want to{W3} try{W5} the{W3} Asuka{W3} Turn{W5} we perfected together,{W25} {Nm},{W30} {Fe8}on Kibito Commercial."
+"{V0372}{W12}Aku ingin{W3} mencoba{W5} Putaran{W3} Asuka{W3} yang{W5} kita sempurnakan bersama,{W25} {Nm},{W30} {Fe8}melawan Kibito Commercial."
 
 @ASU_KIS_A:421 PLY 0275bd8a
-"...It'll work, for sure. I'm cheering for you."
+"...Pasti bisa. Aku akan menyemangatimu."
 
 @ASU_KIS_A:422 ASU 09bb140c
-"{V0373}{W12}Yeah,{W30} thank you."
+"{V0373}{W12}Iya,{W30} terima kasih."
 
 @ASU_KIS_A:423 ASU 6e38e0d9
-"{V0374}{W12}Well, I'm{W6} off,{W5} okay?"
+"{V0374}{W12}Kalau begitu, aku{W6} pergi{W5}, ya?"
 
 @ASU_KIS_A:424 ASU 7244f621
-"{V0375}{W12}During{W3} the match,{W56} stay by my side!"
+"{V0375}{W12}Selama{W3} pertandingan nanti,{W56} tetaplah di sisiku!"
 
 @ASU_KIS_A:425 PLY 98adcd37
-"Hey, welcome to the No Way House. Yeah, it's KIS A."
+"Hei, selamat datang di No Way House. Ya, ini KIS A."
