@@ -1,0 +1,56 @@
+# MAO_TEN -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@MAO_TEN:37 MAO a015d29b
+"{Nn}, {V0058}pagi!"
+
+@MAO_TEN:39 PLY 412e0586
+"Oh, pagi, Mao."
+
+@MAO_TEN:44 MAO 00aa1ff2
+"{V0059}Fufu, {W25}{Eo}sampai nanti~!"
+
+@MAO_TEN:48 MAO dcc7cc86
+"{V0060}Oh, {W10}pagi, {Nn}."
+
+@MAO_TEN:49 PLY 4903851a
+"Panas lagi hari ini."
+
+@MAO_TEN:50 MAO 25db0076
+"{V0061}Iya banget~,{W25}{Sp} aku benci~."
+
+@MAO_TEN:51 MAO e2cf914f
+"{V0062}{W5}Pagi, {Nn}."
+
+@MAO_TEN:52 PLY 76c31c3a
+"Oh, Mao, pagi."
+
+@MAO_TEN:53 MAO 75685857
+"{V0063}Panas lagi hari ini~!"
+
+@MAO_TEN:54 PLY 851b6dc4
+"Iya."
+
+@MAO_TEN:56 MAO d75cd059
+"{V0064}{Fm4}Baru berangkat ke sekolah sudah{W3} basah kuyup keringetan~, {W15}yaelah."
+
+@MAO_TEN:57 PLY 1b758669
+"Haha, iya."
+
+@MAO_TEN:58 MAO 975cf819
+"{V0065}Pagi... {Eo}{Nn}."
+
+@MAO_TEN:59 PLY abc97cdf
+"Oh, Mao, pagi!"
+
+@MAO_TEN:60 MAO 685bf930
+"{V0066}{Eh}Aaah, {W5}yaelah, {W15}{Sd}nggak usah teriak begitu.{W25} {Eo}Tekanan darahku rendah pagi-pagi begini, jadi badanku nggak enak...{Ec}"
+
+@MAO_TEN:61 PLY 67919fb4
+"O-oh, oke."
+
+@MAO_TEN:62 MAO 405ef763
+"{V0067}Sampai nanti~{Ec}"
+
+@MAO_TEN:63 PLY a11dced8
+"Hati-hati..."
