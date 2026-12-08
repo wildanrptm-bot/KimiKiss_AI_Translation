@@ -1,0 +1,167 @@
+# MAO_MST -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@MAO_MST:15 - 961bdeb8
+Kartu protagonis tersisa: 
+
+@MAO_MST:27 PLY 8c2a258e
+(Oh... itu Mao)
+
+@MAO_MST:30.1 - 8005e300
+{Ti0}- Bicara dengan Mao／- Jangan bicara dulu sekarang
+
+@MAO_MST:31 PLY 6174f1a7
+"Mao, lagi ngapain?"
+
+@MAO_MST:46 MAO b600556e
+"{Nn}."
+
+@MAO_MST:47 PLY e9f9f144
+"Ada waktu ngobrol sekarang?"
+
+@MAO_MST:48 MAO b46ca1f2
+"{V1498}Tentu, {W20}ada apa?"
+
+@MAO_MST:50 MAO 57423ec0
+"{V1499}Oh, {W15}maaf~, {W20}sekarang {W10}agak{E}{3} kurang pas waktunya."
+
+@MAO_MST:51 PLY 542af83a
+"Begitu..."
+
+@MAO_MST:54 MAO 092dcd7d
+"{V1500}{W10}Kalau begitu, {W5}sampai nanti."
+
+@MAO_MST:55 MAO 68598a90
+"{V1501}Ah, {W5}bukan, bukan.{W10} Sebentar lagi aku ganti baju."
+
+@MAO_MST:56 PLY 876a2929
+"Oh, begitu..."
+
+@MAO_MST:57 MAO 366782ac
+"{V1502}Sampai nanti."
+
+@MAO_MST:58 PLY 2fa2a1ab
+(Kubisa ngobrol dengan Mao lain waktu, ya...)
+
+@MAO_MST:69 MAO 9ea7c641
+"{W5}{V1503}Oh, {Nn}. {W15}{F3}Ada waktu?"
+
+@MAO_MST:71.1 - ebc8ac86
+{Ti0}- Iya, tentu／- Maaf, bukan sekarang
+
+@MAO_MST:72 PLY cf543578
+"Iya, tentu."
+
+@MAO_MST:73 MAO a4df0be1
+"{V1504}Kalau begitu, {W5}ngobrol sebentar? {W10}{F9}Kuung{W2} nggak ada kerjaan,{W10} {Ec}jadi bosen{W3}~"
+
+@MAO_MST:74 PLY 66aff371
+"Maaf, bukan sekarang."
+
+@MAO_MST:75 MAO 53b86a12
+"{V1505}{W5}Yaaah, {W25}beneran?{Ec}"
+
+@MAO_MST:77 MAO 566f77dd
+"{V1506}{W5}Kalau begitu{W10}, sampai nanti, {Nn}."
+
+@MAO_MST:78 PLY e03a6130
+"Iya, sampai nanti."
+
+@MAO_MST:79 PLY 15d8399b
+"Mao, ada waktu?"
+
+@MAO_MST:80 MAO f2ab8c33
+"{V1507}Tentu. {W20}Ada apa?"
+
+@MAO_MST:81 MAO 66d18cee
+"{V1508}Oh, {Nn}. {W20}Maaf~, {W30}aku agak{W5} sibuk{W5} sekarang. {W25}Lain waktu ya?"
+
+@MAO_MST:82 PLY 21458ef1
+"Oh... oke, sampai nanti."
+
+@MAO_MST:83 MAO ab7c2c78
+"{V1509}Oh, {Nn}. {W25}Bukan, bukan, {W25}sebentar lagi aku ganti baju."
+
+@MAO_MST:84 PLY 696225c1
+"Oh, oke."
+
+@MAO_MST:85 MAO 9bb89cb9
+"{V1510}Kalau begitu, {W20}sampai nanti."
+
+@MAO_MST:89 MAO e2b9239e
+"{V1511}Oh, {Nn}. {W20}{F2}Kalau kamu nggak sibuk, {W3}ngobrol sebentar?{Ec}"
+
+@MAO_MST:90.1 - 4a90b521
+{Ti0}- Iya, tentu／- Maaf, bukan sekarang
+
+@MAO_MST:91 MAO 524f3d58
+"{V1512}Fufu, {W15}mau bahas apa? {W30}Punya cerita bagus?"
+
+@MAO_MST:92 PLY 9130a981
+"Maaf, bukan sekarang."
+
+@MAO_MST:93 MAO a8594120
+"{V1513}{W3}Yaaah, {W30}beneran? {W35}Kelihatannya{W5} nganggur, kan..."
+
+@MAO_MST:94 PLY 2cc568e3
+"Maaf, cuma... ya gitu."
+
+@MAO_MST:96 MAO 6aa70705
+"{V1514}Begitu. {W40}Mau bagaimana lagi. {W30}{F9}{Eo}Yah, {W20}sampai nanti."
+
+@MAO_MST:97 MAO 8dde4a2d
+"{V1515}Oh, {Nn}.{F2}"
+
+@MAO_MST:98 PLY 0fec8c4a
+"Kalau kamu nggak sibuk, ngobrol sebentar?"
+
+@MAO_MST:101 MAO d69de15f
+"{V1516}Fufu, {W35}tentu. {W25}{Eo}Mau bahas apa?"
+
+@MAO_MST:103 MAO d883c7f3
+"{V1517}{W5}{W5}Maaf~, {W35}aku ingin ngobrol, tapi {W30}{Ec}aku agak{W5} ada{W3} urusan."
+
+@MAO_MST:104 MAO c6f1973c
+"{V1518}Lain waktu, {W20}ya?"
+
+@MAO_MST:105 PLY cc4af171
+"Oke."
+
+@MAO_MST:106 MAO 81f1650b
+"{V1519}{W35}Sampai nanti, {Nn}."
+
+@MAO_MST:107 MAO 65f3044a
+"{V1520}{W5}{W5}Maaf~, {W35}aku ingin ngobrol, tapi {W15}{Ec}{F6}harus ganti baju sekarang,{W5} atau telat{W5} pelajaran berikutnya.{Eo}"
+
+@MAO_MST:108 PLY c6ead430
+"Oh, iya..."
+
+@MAO_MST:109 MAO 301b9309
+"{V1521}Sampai nanti, {W20}ya?"
+
+@MAO_MST:110 MAO 688dcbaf
+"{V1522}{W35}Sampai nanti, {Nn}."
+
+@MAO_MST:115 MAO b4a1992d
+"{Nn}, {V1523}lagi ngapain?"
+
+@MAO_MST:116 PLY 1f572bcf
+"Oh, Mao."
+
+@MAO_MST:117 MAO f29e7850
+"{V1524}Kalau kamu nggak sibuk, {W5}ngobrol sebentar? {W5}Ayo."
+
+@MAO_MST:118.1 - 4a90b521
+{Ti0}- Iya, tentu／- Maaf, bukan sekarang
+
+@MAO_MST:119 MAO fe2422fe
+"{V1525}Fufu, {W30}makasih."
+
+@MAO_MST:120 MAO 48deb7ac
+"{V1526}Awww, {W15}beneran? {W35}{Ec}Itu membosankan..."
+
+@MAO_MST:121 PLY 6712d621
+"Membosankan katanya..."
+
+@MAO_MST:122 MAO fed4c331
+"{V1527}{W25}Yah sudahlah, {W10}oke.{W25} Sampai nanti{W15}."
