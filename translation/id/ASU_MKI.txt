@@ -1,0 +1,125 @@
+# ASU_MKI -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_MKI:49 ASU 898bd6b0
+"{V1355}Maaf,{W5}{W5}{W52} topik itu{W33} terlalu berat buatku.{Ec}"
+
+@ASU_MKI:52 ASU fce696f7
+"{V1356}Ahaha...{W10}{W5}{W50} Aku nggak paham kita sedang bahas apa...{F2}{Ec}"
+
+@ASU_MKI:53 ASU 0cbf0ae9
+"{V1357}Hmm...{W12}{W64} Topik{W1} begituan{W2} mungkin{W6} berat buatku..."
+
+@ASU_MKI:55 ASU 2048bdcd
+"{V1358}Maaf...{Sd}{W65} topik itu,{W50} nggak membosankan, ya?"
+
+@ASU_MKI:56 ASU f3411c0d
+"{V1359}Hei,{W10} daripada itu,{W30} ayo bahas yang lebih seru!"
+
+@ASU_MKI:58 ASU 4ac833b9
+"{V1360}H-hah?!{F8} Ya ampun! Berhenti bahas hal begituan."
+
+@ASU_MKI:59 ASU 7236ba51
+"{V1350}Hmm...{W5}{W70} Padahal kupikir topiknya kedengeran seru."
+
+@ASU_MKI:61 ASU 17b00a27
+"{V1351}Oh,{W10} begitu...{W60} Kedengeran topik yang bagus, tapi{W60} {F9}{Sp}aku lagi nggak mood..."
+
+@ASU_MKI:62 ASU 1f4205cf
+"{V1352}Aku memang rasa topiknya bagus,{W45} tapi {F3}{Ec}{Sp}bukan sekarang..."
+
+@ASU_MKI:63 ASU edae5959
+"{V1353}Hmm...{W10}{W62} Padahal kedengeran seru."
+
+@ASU_MKI:69 ASU 45f77cfe
+"{V1354}Apa?!{W40} {Fe9m6}{Sp}S-{W40}sekarang? Nggak bisa ngangkat topik itu sekarang..."
+
+@ASU_MKI:73 ASU 8eaa93a8
+"{V1373}Hah?!{W5} {F9}T-{W30}tiba-tiba bilang hal begituan..."
+
+@ASU_MKI:74 PLY 6c1b2754
+"M-maaf."
+
+@ASU_MKI:79 ASU 0d80b9d5
+"......"
+
+@ASU_MKI:80 ASU ca00502d
+"{V1645}K-{W20}kenapa?{W50} {F5}{B60}...Oh,{W35} jangan-jangan{W10} ada kotoran mata di mataku?!{W20}{S}{Ec}{Fe9m3} Tadi memang sempat ketiduran..."
+
+@ASU_MKI:81 PLY 1c80789b
+"B-bukan, bukan itu..."
+
+@ASU_MKI:82 ASU 8371ef4d
+"{V1646}{B0}{Sd}{Eo}{F4}Beneran?{W40} {Fe9m3}Kalau begitu{W10} kenapa?"
+
+@ASU_MKI:83 PLY b13e6efc
+"B-bukan, bukan apa-apa."
+
+@ASU_MKI:85 ASU c49fdd41
+"{V1647}Hmm...{W5}{W35} Aneh sekali..."
+
+@ASU_MKI:86 PLY a5ece806
+"Sakino."
+
+@ASU_MKI:87 ASU e5d71d61
+"{V1648}Apa?"
+
+@ASU_MKI:92 ASU 2bce8e7a
+"{V1649}K-{W40}kenapa kamu ketawa?{W60} {Fe4m3}...Oh,{W15} ada apa di wajahku?{Fe9m3}"
+
+@ASU_MKI:93 PLY ed921692
+"B-bukan, bukan itu..."
+
+@ASU_MKI:94 ASU 1a971509
+"{V1650}{F4}Terus kenapa?"
+
+@ASU_MKI:95 PLY 6e1f8bf0
+"Bukan, nggak masalah... Bukan apa-apa..."
+
+@ASU_MKI:96 ASU ebfb9d95
+"{V1651}...Beneran?"
+
+@ASU_MKI:98 ASU d89b6667
+"{V1652}Apa?"
+
+@ASU_MKI:100 ASU f08968d2
+"{V1653}......"
+
+@ASU_MKI:101 ASU 2801deef
+"{Nm}, {V1654}kalau kamu mau ke toilet,{W20}{B20}{Sp} kayanya sebaiknya jangan ditahan."
+
+@ASU_MKI:102 PLY 599cdb77
+(K-kok dia berpikir begitu...?)
+
+@ASU_MKI:108 ASU 75eb4f7e
+"{V1655}Hm?"
+
+@ASU_MKI:109 ASU 99137a09
+"{Nm}, {V1656}kenapa kamu pegang tanganku?"
+
+@ASU_MKI:110 PLY 6014b260
+"Ah... bukan, nggak ada alasan khusus, beneran..."
+
+@ASU_MKI:112 ASU 93e91260
+"{V1657}Begitu..."
+
+@ASU_MKI:113 ASU cc67229c
+"{V1658}...Hei,{W15} bisa dilepas?{W35} Susah{W5} bicara kalau begini."
+
+@ASU_MKI:114 PLY 9ee89583
+"I-iya, kamu benar, hahaha..."
+
+@ASU_MKI:115 ASU a0ae417a
+"{V1361}Maaf...{W5}{W45} Bicara{W1} denganku,{W10} {F9}rasanya membosankan, ya?"
+
+@ASU_MKI:117 PLY c95d71b5
+(Percakapannya nggak jalan... Butuh topik yang lebih cocok untuk Sakino...)
+
+@ASU_MKI:118 ASU 76854210
+"{V1362}Hmm...{W5}{W10}{W60} Percakapannya agak datar, ya?"
+
+@ASU_MKI:119 PLY fec6c656
+"K-kamu rasa?"
+
+@ASU_MKI:120 PLY 1436da25
+(Beneran nggak jalan... Butuh topik yang lebih cocok untuk Sakino...)
