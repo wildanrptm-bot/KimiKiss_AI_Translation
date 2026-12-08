@@ -1,0 +1,176 @@
+# MAO_MED -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@MAO_MED:47 MAO d4255e79
+"{W3}{Nn}, {V1552}{W20}dari tadi itu{W3} topik{W8}{W8} yang sama terus,{W2}{W2}{W2}{W2} lho.{Ec}"
+
+@MAO_MED:49 PLY f125d3df
+"I-iya. Maaf."
+
+@MAO_MED:51 MAO 31e5ae68
+"{V1554}{W8}Cerita{W8} {Nn} {W35}semuanya{W3} seru{W5} banget.{Ec}"
+
+@MAO_MED:52 MAO 5f349e31
+"{V1555}{W5}Fufu, {W30}cerita{W8} {Nn} semuanya{W15} luar biasa{W5}."
+
+@MAO_MED:53 MAO 963a6391
+"{V1556}{W5}{Nn}, {W30}tahu{W5} banyak cerita seru{W5}{W3}{W3}, ya.{Ec}"
+
+@MAO_MED:54 MAO ea1d71ca
+"{V1557}{W5}Fufu, {W45}semuanya cerita{W8} yang cukup bagus."
+
+@MAO_MED:56 MAO 93146e4b
+"{V1566}{W5}Fufu, {W65}kalau ngobrol dengan {Nn}{W5}, {W30}{Eo}waduh, hilang{W5} track waktu{W5}."
+
+@MAO_MED:57 MAO 53eaeea9
+"{V1567}{W5}Hei, {W30}sedikit lagi saja{W15}, {W8}ngobrol lagi yuk?{F2}"
+
+@MAO_MED:58 PLY abe2742e
+"Kedengaran bagus, ayo..."
+
+@MAO_MED:59 SYS abf93941
+{Ti0}.{W15} .{W15} .
+
+@MAO_MED:60 SYS a1c6df68
+Dan begitulah, kami menghabiskan waktu yang menyenangkan bersama.
+
+@MAO_MED:62 MAO 6f41a8a8
+"{V1558}{W3}Hmm{W75}...{W15} banyak cerita{W5} {Nn} itu{W30} biasa-biasa saja, {Ec}lho."
+
+@MAO_MED:63 PLY fec6c656
+"K-kamu rasa?"
+
+@MAO_MED:64 MAO 31c3d3f0
+"{V1559}{W5}Mau coba{W8} topik{W3} yang lain{W5}?"
+
+@MAO_MED:65 PLY eb4f502b
+(Baiklah! Saatnya ganti topik dan pikirkan yang lain!)
+
+@MAO_MED:66 MAO dde597be
+"{V1560}{W5}{Nn}{W5}, {W50}pesonamu{W3} banyak, tahu."
+
+@MAO_MED:68 MAO 60a56911
+"{V1561}{W3}Itu bener. {W45}Akulah{W5} yang tahu, jadi nggak salah{W5}. {W30}{Eo}Detak jantungku{W3} cepat{W5} kalau kita ngobrol{W12} bersama."
+
+@MAO_MED:69 PLY 6442e32f
+"T-terima kasih..."
+
+@MAO_MED:70 PLY 0d30e523
+(Ugh... detak jantungku kencang dan aku nggak tahu lagi apa yang terjadi.)
+
+@MAO_MED:71 MAO 0968ff00
+"{V1562}{W8}Fiuh..."
+
+@MAO_MED:72 PLY c8ed5e4a
+"Kenapa, Mao?"
+
+@MAO_MED:73 MAO e2016105
+"{V1563}{W5}...{W8}Belakangan ini{W5}{W5}, {W40}{Eo}bra-ku{W5} sempit lagi.{W3}"
+
+@MAO_MED:74 PLY 57f4ee88
+"K-kata sih?!"
+
+@MAO_MED:77 MAO f3ce3d08
+"{Nn}, {W7}{V1564}{W8}mau pegang{W3} dan lihat?"
+
+@MAO_MED:78 PLY b6b3717a
+"W-kenapa ngomong begitu, tiba-tiba?!"
+
+@MAO_MED:79 MAO 49e70b60
+"{V1565}{W5}Fufu, {W60}aku bercanda{W8}{W3}, {W30}bercanda{W5}{W5}. {W25}{Eh}Lihat, merah{W3} banget kamu,{W20} polos sekali{W8}{W8}.{Eo}"
+
+@MAO_MED:80 PLY cb788239
+(Ugh... panik sekali, aku nggak tahu lagi apa yang terjadi.)
+
+@MAO_MED:82 MAO fbf47fa7
+"{V2732}{W5}Aah, {W15}maaf, {W3}{F9}{Nn}. {W10}Aku barusan{W5} inget{W3} ada urusan."
+
+@MAO_MED:83 PLY f596f20c
+"Hah? Beneran?"
+
+@MAO_MED:86 MAO 62b461d8
+"{V2733}{W5}Maaf. {W18}Sampai nanti."
+
+@MAO_MED:87 PLY 1f144e40
+(Ah... dia sudah pergi... Percakapannya memang nggak jalan...)
+
+@MAO_MED:89 MAO 7d68dbca
+"{V2734}{W5}G-{W30}geez{W3}! {W30}{Ec}Sering bilang hal begituan, {W15}{Eo}nggak malu?"
+
+@MAO_MED:90 PLY 122df4f6
+"Hah?"
+
+@MAO_MED:91 MAO 3cbed6e7
+"{V2735}{W5}Sekarang{W3} aku yang malu! {W50}{F8}Pikirkan topik yang{W3}{W2} lebih baik{W5}, {W8}{W2}{W8}{W2}{W1}{W1}oke!"
+
+@MAO_MED:92 MAO b8fb311a
+"{V2736}{W5}Sampai{W2} nanti, {Ec}{Nn}."
+
+@MAO_MED:93 PLY 5ad65645
+"Ah... Mao..."
+
+@MAO_MED:94 PLY 3d796206
+(Dia pergi... Kuberbicara terlalu banyak hal memalukan, ya?)
+
+@MAO_MED:95 MAO cc658835
+"{V2737}{W5}Aaah{W5}, {W45}hampir waktunya{W3}. {W45}Ingin ngobrol lagi dengan {Nn}{W3}, {W3}sih."
+
+@MAO_MED:96 PLY 851b6dc4
+"Iya."
+
+@MAO_MED:97 MAO 8c2a683f
+"{V2738}{W5}Sampai nanti. {W30}Seru, {W8}{Nn}."
+
+@MAO_MED:98 PLY 2a7133fc
+"Iya, sampai nanti, Mao."
+
+@MAO_MED:99 MAO 7d67c270
+"{V2739}{W3}Ah... {W35}{F9}masih mau lanjut ngobrol{W5}, tapi {W15}sebentar lagi harus jalan."
+
+@MAO_MED:100 PLY e43f389d
+"Begitu."
+
+@MAO_MED:101 MAO 643dd7f7
+"{V2740}{W5}Sampai nanti. {W30}Seru, {W8}{Nn}."
+
+@MAO_MED:102 MAO 440494cb
+"{V2741}{W5}Hampir waktunya {F1}pelajaran{W5}{W5}{W5} mulai."
+
+@MAO_MED:103 MAO 68cf91e5
+"{V2742}{W10}Yah,{W8} sampai nanti, {W8}{Nn}."
+
+@MAO_MED:104 PLY e03a6130
+"Iya, sampai nanti."
+
+@MAO_MED:105 MAO 10cbb014
+"{V2743}{W15}Yah, {W15}aku jalan dulu ya, {W5}{Nn}."
+
+@MAO_MED:106 PLY a57547b7
+"Iya, sampai nanti, Mao."
+
+@MAO_MED:107 MAO c8324091
+"{V2744}{W10}Sampai nanti."
+
+@MAO_MED:108 PLY 56ff50e4
+"Mao, maaf. Sebentar lagi aku harus jalan."
+
+@MAO_MED:109 MAO 624a54ad
+"{V2745}{W8}Hah? {W5}Beneran? {W20}Kenapa?"
+
+@MAO_MED:110 PLY edad0425
+"Ada urusan..."
+
+@MAO_MED:111 MAO 186bcb5e
+"{V2746}{W13}Beneran? {W40}Padahal lagi seru{W5}{W1}{W2}{W1}..."
+
+@MAO_MED:112 PLY 5603bf05
+"Kita lanjutkan percakapannya lain kali."
+
+@MAO_MED:113 MAO b901a961
+"{V2747}{W8}Mau bagaimana lagi... {W42}{F3}Kalau begitu, {W12}sampai nanti, {Nn}."
+
+@MAO_MED:114 MAO 9401486c
+"{V2748}Oh, {W3}begitu."
+
+@MAO_MED:115 MAO c1be1c2f
+"{V2749}{W8}Kalau begitu, {W3}sampai nanti, {W5}{Nn}."
