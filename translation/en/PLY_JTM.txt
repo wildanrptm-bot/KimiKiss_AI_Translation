@@ -1,146 +1,146 @@
-# PLY_JTM -- English. Edit the line under each @ header. Empty line under a header = untranslated.
+# PLY_JTM -- Indonesian. Edit the line under each @ header. Empty line under a header = untranslated.
 # Format: docs/translation-format.md
 
 @PLY_JTM:19 PLY e5471f23
-"Hey, Nana. Got a minute?"
+"Hei, Nana. Ada waktu sebentar?"
 
 @PLY_JTM:22 NAN 1de5334f
-"{V0940}Yeah,{W10} sure.{W20} Come in, come in~!"
+"{V0940}Iya,{W10} boleh.{W20} Masuk, masuk~!"
 
 @PLY_JTM:40 NAN ec79c192
-"{V0941}Big Bro,{W30} {Ec}perfect timing!"
+"{V0941}Kak,{W30} {Ec}pas banget!"
 
 @PLY_JTM:41 PLY bd09fe50
-"Huh?"
+"Hah?"
 
 @PLY_JTM:46 NAN cf7b95e4
-"{V0942}I {Ec}wanted to ask you{W5} something~"
+"{V0942}Aku {Ec}mau tanya sesuatu{W5} sama Kakak~"
 
 @PLY_JTM:47 PLY 76f8d633
-"Ask me something? What is it?"
+"Tanya sesuatu? Mau tanya apa?"
 
 @PLY_JTM:50 NAN 72a9567c
-"{V5011}{W10}Um, Big Bro.{W40} If you want,{W20} why don't we{W20} start{W5} something together?"
+"{V5011}{W10}Um, Kak.{W40} Kalau Kakak mau,{W20} bagaimana kalau kita{W20} mulai{W5} sesuatu bareng-bareng?"
 
 @PLY_JTM:51 PLY 8a7752c3
-"Something? ...What kind of something?"
+"Sesuatu? ...Sesuatu seperti apa?"
 
 @PLY_JTM:52 NAN d70a8b47
-"{V5012}{W10}Well,{W15} even you{W30} have free nights,{W15} right?{W30} {F2}I thought it'd be nice{W30} if the two of{W5} us{W5} could do{W10} something{W10} then..."
+"{V5012}{W10}Yah,{W15} Kakak juga{W30} suka senggang kalau malam,{W15} kan?{W30} {F2}Kupikir seru juga{W30} kalau kita{W5} berdua{W5} melakukan{W10} sesuatu{W10} waktu malam..."
 
 @PLY_JTM:53 PLY 634f9920
 "Oh..."
 
 @PLY_JTM:54.1 - c2b11606
-{Ti0}- No thanks／- Good idea
+{Ti0}- Tidak usah, deh／- Ide bagus
 
 @PLY_JTM:55 PLY c2e5c479
-"No thanks."
+"Tidak usah, deh."
 
 @PLY_JTM:56 NAN 3e0064be
-"{V0943}{W10}Awww,{W30} why not?"
+"{V0943}{W10}Yah,{W30} kenapa?"
 
 @PLY_JTM:57 PLY f7fe44c5
-"I want to spend my nights quietly by myself. See you."
+"Kakak mau menghabiskan malam dengan tenang sendirian. Sampai nanti."
 
 @PLY_JTM:58 NAN 120d7f0f
-"{V0944}{W10}Aww,{W30} {F6}Big{W5} Bro..."
+"{V0944}{W10}Yah,{W30} {F6}Ka{W5}kak..."
 
 @PLY_JTM:63 PLY 47e2eefb
-(Well, back to my room...)
+(Yah, kembali ke kamar saja...)
 
 @PLY_JTM:64 PLY 3a345852
-"Good idea."
+"Ide bagus."
 
 @PLY_JTM:66 NAN 645a0d30
-"{V0945}{W10}Rig{W5}ht{W5}?"
+"{V0945}{W10}Iya{W5} kan{W5}?"
 
 @PLY_JTM:67 PLY a11fd3bb
-"...So what are we going to do?"
+"...Terus kita mau ngapain?"
 
 @PLY_JTM:68 NAN a44c61e8
-"{V0946}{W5}Let's{W20} see{W10}...{W40} {F3}How about cards?"
+"{V0946}{W5}Apa{W20} ya{W10}...{W40} {F3}Bagaimana kalau main kartu?"
 
 @PLY_JTM:69 PLY 4dbd08c6
-"Cards? With just two people, there's not much we can play."
+"Main kartu? Cuma berdua begini, tidak banyak permainan yang bisa dimainkan."
 
 @PLY_JTM:70 NAN 8f5363a4
-"{V0947}{W5}Oh,{W35} right...{W5}"
+"{V0947}{W5}Oh,{W35} iya juga, ya...{W5}"
 
 @PLY_JTM:71 NAN 2ff0ddd4
-"{V0948}{W5}Then,{W15} {F3}how about sugoroku?"
+"{V0948}{W5}Kalau begitu,{W15} {F3}bagaimana kalau sugoroku?"
 
 @PLY_JTM:72 PLY 227c7e73
-"...Playing the same board game over and over, though."
+"...Main papan permainan yang sama terus-terusan juga bosan."
 
 @PLY_JTM:73 NAN 385023c1
-"{V0949}{W5}Hmph,{W30} Big Bro,{W35} {Ec}you just complain."
+"{V0949}{W5}Hmph,{W30} Kakak,{W35} {Ec}bisanya cuma protes."
 
 @PLY_JTM:74 NAN 557fa425
-"{V0950}{W10}You think of{W20} something you want{W15} to do too~!"
+"{V0950}{W10}Kakak juga pikirkan{W20} sesuatu yang ingin{W15} dilakukan, dong~!"
 
 @PLY_JTM:75 PLY f3fa6560
-"Hm? Let's see..."
+"Hm? Apa ya..."
 
 @PLY_JTM:76.1 - 5f10fbfd
 {Ti0}- Mahjong／- Putting golf
 
 @PLY_JTM:79 PLY e5aa1f64
-"How about mahjong?"
+"Bagaimana kalau mahjong?"
 
 @PLY_JTM:80 NAN 51482b7e
-"{V0951}{W10}Mah{W10}jong?{W55} {F7}Isn't that the one{W20} where you say "Ron!"{W10} and{W10} "Pon!"{W5} and stuff?{W10}{F2}"
+"{V0951}{W10}Mah{W10}jong?{W55} {F7}Itu kan permainan{W20} yang teriak "Ron!"{W10} sama{W10} "Pon!"{W5} itu, kan?{W10}{F2}"
 
 @PLY_JTM:81 PLY 31206315
-"Hey, you know quite a bit."
+"Wah, lumayan tahu juga kamu."
 
 @PLY_JTM:82 NAN 6ab66f6d
-"{V5013}{W10}Don't you play it with four people?{W20}"
+"{V5013}{W10}Bukannya itu dimainkan berempat?{W20}"
 
 @PLY_JTM:83 PLY 0c7b76cb
-"Two is plenty just to learn the rules. And there are ways to play with two, too."
+"Kalau cuma buat belajar aturannya, berdua sudah cukup. Lagi pula ada juga cara main berdua."
 
 @PLY_JTM:84 NAN 29bf8e90
 "{V5014}{W10}Hm{W10}mm,{W50} mah{W10}jong{W20}...{W5}"
 
 @PLY_JTM:85 PLY bf757697
-"It's really fun."
+"Seru sekali, lho."
 
 @PLY_JTM:86 NAN e1bea78b
-"{V5015}...Okay,{W5} got it!{W15} I'll try it!"
+"{V5015}...Oke,{W5} sip!{W15} Aku coba!"
 
 @PLY_JTM:87 PLY bdde47b2
-"All right! Let's try it right now!"
+"Sip! Ayo kita coba sekarang juga!"
 
 @PLY_JTM:88 PLY 4220d726
-"Wait here a sec, I'll go get the mahjong tiles."
+"Tunggu sebentar di sini, Kakak ambilkan batu mahjongnya."
 
 @PLY_JTM:89 NAN 29dfb596
-"{V0952}{W5}Okay!"
+"{V0952}{W5}Oke!"
 
 @PLY_JTM:92 SYS 14a599aa
-And so I started teaching Nana mahjong from time to time.
+Begitulah, aku pun mulai mengajari Nana bermain mahjong sesekali.
 
 @PLY_JTM:106 PLY c6be5b39
-"Okay, these three tiles are ii-suu-chii."
+"Oke, tiga batu ini disebut ii-suu-chii."
 
 @PLY_JTM:107 NAN 70ea06d9
 "{V0985}{F4}{W5}Ii,{W5} suu,{W5} chii?"
 
 @PLY_JTM:108 PLY 237a5525
-"Right. And this is ryan-uu-paa."
+"Betul. Lalu ini ryan-uu-paa."
 
 @PLY_JTM:109 NAN 5840dfeb
 "{V0986}{Fe9}Ryan,{W10} uu,{W10} paa..."
 
 @PLY_JTM:110 PLY 15509394
-"And this is sab-roku-kyuu."
+"Dan yang ini sab-roku-kyuu."
 
 @PLY_JTM:111 NAN 94554973
 "{V0987}{Fe6m9}{W5}Sab,{W20} roku,{W20} {Fm4}kyuu..."
 
 @PLY_JTM:112 PLY 47a81c7d
-"All right! We repeat it until you remember!"
+"Bagus! Kita ulang terus sampai kamu hafal!"
 
 @PLY_JTM:113 PLY f27794c3
 "Ii-suu-chii!"
@@ -161,19 +161,19 @@ And so I started teaching Nana mahjong from time to time.
 "{V0990}Sab{W5} roku{W5} kyuu!"
 
 @PLY_JTM:120 PLY 480b4aba
-"Good! How many is this tile?"
+"Mantap! Batu ini angka berapa?"
 
 @PLY_JTM:121 NAN baa6ffc5
-"{V0991}{Eo}{F4}Huh? {P1}{F9}{W50}Um{W10}...{Fm3}{W75} Chii?"
+"{V0991}{Eo}{F4}Hah? {P1}{F9}{W50}Um{W10}...{Fm3}{W75} Chii?"
 
 @PLY_JTM:122 PLY 434224de
-"It's suu!"
+"Ini suu!"
 
 @PLY_JTM:123 NAN 6094eeec
-"{V0992}{Fe9m4}{W5}Aww,{W40} it's{W15} hard,{W5} Big Bro.{W25}"
+"{V0992}{Fe9m4}{W5}Aduh,{W40} susah{W15} banget,{W5} Kak.{W25}"
 
 @PLY_JTM:124 PLY 6fb74934
-"You're not concentrating! Ii-suu-chii!"
+"Kamu kurang konsentrasi! Ii-suu-chii!"
 
 @PLY_JTM:125 NAN 107502b5
 "{V0993}Ii{W5} suu{W5} chii!"
@@ -185,739 +185,739 @@ And so I started teaching Nana mahjong from time to time.
 "{V0995}Sab{W5} roku-kyuu!"
 
 @PLY_JTM:128 PLY 1845c258
-"Good! What about this tile?"
+"Bagus! Kalau batu yang ini?"
 
 @PLY_JTM:129 NAN c2e96544
 "{V0996}U{W5}u?"
 
 @PLY_JTM:130 PLY 7864ad5b
-"It's paa!"
+"Ini paa!"
 
 @PLY_JTM:131 NAN ae0f3f9b
-"{V0997}{W5}Uu{W5}gh...{W50} I'm{W30} not a dummy..."
+"{V0997}{W5}Uu{W5}gh...{W50} Aku{W30} bukan anak bodoh..."
 
 @PLY_JTM:132 NAN 9f791e2d
 "{V0998}Ii{W5} suu-chii!"
 
 @PLY_JTM:133 SYS 3aeaef22
-...And so the night wore on.
+...Begitulah, malam pun berlalu.
 
 @PLY_JTM:134 PLY d34065c0
-"How about putting golf?"
+"Bagaimana kalau putting golf?"
 
 @PLY_JTM:135 NAN 24775da1
-"{V0964}{W5}Putting golf?{W80} {E}Isn't that the same as {E}golf?"
+"{V0964}{W5}Putting golf?{W80} {E}Bukannya itu sama saja dengan {E}golf?"
 
 @PLY_JTM:136 PLY fd605e50
-"You know, golf played with just a putter. Don't you know it?"
+"Itu lho, golf yang cuma pakai stik putter. Masa kamu tidak tahu?"
 
 @PLY_JTM:137 NAN bfa48ffc
-"{V0965}{W15}Hmm...{W70} Oh!{W25} {F3}The one{W5} you see in dramas,{W20} where a company president{W20} plays with a manager{W10} in the{W10} president's office?"
+"{V0965}{W15}Hmm...{W70} Oh!{W25} {F3}Yang sering{W5} muncul di drama,{W20} waktu direktur perusahaan{W20} main bareng manajer{W10} di ruang{W10} direktur itu?"
 
 @PLY_JTM:138 PLY 254f238a
-"Yes, yes! That's the one!"
+"Iya, iya! Yang itu!"
 
 @PLY_JTM:139 NAN 5ff3577f
-"{V0966}{W5}Is that...{W50} fun?"
+"{V0966}{W5}Memangnya itu...{W50} seru?"
 
 @PLY_JTM:140 PLY c34a7eb1
-"...Well, I'd guess it is. I've never really played it myself."
+"...Yah, kayaknya sih seru. Kakak sendiri juga belum pernah main."
 
 @PLY_JTM:141 NAN 7ae9d0d7
-"{V0967}{W5}Oh{W10} man,{W50} so you don't know either..."
+"{V0967}{W5}Yah{W10} ampun,{W50} jadi Kakak juga tidak tahu..."
 
 @PLY_JTM:142 PLY 57beb600
-"But women pro golfers are popular, so I'm sure it's fun."
+"Tapi pegolf pro wanita kan lagi populer, jadi pasti seru."
 
 @PLY_JTM:143 NAN 94502f65
-"{V0968}{W10}Hmm,{W50} {Ec}I guess so..."
+"{V0968}{W10}Hmm,{W50} {Ec}iya juga, ya..."
 
 @PLY_JTM:144 NAN 1add385e
-"{V0969}...{Ti1}{W6}Okay{W5},{W5} {W25}I'll{W5} try{W5} it{W5}!{W5}"
+"{V0969}...{Ti1}{W6}Oke{W5},{W5} {W25}aku{W5} coba{W5} deh{W5}!{W5}"
 
 @PLY_JTM:145 PLY 087d3dd5
-"All right, that's the spirit."
+"Bagus, semangat sekali."
 
 @PLY_JTM:146 PLY df7ef073
-"I think Dad's old putting golf set is at the back of the closet, so I'll look for it."
+"Kayaknya set putting golf lama milik Ayah ada di bagian dalam lemari, nanti Kakak carikan."
 
 @PLY_JTM:147 NAN 854242a2
-"{V0970}{W5}Okay!{W5} Thanks,{W5} Big Bro."
+"{V0970}{W5}Oke!{W5} Makasih,{W5} Kak."
 
 @PLY_JTM:148 PLY 7fed173a
-"Well, see you next time."
+"Ya sudah, sampai nanti."
 
 @PLY_JTM:149 PLY 5a95e940
-"Good night, Nana."
+"Selamat tidur, Nana."
 
 @PLY_JTM:150 NAN 5a5b30e1
-"{V0971}{W10}Okay,{W20} good night,{W10} {Ec}Big Bro."
+"{V0971}{W10}Iya,{W20} selamat tidur,{W10} {Ec}Kak."
 
 @PLY_JTM:151 SYS 1775893e
-And so I started playing putting golf with Nana from time to time.
+Begitulah, aku pun mulai bermain putting golf bersama Nana sesekali.
 
 @PLY_JTM:152 NAN bda37385
-"{V0972}Yeah,{W5} sure.{W20} Come in, come in~!"
+"{V0972}Iya,{W5} boleh.{W20} Masuk, masuk~!"
 
 @PLY_JTM:153 NAN 6cf9a3dd
-"{V0973}What's up,{W5} Big Bro?"
+"{V0973}Ada apa,{W5} Kak?"
 
 @PLY_JTM:154 PLY 5189bbf2
-"Are you free now?"
+"Kamu lagi senggang sekarang?"
 
 @PLY_JTM:155 NAN 3dd5ed70
-"{V0974}{W10}Yeah,{W20} I'm free~!"
+"{V0974}{W10}Iya,{W20} senggang, kok~!"
 
 @PLY_JTM:156 PLY 69ee69aa
-"Great! Then let's play mahjong!"
+"Bagus! Kalau begitu ayo main mahjong!"
 
 @PLY_JTM:157 NAN 22bd4213
-"{V0975}{W5}Okay!{W10} {Ec}Let's play, let's play~!"
+"{V0975}{W5}Oke!{W10} {Ec}Ayo main, ayo main~!"
 
 @PLY_JTM:158 NAN c15e67e6
-"{V0976}Then,{W20} I'm going to change,{W15} so wait outside a moment."
+"{V0976}Kalau begitu,{W20} aku mau ganti baju dulu,{W15} tunggu di luar sebentar, ya."
 
 @PLY_JTM:159 PLY 506ec034
-"Huh? Change? Why?"
+"Hah? Ganti baju? Kenapa?"
 
 @PLY_JTM:162 NAN e4a1e75d
-"{V0977}Never mind, never mind.{W25} Come{W10} on,{W25} hurry{W5} and go{W5} out."
+"{V0977}Sudah, tidak usah dipikirkan.{W25} Ayo,{W10} cepat{W25} keluar{W5} dulu{W5}."
 
 @PLY_JTM:163 PLY 259d015c
-"Ah... hey!"
+"Ah... hei!"
 
 @PLY_JTM:164 PLY f3279056
-(What is this about...)
+(Ada apa sih ini...)
 
 @PLY_JTM:165 PLY 3d1b35e3
 (......)
 
 @PLY_JTM:166 NAN 0f4bffeb
-"{V0978}{W5}Big Bro,{W20} you can come in~.{W20} Come in~"
+"{V0978}{W5}Kak,{W20} sudah boleh masuk~.{W20} Masuk~"
 
 @PLY_JTM:174 PLY 6a3c68fd
-"Whoa! N-Nana, you..."
+"Wah! N-Nana, kamu..."
 
 @PLY_JTM:175 NAN aeef6c6c
-"{V0979}{W10}Ehehe,{W50} what do you think?{W20} This Chinese dress.{W30} Nice, right~?"
+"{V0979}{W10}Ehehe,{W50} bagaimana menurut Kakak?{W20} Cheongsam ini.{W30} Bagus, kan~?"
 
 @PLY_JTM:176 PLY 760e406b
-"Where did you get that?"
+"Kamu dapat baju itu dari mana?"
 
 @PLY_JTM:177 NAN 412d2f13
-"{V0980}{W10}When I told Ms. Kawada{W10}{W30} I'd started{W15} mahjong,{W10} she gave it to me.{W30} She said, "You have to start{W10} with the{W10} look.""
+"{V0980}{W10}Waktu aku cerita ke Bu Kawada{W10}{W30} kalau aku mulai{W15} main mahjong,{W10} beliau memberikannya padaku.{W30} Katanya, "Harus mulai{W10} dari penampilannya{W10} dulu.""
 
 @PLY_JTM:178 PLY 47c9543b
-"Oh, really?"
+"Oh, benarkah?"
 
 @PLY_JTM:179 NAN 046c8271
-"{V0981}{W15}Ms. Kawada{W10} wore it{W30} in college{W20} for a part-time{W5} job{W20} at a Chinese restaurant."
+"{V0981}{W15}Bu Kawada{W10} memakainya{W30} waktu kuliah{W20} untuk kerja paruh{W5} waktu{W20} di restoran Tiongkok."
 
 @PLY_JTM:180 PLY d905bbbf
-"I see."
+"Begitu, ya."
 
 @PLY_JTM:181 NAN de580fc6
-"{V0982}...But{W20} it was so baggy,{W5} that taking it in{W5} was{W5} a lot of work."
+"{V0982}...Tapi{W20} karena kedodoran sekali,{W5} mengecilkannya{W5} lumayan{W5} repot."
 
 @PLY_JTM:182 PLY 67cfe931
-"Hahaha, I bet. Especially the chest."
+"Hahaha, sudah kuduga. Terutama bagian dadanya."
 
 @PLY_JTM:183 NAN 5ce91bad
-"{V0983}{W10}Hmph!{W35} Don't{W10} talk{W15} about chests!{W25} {Ec}Someday I'll be like Ms. Kawada too,{W20} you'll see!{Eo}"
+"{V0983}{W10}Hmph!{W35} Jangan{W10} bahas{W15} soal dada!{W25} {Ec}Suatu hari nanti aku juga bakal seperti Bu Kawada,{W20} lihat saja!{Eo}"
 
 @PLY_JTM:184 PLY 1e0f74c8
-"Yeah, yeah, got it. Now let's start training!"
+"Iya, iya, paham. Sekarang ayo mulai latihannya!"
 
 @PLY_JTM:185 NAN a785d543
-"{V0984}{W5}Okay!"
+"{V0984}{W5}Oke!"
 
 @PLY_JTM:186 PLY eeddbbc7
-"All right, here we go! First, how to stack the tiles!"
+"Baiklah, mulai! Pertama, cara menumpuk batu mahjong!"
 
 @PLY_JTM:187 NAN b2a643ee
-"{V0953}{F4}{W10}Stack...{W40} them?"
+"{V0953}{F4}{W10}Menumpuk...{W40} batunya?"
 
 @PLY_JTM:188 PLY 5e93aab3
-"You hold seventeen tiles in both hands like this, and stack them on top of the same number of tiles!"
+"Kamu pegang tujuh belas batu dengan kedua tangan seperti ini, lalu tumpuk di atas deretan batu yang jumlahnya sama!"
 
 @PLY_JTM:189 NAN 513e75c8
-"{V0954}{W10}Whaaat?{W30} That's{Ti3} too{W10} hard."
+"{V0954}{W10}Apaaa?{W30} Itu{Ti3} terlalu{W10} susah."
 
 @PLY_JTM:190 PLY 095f4cfc
-"We can't start until you can do this. Spread your fingers, grab the row of tiles, and lift them all at once!"
+"Kita tidak bisa mulai kalau kamu belum bisa ini. Rentangkan jarimu, jepit barisan batunya, lalu angkat sekaligus!"
 
 @PLY_JTM:191 NAN b0de59fa
-"{V0955}{W10}Let's{W15} see...{W50} Spread{W30} my{W10} fin{W10}gers...{W50} grab{W10}...{W45} all{W5} at once...{W35} here goes!"
+"{V0955}{W10}Coba{W15} lihat...{W50} Rentangkan{W30} ja{W10}ri{W10}ku...{W50} jepit{W10}...{W45} angkat{W5} sekaligus...{W35} hup!"
 
 @PLY_JTM:192 SYS 8bde5d0f
-{Ti1}Crash!!
+{Ti1}Prang!!
 
 @PLY_JTM:193 NAN 75fee7b9
-"{V0956}{W10}Aww,{P0}{Eo}{W60} they{W10} fell down..."
+"{V0956}{W10}Yah,{P0}{Eo}{W60} jatuh{W10} semua..."
 
 @PLY_JTM:194 PLY f8e6dd2a
-"Put strength in your pinky! Once more!"
+"Kuatkan jari kelingkingmu! Sekali lagi!"
 
 @PLY_JTM:197 NAN 6df4f110
-"{V0957}{W10}Put{W5} strength{W5} in{W15} my{W5} pinky?{W30} L-{W20}like this?"
+"{V0957}{W10}Kuatkan{W5} jari{W5} kelingking{W15}ku?{W30} S-{W20}seperti ini?"
 
 @PLY_JTM:198 PLY ae853a45
-"Good! That's it!"
+"Bagus! Seperti itu!"
 
 @PLY_JTM:201 NAN 60131556
-"{V0958}{Ec}{W10}Aaa{W10}h...{W60} my{W10} pinky's{W5} shaking,{W35} Big Bro."
+"{V0958}{Ec}{W10}Aaa{W10}h...{W60} kelingking{W10}ku{W5} gemetaran,{W35} Kak."
 
 @PLY_JTM:202 PLY 1ed9d740
-"Hang in there! Lift them all at once!"
+"Tahan! Angkat semuanya sekaligus!"
 
 @PLY_JTM:204 NAN ddb3fdc8
-"{V0959}{W15}Aaaah,{W45} my pinky...{W55} my{W5} pinky..."
+"{V0959}{W15}Aaaah,{W45} kelingkingku...{W55} kelingking{W5}ku..."
 
 @PLY_JTM:205 PLY 955c6717
-"We'll do it as many times as it takes! Now, line up the tiles!"
+"Kita ulang berapa kali pun sampai bisa! Ayo, susun lagi batunya!"
 
 @PLY_JTM:206 NAN 1446b509
-"{V0960}{W5}Big Bro, you{W5} ogre~,{Eo}{W20} you de{W10}mon~"
+"{V0960}{W5}Kakak dasar{W5} kejam~,{Eo}{W20} ib{W10}lis~"
 
 @PLY_JTM:207 PLY 234371cb
-"No complaining, just try harder!"
+"Jangan mengeluh, berusaha lebih keras lagi!"
 
 @PLY_JTM:208 NAN f0e21328
 "{V0961}{F6}{Ti4}Ugh...{Ec}{W30} ughh...{Ti1}..."
 
 @PLY_JTM:209 NAN e62a709a
-"{V0962}{Ti3}Hnnng,{W30} lift up~!"
+"{V0962}{Ti3}Hnnng,{W30} terangkatlah~!"
 
 @PLY_JTM:210 NAN 55de7b8d
-"{V0963}{Ti4}Nnnngh{Ti2}! It's no good~!"
+"{V0963}{Ti4}Nnnngh{Ti2}! Tidak kuat~!"
 
 @PLY_JTM:211 NAN 0193d332
-"{V0999}Yeah,{W30} sure.{W30} Come in, come in~!"
+"{V0999}Iya,{W30} boleh.{W30} Masuk, masuk~!"
 
 @PLY_JTM:212 NAN 8148ca0f
-"{V1000}What's up,{W5} Big Bro?"
+"{V1000}Ada apa,{W5} Kak?"
 
 @PLY_JTM:213 NAN e2e6ef4d
-"{V1001}{W10}Yeah,{W20} I'm free~!"
+"{V1001}{W10}Iya,{W20} senggang, kok~!"
 
 @PLY_JTM:214 NAN 00caf77e
-"{V1002}{W5}Okay!{W5} Let's play, let's play~!"
+"{V1002}{W5}Oke!{W5} Ayo main, ayo main~!"
 
 @PLY_JTM:215 NAN 26ad2efd
-"{V1003}{W5}Then,{W5} I'm going to change,{W15} so wait outside{W5} a moment."
+"{V1003}{W5}Kalau begitu,{W5} aku mau ganti baju dulu,{W15} tunggu di luar{W5} sebentar, ya."
 
 @PLY_JTM:216 PLY 258ca90b
-"No, you don't really need to change..."
+"Tidak, padahal tidak perlu ganti baju segala..."
 
 @PLY_JTM:217 NAN 27475289
-"{V1004}Never mind,{W10} never mind."
+"{V1004}Sudah,{W10} tidak usah dipikirkan."
 
 @PLY_JTM:218 PLY 00614017
-(Honestly...)
+(Dasar...)
 
 @PLY_JTM:219 PLY e9f9c526
-"Ready yet~?"
+"Sudah siap belum~?"
 
 @PLY_JTM:220 NAN 9e90a8fc
-"{V1005}{W5}Yeah,{W5} you can come in~!"
+"{V1005}{W5}Iya,{W5} sudah boleh masuk~!"
 
 @PLY_JTM:221 PLY f9461753
-"Okay! Let's play!"
+"Oke! Ayo main!"
 
 @PLY_JTM:222 NAN 39da38f8
-"{V1006}{W5}Okay!"
+"{V1006}{W5}Oke!"
 
 @PLY_JTM:223 PLY 43048997
-"Listen, good mahjong manners mean finishing your turn as fast as you can."
+"Dengar, etika mahjong yang baik itu menyelesaikan giliran secepat mungkin."
 
 @PLY_JTM:224 NAN 24a4a5f3
-"{V1007}{W5}{F4}Why?"
+"{V1007}{W5}{F4}Kenapa?"
 
 @PLY_JTM:225 PLY 74953ed1
-"You'd be making the other players wait, right? It gets annoying."
+"Nanti pemain lain jadi kelamaan menunggu, kan? Itu menyebalkan."
 
 @PLY_JTM:226 NAN 4e93d1f3
-"{V1008}{W10}I see{W5}~"
+"{V1008}{W10}Oh, begitu{W5}~"
 
 @PLY_JTM:227 PLY 1e5c00ff
-"So when you draw a tile, discard right away!"
+"Jadi begitu ambil batu, langsung buang!"
 
 @PLY_JTM:228 NAN e9dbd117
-"{V1009}Huh?{W15} Huh?"
+"{V1009}Hah?{W15} Hah?"
 
 @PLY_JTM:229 PLY 243c4aef
-"Okay, it's your turn, Nana. Give it a try."
+"Oke, giliranmu, Nana. Coba praktikkan."
 
 @PLY_JTM:231 NAN 8d827d44
-"{V1010}O-{W10}okay."
+"{V1010}I-{W10}iya."
 
 @PLY_JTM:232 NAN d3c6a078
-"{V1011}...When I draw,{W10} I...{W45} discard."
+"{V1011}...Begitu ambil,{W10} langsung...{W45} buang."
 
 @PLY_JTM:233 PLY e1392173
-"When you draw, you discard!"
+"Begitu ambil, langsung buang!"
 
 @PLY_JTM:234 NAN 6807ab83
-"{V1012}{W10}W-{W20}When I draw,{W30} I discard!"
+"{V1012}{W10}B-{W20}Begitu ambil,{W30} langsung buang!"
 
 @PLY_JTM:235 NAN ccf61cd7
-"{V5017}When I draw, I discard!"
+"{V5017}Begitu ambil, langsung buang!"
 
 @PLY_JTM:236 NAN 0fc59a7c
-"{V1013}{W10}When I draw, I discard! ...{W15}Ah?!"
+"{V1013}{W10}Begitu ambil, langsung buang! ...{W15}Ah?!"
 
 @PLY_JTM:237 PLY 77dbaddd
-"What is it?"
+"Kenapa?"
 
 @PLY_JTM:238 NAN 0cd81aa8
-"{V1014}{W10}Aaah!{W60} The tile{W10} I just{W5} threw away{W15} would've won!"
+"{V1014}{W10}Aaah!{W60} Batu yang{W10} barusan{W5} kubuang{W15} padahal batu menangku!"
 
 @PLY_JTM:239 PLY 365381f2
-"You dummy. That's what you get for not checking your hand. It's called furiten..."
+"Dasar ceroboh. Itu akibatnya kalau tidak cek susunan tanganmu. Namanya furiten..."
 
 @PLY_JTM:240 NAN 9b10088f
-"{V1015}{W10}You're{W5} so{W5} strict,{W10} Big Bro."
+"{V1015}{W10}Kakak{W5} galak{W5} sekali,{W10} sih."
 
 @PLY_JTM:241 PLY 9c07a9f1
-(Good grief, it's a perfectly good Sunday and there's nothing to do.)
+(Aduh, hari Minggu yang cerah begini malah tidak ada kerjaan.)
 
 @PLY_JTM:242 PLY 990f0bdc
-(I'm bored...)
+(Bosan sekali...)
 
 @PLY_JTM:243 PLY f8a6237b
-(...I know! Maybe I'll play mahjong with Nana.)
+(...Aku tahu! Main mahjong bareng Nana saja, ah.)
 
 @PLY_JTM:244 NAN cc3dfd58
-"{V1016}{W5}Oh,{W25} what is it, Big Bro?{W10} Come in, come in~!"
+"{V1016}{W5}Oh,{W25} ada apa, Kak?{W10} Masuk, masuk~!"
 
 @PLY_JTM:245 NAN d5587e65
-"{V1017}{W5}What's up?"
+"{V1017}{W5}Ada perlu apa?"
 
 @PLY_JTM:246 PLY daff1cfd
-"Nana, do you have any plans today?"
+"Nana, hari ini kamu ada rencana?"
 
 @PLY_JTM:247 NAN 21cc3ba1
-"{V1018}Nope,{W30} nothing.{W30} I'm free."
+"{V1018}Tidak,{W30} kosong.{W30} Lagi senggang."
 
 @PLY_JTM:248 NAN e0e8c432
-"{V1019}{W5}Yay!{W20} {Ec}Yeah!{W5} Let's play, let's play~!{Eo}"
+"{V1019}{W5}Hore!{W20} {Ec}Asyik!{W5} Ayo main, ayo main~!{Eo}"
 
 @PLY_JTM:249 NAN 65ce788e
-"{V1020}{W5}Okay,{W15} I'm going to change,{W25} so wait{W5} outside a minute."
+"{V1020}{W5}Oke,{W15} aku mau ganti baju dulu,{W25} tunggu di luar{W5} sebentar, ya."
 
 @PLY_JTM:250 PLY fff02bdd
-"No, wait. You don't need to change today."
+"Tidak, tunggu dulu. Hari ini kamu tidak perlu ganti baju."
 
 @PLY_JTM:251 NAN b588d261
-"{V1021}{W5}Huh?{W25} Why not?"
+"{V1021}{W5}Hah?{W25} Kenapa tidak?"
 
 @PLY_JTM:252 PLY 117d78b6
-"Two-player mahjong all the time gets boring, right? Today we're heading into town to find some opponents!"
+"Main mahjong berdua terus lama-lama bosan, kan? Hari ini kita ke kota mencari lawan tanding!"
 
 @PLY_JTM:253 NAN 898f6e38
-"{V1022}{W5}What?!{W15} T-{W10}town?{W35} Where{W5} to?{Sd}"
+"{V1022}{W5}Apa?!{W15} K-{W10}ke kota?{W35} Mau{W5} ke mana?{Sd}"
 
 @PLY_JTM:254 PLY 8617d500
-"You'll see when we get there. Come on, let's go."
+"Nanti juga tahu kalau sudah sampai. Ayo berangkat."
 
 @PLY_JTM:255 NAN f47eb3b3
-"{V1023}{W5}O-{W35}okay."
+"{V1023}{W5}I-{W35}iya."
 
 @PLY_JTM:256 NAN ede77d45
-"{V1024}{W10}Ehehe,{W55} {Eo}going out{W5} together{W30} on a Sunday,{W25} it's been a while~"
+"{V1024}{W10}Ehehe,{W55} {Eo}jalan-jalan{W5} berdua{W30} di hari Minggu,{W25} sudah lama sekali, ya~"
 
 @PLY_JTM:257 PLY 5e7eedbe
-"...Now that you mention it, it has."
+"...Kalau dipikir-pikir, memang sudah lama."
 
 @PLY_JTM:258 PLY 36ec7f69
-"Let's see... I think this way's a shortcut..."
+"Coba lihat... Kayaknya lewat sini jalan pintas..."
 
 @PLY_JTM:259 NAN fccb0fd3
-"{V1025}{W5}Ah...{W15} Big Bro,{W35} {F9}where are you going~?"
+"{V1025}{W5}Ah...{W15} Kak,{W35} {F9}kita mau ke mana sih~?"
 
 @PLY_JTM:260 PLY 57a3bbc8
-"Yep, this way, this way."
+"Iya, lewat sini, lewat sini."
 
 @PLY_JTM:261 NAN fd2a0a2a
-"{V1026}{W5}Ugh...{W40} Big Bro,{W35} what are you planning{W5} by going{W5} through{W40} a place like this?"
+"{V1026}{W5}Ugh...{W40} Kak,{W35} apa rencana Kakak{W5} sampai lewat{W5} tempat{W40} seperti ini?"
 
 @PLY_JTM:262 NAN 119bfa16
-"{V1027}{W10}Don't tell me,{W65} you're going{W25} to a mahjong...{W25} parlor?{Eo}"
+"{V1027}{W10}Jangan-jangan,{W65} kita mau pergi{W25} ke rumah judi...{W25} mahjong?{Eo}"
 
 @PLY_JTM:263 PLY 06dee0c4
-"Hm? What, you know about mahjong parlors? Impressive, Nana."
+"Hm? Wah, kamu tahu soal tempat main mahjong? Hebat juga, Nana."
 
 @PLY_JTM:264 NAN ddc04731
-"{V1028}Noooo!{W30} {F8}No parlors! {Ec}{W5}They're dangerous for kids{W5} to go to!{Eo}"
+"{V1028}Tidaaak!{W30} {F8}Jangan ke sana! {Ec}{W5}Tempat itu berbahaya untuk anak-anak{W5}!{Eo}"
 
 @PLY_JTM:265 PLY 3073d228
-"Yeah, yeah, right. Parlors are dangerous. Got it, now let's go."
+"Iya, iya, betul. Tempat begitu berbahaya. Kakak paham, ayo jalan."
 
 @PLY_JTM:266 NAN c5b1b860
-"{V1029}Noooo,{W40} {Ec}I{W20} won't! {W15}I'm{W20} going home!"
+"{V1029}Tidaaak,{W40} {Ec}aku{W20} tidak mau! {W15}Aku{W20} mau pulang!"
 
 @PLY_JTM:267 PLY 6a2c4404
-"...Honestly, if you keep that up, I'll leave you here."
+"...Sungguh deh, kalau kamu terus begitu, Kakak tinggal di sini, lho."
 
 @PLY_JTM:268 NAN c5537935
-"{V1030}Aaah,{W40} {F6}leaving me in an alley like this{W40} is even worse!"
+"{V1030}Aaah,{W40} {F6}meninggalkanku di gang seperti ini{W40} jauh lebih kejam!"
 
 @PLY_JTM:269 PLY 6be3c395
-"Look, we're here. Going through the back alley saved us five minutes."
+"Lihat, sudah sampai. Lewat gang belakang menghemat waktu lima menit."
 
 @PLY_JTM:270 NAN aeacfa2f
-"{V1031}...Huh?{W60} This is...{W30} a game center?"
+"{V1031}...Hah?{W60} Ini kan...{W30} pusat game?"
 
 @PLY_JTM:271 PLY d67ffa08
-"Yep, we're training here today!"
+"Yap, hari ini kita latihan di sini!"
 
 @PLY_JTM:272 NAN 5d00d454
-"{V1032}Phew,{W50} thank goodness.{W50} It wasn't a parlor after all."
+"{V1032}Huh,{W50} syukurlah.{W50} Ternyata bukan tempat judi."
 
 @PLY_JTM:273 PLY 285e3517
-"I never said a word about going to a parlor, did I?"
+"Kakak juga tidak pernah bilang mau ke tempat judi, kan?"
 
 @PLY_JTM:274 NAN ba47c687
-"{V1033}Ehehe,{W55} right.{W40} {Eo}{F9}I jumped to{W5} conclusions."
+"{V1033}Ehehe,{W55} iya juga.{W40} {Eo}{F9}Aku sudah{W5} salah sangka duluan."
 
 @PLY_JTM:275 NAN 59a63349
-"{V1034}{W5}...But,{W35} aren't mahjong{W5} games{W5} at game centers{W55} the kind where you{W10} take off{W25} your clothes if you lose..."
+"{V1034}{W5}...Tapi,{W35} bukannya game mahjong{W5} di pusat{W5} game{W55} itu yang harus{W10} melepas{W25} baju kalau kalah..."
 
 @PLY_JTM:276 PLY 1b4e2530
-"Of course they are! That's the official rule of mahjong!"
+"Tentu saja! Itu kan aturan resmi mahjong!"
 
 @PLY_JTM:277 NAN 359b3480
-"{V1035}Whaaat?!{W30} {Sp}It is?!"
+"{V1035}Apaaa?!{W30} {Sp}Benarkah?!"
 
 @PLY_JTM:278 PLY 7103ce42
-"Of course."
+"Tentu saja."
 
 @PLY_JTM:279 NAN abf214f7
-"{V1036}...{W10}I{W5} see.{W85} So mahjong{W10} is{W35} an embarrassing game.{Ec}"
+"{V1036}...{W10}Be{W5}gitu, ya.{W85} Jadi mahjong{W10} itu{W35} permainan yang memalukan.{Ec}"
 
 @PLY_JTM:280 PLY 95590526
-(...Nana believes anything, so I can't help teasing her.)
+(...Nana percaya saja dengan apa pun yang kubilang, jadi rasanya ingin terus menggodanya.)
 
 @PLY_JTM:281 PLY 05f79c34
-"But don't worry. Today we're playing four-player mahjong with no stripping."
+"Tapi tenang saja. Hari ini kita main mahjong empat orang tanpa lepas baju."
 
 @PLY_JTM:282 NAN 3ade3989
-"{V1037}Oh, good.{W50} Even if{W60} it's on a screen,{W35} it'd be sad{W15} for a girl to get stripped."
+"{V1037}Oh, syukurlah.{W50} Walaupun{W60} cuma di layar,{W35} kasihan kalau{W15} anak perempuan sampai ditelanjangi."
 
 @PLY_JTM:283 PLY bc8f8652
-"...Right."
+"...Iya."
 
 @PLY_JTM:284 PLY 400656f1
-"Well then, let's get started."
+"Kalau begitu, ayo kita mulai."
 
 @PLY_JTM:285 NAN 6d02a1cc
-"{V1038}{W5}Yeah!"
+"{V1038}{W5}Iya!"
 
 @PLY_JTM:286 PLY d072092e
-"...Oh, there happen to be two open seats. Let's sit there."
+"...Oh, kebetulan ada dua kursi kosong. Ayo duduk di sana."
 
 @PLY_JTM:287 NAN f9783d28
-"{V1039}Yay,{W45} {Eo}it's been so long{W10} since I came to a game center~!"
+"{V1039}Hore,{W45} {Eo}sudah lama sekali{W10} aku tidak main ke pusat game~!"
 
 @PLY_JTM:288 SYS 60cbeb75
-And so, Nana and I played four-player mahjong.
+Begitulah, aku dan Nana bermain mahjong empat orang.
 
 @PLY_JTM:289 SYS 09842bc9
-You've gotten pretty good, Nana.
+Kamu sudah lumayan jago, Nana.
 
 @PLY_JTM:290 NAN c8acf8d7
-"{V1040}{W5}Yeah,{W15} it's okay.{W20} Come in, come in~!"
+"{V1040}{W5}Iya,{W15} boleh.{W20} Masuk, masuk~!"
 
 @PLY_JTM:291 NAN 6452c788
-"{V1041}{W5}I was waiting for you,{W20} Big Bro."
+"{V1041}{W5}Aku sudah menunggu,{W20} Kak."
 
 @PLY_JTM:292 PLY 56781adc
-"Hm? You were waiting? Why?"
+"Hm? Menunggu? Kenapa?"
 
 @PLY_JTM:293 NAN 957e4f6c
-"{V1042}...Well, you see."
+"{V1042}...Begini, lho."
 
 @PLY_JTM:294 NAN a97d462d
-"{V1043}{W10}Nana,{W45} today{W10} I want to have{W35} a serious{W15} mahjong{W10} match with you."
+"{V1043}{W10}Nana,{W45} hari ini{W10} ingin tanding{W35} mahjong{W15} serius{W10} melawan Kakak."
 
 @PLY_JTM:295 PLY 0eca7ab6
-"A serious match? You mean no take-backs?"
+"Tanding serius? Maksudnya tanpa ulang langkah?"
 
 @PLY_JTM:296 NAN 7ac30406
-"{V1044}{W5}Yeah!{W30} {F7}I've gotten{W10} pretty good,{W25} {F3}so I want{W5} to{W15} test my{W5} skills."
+"{V1044}{W5}Iya!{W30} {F7}Aku sudah{W10} lumayan jago,{W25} {F3}jadi aku mau{W5} menguji{W15} kemampuanku{W5}."
 
 @PLY_JTM:297 PLY 13b4be1e
-"All right, bring it on! Then I'll go get the mahjong tiles."
+"Baiklah, kutantang balik! Kalau begitu Kakak ambil batu mahjongnya dulu."
 
 @PLY_JTM:298 NAN 8c81573d
-"{V1045}{W5}Okay.{W35} I'll get changed{W5} in the{W20} meantime.{Ec}"
+"{V1045}{W5}Oke.{W35} Aku ganti baju{W5} dulu{W20} kalau begitu.{Ec}"
 
 @PLY_JTM:299 SYS d60b1e61
-And so, I ended up having a serious mahjong match with Nana.
+Begitulah, aku pun bertanding mahjong secara serius melawan Nana.
 
 @PLY_JTM:300 PLY 555fff2c
-"Nana, I'm coming in~"
+"Nana, Kakak masuk, ya~"
 
 @PLY_JTM:301 NAN 6dc86da6
-"{V1046}{W5}Okay,{W15} come in~"
+"{V1046}{W5}Iya,{W15} masuk~"
 
 @PLY_JTM:302 NAN ef0546ca
-"{V1047}{W5}Thanks for waiting,{W20} {Eo}Big Bro."
+"{V1047}{W5}Maaf sudah menunggu,{W20} {Eo}Kak."
 
 @PLY_JTM:303 PLY b008239d
-"Why the school uniform? Not your usual Chinese dress?"
+"Kenapa pakai seragam sekolah? Bukan cheongsam seperti biasanya?"
 
 @PLY_JTM:304 NAN a3857f7f
-"{V1048}{W5}In that,{W5} I'd lose{W10} everything right away."
+"{V1048}{W5}Kalau pakai itu,{W5} aku langsung{W10} habis dalam sekejap."
 
 @PLY_JTM:305 PLY 122df4f6
-"Huh?"
+"Hah?"
 
 @PLY_JTM:306 NAN 2ffc5fdc
-"{V1049}{W10}Under the official rules,{W10} {W30}you have to take off clothes{W25} when you lose, right? Today{W25} it's a serious{W5} match{W5} so..."
+"{V1049}{W10}Sesuai aturan resmi,{W10} {W30}kalau kalah harus melepas pakaian,{W25} kan? Hari ini{W25} kan tanding serius,{W5} jadi{W5}..."
 
 @PLY_JTM:307 PLY 53c56763
-(...R-right. She still believes what I said at the game center...)
+(...B-benar juga. Dia masih percaya dengan bualanku di pusat game waktu itu...)
 
 @PLY_JTM:308 NAN 174a3e8d
-"{V1050}{W5}Ehehe,{W40} with a uniform,{W15} even if I lose, I won't be stripped of everything easily!"
+"{V1050}{W5}Ehehe,{W40} kalau pakai seragam,{W15} kalaupun kalah, aku tidak akan langsung habis dengan mudah!"
 
 @PLY_JTM:309 PLY aeb7b3b5
-"I see..."
+"Begitu, ya..."
 
 @PLY_JTM:310 PLY 69546810
-(Should I tell her the truth, or not...)
+(Harus kuberitahu yang sebenarnya atau tidak, ya...)
 
 @PLY_JTM:311 PLY b939c5e2
-"...All right, let's begin."
+"...Baiklah, ayo mulai."
 
 @PLY_JTM:312 NAN 40357367
-"{V1051}{W5}Yeah!"
+"{V1051}{W5}Iya!"
 
 @PLY_JTM:313 PLY d6cfc5a8
-(Forgive your wicked big brother, Nana...)
+(Maafkan kakakmu yang nakal ini, Nana...)
 
 @PLY_JTM:315 NAN f7d66a74
-"{V1052}{W5}Fufu,{Ti3}{W35} I'll do my best{Ti2}~!"
+"{V1052}{W5}Fufu,{Ti3}{W35} aku akan berusaha keras{Ti2}~!"
 
 @PLY_JTM:317 NAN 0de1d643
-"{V1053}{W10}Hmm{W10}...{W60} my hand's{W5} bad..."
+"{V1053}{W10}Hmm{W10}...{W60} susunan tanganku{W5} jelek..."
 
 @PLY_JTM:318 PLY db34f850
-(Heh heh heh, I'm tenpai.)
+(Hehehe, aku sudah tenpai.)
 
 @PLY_JTM:319 NAN 081965d7
-"{V1054}{W10}And my draws are bad{W5} too.{W70} ...I don't{W5} need this one."
+"{V1054}{W10}Batu yang kuambil juga jelek{W5}.{W70} ...Aku tidak{W5} butuh yang ini."
 
 @PLY_JTM:320 PLY 30ab5781
 "Rooon!"
 
 @PLY_JTM:321 NAN 0f4b5ad8
-"{V1055}{W5}Noooo!"
+"{V1055}{W5}Tidaaak!"
 
 @PLY_JTM:323 NAN f01a8a48
-"{V1056}{W10}Big Bro,{W40} a silent tenpai{W5} is so unfair~"
+"{V1056}{W10}Kakak,{W40} tenpai diam-diam{W5} itu curang~"
 
 @PLY_JTM:324 PLY 98226e62
-"It's not unfair. It's a cheap hand, and a quick win is the priority."
+"Bukan curang. Nilainya kecil, yang penting menang cepat."
 
 @PLY_JTM:325 PLY 0ff1f452
-"Now, strip, strip."
+"Ayo, lepas, lepas."
 
 @PLY_JTM:326 NAN ac08df1f
-"{V1057}{Ti3}Awww...{W45} Oh, I can't help it{Ti2}."
+"{V1057}{Ti3}Yah...{W45} Mau bagaimana lagi{Ti2}."
 
 @PLY_JTM:327 PLY 3f639dd5
-(Heart pounding...)
+(Jantungku berdebar...)
 
 @PLY_JTM:328 NAN 6b58b5b7
-"{V1058}{W10}Here,{W50} Big Bro."
+"{V1058}{W10}Nih,{W50} Kak."
 
 @PLY_JTM:329 PLY 8dc97498
-"Just taking off the scarf? That's cheap!"
+"Cuma melepas syal? Licik sekali!"
 
 @PLY_JTM:330 NAN 9eb043a6
-"{V1059}{W10}It is{W5} not!{W30} A scarf{W10} is clothing too!{W15} That counts as one piece off!"
+"{V1059}{W10}Tidak{W5} licik!{W30} Syal{W10} juga termasuk pakaian!{W15} Dihitung satu potong!"
 
 @PLY_JTM:331 PLY 4e08d3aa
-"...Well, that's true, but..."
+"...Yah, memang benar, sih, tapi..."
 
 @PLY_JTM:332 NAN f7b42de0
-"{V1060}{W5}Okay,{W30} next round,{W10} next round.{W40} This time{W5} you're the dealer, Big Bro."
+"{V1060}{W5}Oke,{W30} ronde berikutnya,{W10} ronde berikutnya.{W40} Kali ini{W5} Kakak yang jadi bandar."
 
 @PLY_JTM:333 PLY e5ecf575
-(...All right, now I'll strip her of everything, no matter what.)
+(...Baiklah, sekarang akan kubuat dia kalah telak apa pun yang terjadi.)
 
 @PLY_JTM:334 NAN 5d7eb7e9
-"{V1061}{W10}Mmm{W10}...{W50} I don't need this!"
+"{V1061}{W10}Mmm{W10}...{W50} Aku tidak butuh ini!"
 
 @PLY_JTM:335 NAN 1c3e4096
-"{V1062}{W5}Whaaat?{W10} {W30}Again?!"
+"{V1062}{W5}Apaaa?{W10} {W30}Lagi?!"
 
 @PLY_JTM:336 PLY 26e99f3f
-"Now, strip,{Ts3} strip."
+"Ayo, lepas,{Ts3} lepas."
 
 @PLY_JTM:337 NAN 291cf837
-"{V1063}{W10}Mmm{W10}{W5}m,{W50} Big Bro,{W30} you pervert!"
+"{V1063}{W10}Mmm{W10}{W5}m,{W50} Kakak,{W30} dasar mesum!"
 
 @PLY_JTM:338 PLY 42aa32b6
-"You're the one who challenged me to a serious match, right? No mercy."
+"Kamu sendiri yang menantang tanding serius, kan? Tidak ada ampun."
 
 @PLY_JTM:339 NAN 724eb9e9
-"{V1064}{W10}Mmm.{W70} Then,{W60} I'll{W10} take it off,{W80} so close...{W30} your eyes.{Ec}"
+"{V1064}{W10}Mmm.{W70} Kalau begitu,{W60} aku{W10} lepas sekarang,{W80} jadi tutup...{W30} mata Kakak.{Ec}"
 
 @PLY_JTM:340 PLY 02c1bf5a
-"L-like this?"
+"S-seperti ini?"
 
 @PLY_JTM:341 PLY b46d73ae
-(Thump-thump-thump-thump...)
+(Deg-deg-deg-deg...)
 
 @PLY_JTM:342 NAN 58a882d5
-"{V1065}{W5}...Okay,{W30} you can open your eyes now,{W30} Big Bro."
+"{V1065}{W5}...Oke,{W30} sudah boleh buka mata,{W30} Kak."
 
 @PLY_JTM:343 PLY 14aa6551
-"O-okay? All right!"
+"O-oke? Baiklah!"
 
 @PLY_JTM:344 PLY 2436f7ac
-"W-why are you wearing gym clothes underneath?!"
+"K-kenapa kamu pakai baju olahraga di dalamnya?!"
 
 @PLY_JTM:345 NAN 05d2f4da
-"{V1066}{W10}Because...{W25} if I didn't layer up, I'd be stripped of everything{W5} in no time."
+"{V1066}{W10}Soalnya...{W25} kalau tidak pakai berlapis-lapis, aku bisa langsung habis dalam{W5} sekejap."
 
 @PLY_JTM:346 PLY af32216c
-(Oh man... how many times do I have to win...)
+(Aduh... harus menang berapa kali lagi aku ini...)
 
 @PLY_JTM:347 NAN 5825c9db
-"{V1068}{W5}Okay,{W10} Big Bro,{W25} next round, next round.{W40} You're in pajamas,{W5}{W10} so you{W5} can only lose twice~!"
+"{V1068}{W5}Oke,{W10} Kak,{W25} ronde berikutnya, ronde berikutnya.{W40} Kakak pakai piyama,{W5}{W10} jadi cuma{W5} boleh kalah dua kali~!"
 
 @PLY_JTM:348 PLY 00b1cd86
-(Damn it, some serious match this is. What a handicap.)
+(Sial, tanding serius macam apa ini. Timpang sekali.)
 
 @PLY_JTM:349 NAN 13f90c1b
-"{V1069}{W10}Okay,{W20} deal{W5} the tiles, deal{W5} the tiles."
+"{V1069}{W10}Ayo,{W20} bagikan{W5} batunya, bagikan{W5} batunya."
 
 @PLY_JTM:350 NAN f849ba2c
-"{V1070}{W5}Oh,{W20} Big Bro,{W15} that one,{W35} Rooon!"
+"{V1070}{W5}Oh,{W20} Kak,{W15} batu itu,{W35} Rooon!"
 
 @PLY_JTM:351 PLY b11abe63
-"Gah! D-damn!"
+"Gah! S-sial!"
 
 @PLY_JTM:352 NAN 95763aaf
-"{V1071}{W5}Okay,{W20} strip, strip~!"
+"{V1071}{W5}Oke,{W20} lepas, lepas~!"
 
 @PLY_JTM:353 PLY 4d172722
-"I can't help it..."
+"Mau bagaimana lagi..."
 
 @PLY_JTM:354 NAN 8dc9e886
-"{V1072}{W10}Whaaat?{W10} {W30}Why{W5} start from the bottom?!{W45} I can't believe you!"
+"{V1072}{W10}Apaaa?{W10} {W30}Kenapa{W5} mulai dari bawah?!{W45} Kakak keterlaluan!"
 
 @PLY_JTM:355 PLY 9551725a
-"It's my choice which one I take off first."
+"Terserah aku mau melepas yang mana duluan."
 
 @PLY_JTM:356 NAN f0d61674
-"{V1073}{W5}Ugh{W10}...{W55} I{W10} don't{W5} know{W30} where to{W5} look!"
+"{V1073}{W5}Ugh{W10}...{W55} Aku{W10} bingung{W5} harus{W30} lihat{W5} ke mana!"
 
 @PLY_JTM:357 PLY 03f7f1d1
-"Now, next, next."
+"Ayo, lanjut, lanjut."
 
 @PLY_JTM:358 PLY 7287e750
-"...Ah, self-draw win."
+"...Ah, menang ambil sendiri."
 
 @PLY_JTM:359 NAN f7bdb3c6
-"{V1074}{W10}Noooo!"
+"{V1074}{W10}Tidaaak!"
 
 @PLY_JTM:360 SYS f0e04d74
-And so the night wore on...
+Begitulah, malam pun semakin larut...
 
 @PLY_JTM:362 PLY df373304
-(Ugh, she's even wearing a school swimsuit... I bet she has a bra and panties under it.)
+(Aduh, dia bahkan pakai baju renang sekolah juga... Pasti di baliknya masih ada pakaian dalam lagi.)
 
 @PLY_JTM:363 PLY 87def984
-(And I'm already down to my underwear... I'm done for.)
+(Sementara aku sudah tinggal celana dalam... Tamat sudah riwayatku.)
 
 @PLY_JTM:364 PLY 2444dc00
-"Come on, Nana, discard already. I taught you to discard fast when you're the dealer after the deal, remember?"
+"Ayo, Nana, cepat buang batu. Kan sudah diajari kalau jadi bandar harus cepat buang batu setelah pembagian, ingat?"
 
 @PLY_JTM:365 NAN 6e749e45
-"{V1075}{W5}Mmm{W5}m,{W90} Big Bro,{W50} I have nothing to discard."
+"{V1075}{W5}Mmm{W5}m,{W90} Kak,{W50} tidak ada batu yang perlu kubuang."
 
 @PLY_JTM:366 PLY 38762747
-"Nothing to discard..."
+"Tidak ada yang perlu dibuang..."
 
 @PLY_JTM:367 PLY c175f2ea
-"I get wanting to keep everything, but discard the tile least likely to improve your hand..."
+"Kakak paham kalau kamu ingin menyimpan semuanya, tapi buang batu yang paling kecil kemungkinannya..."
 
 @PLY_JTM:368 NAN c5c7da4a
-"{V1076}{W5}No,{W20} that's not it.{W45} My hand's complete.{W50} I can win just like this."
+"{V1076}{W5}Bukan,{W20} bukan begitu.{W45} Tanganku sudah lengkap.{W50} Aku sudah menang dari awal."
 
 @PLY_JTM:369 PLY 72dd2860
-"What?! Does that mean heavenly hand?! That's a yakuman!"
+"Apa?! Jangan-jangan Tenhou?! Itu kan yakuman!"
 
 @PLY_JTM:370 NAN d6929d30
-"{V1077}{W5}Yaaay!{W20} I did it!{W20} Nana{W10} wins{W5}~!"
+"{V1077}{W5}Horeee!{W20} Berhasil!{W20} Nana{W10} menang{W5}~!"
 
 @PLY_JTM:371 PLY d03574e9
-"Ugh... how awful. To be finished off with a yakuman."
+"Ugh... kejam sekali. Dihabisi langsung dengan yakuman."
 
 @PLY_JTM:372 PLY d145e3cd
-"I'm out of points, too. Total defeat..."
+"Poinku juga habis. Kekalahan telak..."
 
 @PLY_JTM:373 PLY 1b5496f2
-"You beat me, Nana."
+"Kamu mengalahkan Kakak, Nana."
 
 @PLY_JTM:374 NAN 845ca1e3
-"{V1078}{W5}Ehehe,{W45} {Eo}Nana's{W5} strategy{W5} won.{W5}"
+"{V1078}{W5}Ehehe,{W45} {Eo}strategi{W5} Nana{W5} menang.{W5}"
 
 @PLY_JTM:375 PLY adf23421
-"...Right. Luck is part of skill, so I'll admit my loss honestly."
+"...Iya. Keberuntungan juga bagian dari kemampuan, jadi Kakak akui kekalahan ini."
 
 @PLY_JTM:376 PLY ed29584b
-"You've surpassed your big brother."
+"Kamu sudah melampaui kakakmu sendiri."
 
 @PLY_JTM:377 NAN 8fefb29f
-"{V1079}{W5}Ehehe,{W30} oh, it's nothing..."
+"{V1079}{W5}Ehehe,{W30} ah, biasa saja, kok..."
 
 @PLY_JTM:378 PLY 827158b7
 "...Nana."
 
 @PLY_JTM:379 NAN 0f8bcb9f
-"{V1080}{W5}What is it, Big Bro?"
+"{V1080}{W5}Ada apa, Kak?"
 
 @PLY_JTM:380 PLY 5ae9b529
-"...I'm a man, too. Since I lost, I'll gracefully take off my last piece."
+"...Kakak juga laki-laki. Karena sudah kalah, Kakak akan melepas potong terakhir dengan jantan."
 
 @PLY_JTM:381 NAN 7be96cb1
-"{V1081}{W5}Whaaat?!{W5} No! No!{W20} {Sp}You don't have to!"
+"{V1081}{W5}Apaaa?!{W5} Jangan! Jangan!{W20} {Sp}Tidak usah!"
 
 @PLY_JTM:382 PLY e42836f7
-"I can't do that. It's a serious match. The loser literally goes naked."
+"Tidak bisa begitu. Ini tanding serius. Yang kalah benar-benar harus telanjang."
 
 @PLY_JTM:383 NAN 1e878ce9
-"{V1082}{W10}Noooo!{W10} {W15}Nooo!{W10} {W15}Stooop!{W10}{W10}{W10}"
+"{V1082}{W10}Tidaaak!{W10} {W15}Jangaaan!{W10} {W15}Berhentiii!{W10}{W10}{W10}"
 
 @PLY_JTM:384 PLY 87c6578a
-"Here goes..."
+"Ini dia..."
 
 @PLY_JTM:386 NAN 1bd3a30a
-"{V1083}{W5}Noooo!{W40} Get out!{W20} Big Bro,{W40} you id{W5}iot!"
+"{V1083}{W5}Tidaaak!{W40} Keluar!{W20} Kakak,{W40} dasar bo{W5}doh!"
 
 @PLY_JTM:387 PLY 52159bd6
-"You're so cold to the loser. I haven't even taken it off yet."
+"Dingin sekali sikapmu pada yang kalah. Padahal belum sempat kulepas."
 
 @PLY_JTM:388 NAN 7c12f597
-"{V1084}{W10}I don't care! Geez!{W25} I'm quitting{W5} mahjong!"
+"{V1084}{W10}Masa bodoh! Ih!{W25} Aku berhenti{W5} main mahjong!"
 
 @PLY_JTM:389 PLY 6e248af7
-"Hahaha, don't say that. Let's play again."
+"Hahaha, jangan bilang begitu. Kapan-kapan kita main lagi."
 
 @PLY_JTM:390 NAN 9b231b5e
-"{V1085}{W10}...Grr,{W65} not{W10} for{W5} a{W5} while!"
+"{V1085}{W10}...Grr,{W65} tidak{W10} mau{W5} untuk{W5} sementara waktu!"
 
 @PLY_JTM:391 PLY 3e4243ce
-"Hahaha, good night, Nana."
+"Hahaha, selamat tidur, Nana."
 
 @PLY_JTM:392 NAN 41933c7d
-"{V1086}{W5}...Uh,{W60} yeah.{W65} Good night,{W20} Big Bro.{W50} That was fun.{W40} Thanks{W30} for playing with me."
+"{V1086}{W5}...Uh,{W60} iya.{W65} Selamat tidur,{W20} Kak.{W50} Tadi seru sekali.{W40} Terima kasih{W30} sudah menemani aku main."
 
 @PLY_JTM:393 SYS ac408db7
-And so, my days of playing mahjong with Nana came to a close, at least for now.
+Begitulah, hari-hariku bermain mahjong bersama Nana pun berakhir, setidaknya untuk saat ini.
