@@ -1,0 +1,170 @@
+# ERI_TEL -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_TEL:9 PLY 31318805
+"Halo, ini {Nm}."
+
+@ERI_TEL:11 ERI 08a0f5ba
+"{V1226}{W8}Ah,{W15} {Nm}?{W24} Ini{W8} aku,{W30} Futami{W2} Eriko."
+
+@ERI_TEL:12 PLY 29398dca
+"Ah! Futami?"
+
+@ERI_TEL:14 PLY 28c5d3a3
+"Ada apa? Jarang kamu menelepon."
+
+@ERI_TEL:15 ERI c2cea544
+"{V1227}{W8}Yah..."
+
+@ERI_TEL:16 PLY 53cf1dd0
+"Ada keperluan?"
+
+@ERI_TEL:18 ERI 150d5234
+"{V1228}{W8}...{W5}Yah,{W1} maaf{W1} harus{W1} menyampaikannya,{W37} tapi{W4} akhir{W4} pekan ini,{W6} aku nggak bisa datang."
+
+@ERI_TEL:22 PLY ebfb2f05
+"Eh, beneran?"
+
+@ERI_TEL:23 ERI 7a126e05
+"{V1229}{W5}Maafkan aku...{W42} Ada hal yang nggak bisa kulalaikan{W1}..."
+
+@ERI_TEL:24 PLY 876a2929
+"Begitu..."
+
+@ERI_TEL:26 ERI 001dc6c3
+"{V1230}{W12}Mau{W2} tanyakan{W9} lagi{W5} kepadaku{W1}{W1}{W1}?{W33} Mungkin{W1} aku{W1} malah{W1} bisa{W1} pergi{W8}."
+
+@ERI_TEL:27 PLY 541c3cfd
+"Mengerti."
+
+@ERI_TEL:29 ERI d9b94bd6
+"{V1231}{W12}Kalau begitu,{W30} selamat malam."
+
+@ERI_TEL:30 PLY 54db2b27
+"Selamat malam."
+
+@ERI_TEL:34 PLY f75d6b6c
+(Sungguh kecewa...)
+
+@ERI_TEL:36 ERI 78919377
+"{V1232}{W8}Ah,{W15} {Nm}?{W21} Ini{W8} aku,{W30} Futami{W2} Eriko."
+
+@ERI_TEL:37 ERI 13bb0b87
+"{V1233}{W5}...Ada apa?{Ti0} {Ti2}Itu,{W3} pertanyaanku{W1} juga{W3}."
+
+@ERI_TEL:38 PLY 122df4f6
+"Hah?"
+
+@ERI_TEL:39 ERI 01b9e6f2
+"{V1234}{W10}Hari{W3} ini{W1},{W27} kamu tidak muncul."
+
+@ERI_TEL:40 PLY 2b71acec
+"...Ah!"
+
+@ERI_TEL:41 PLY 8902af50
+(Betul juga... Aku janjian dengan Futami...)
+
+@ERI_TEL:42 ERI ad45c423
+"{V1235}{W8}Permainan yang bagus{W3}{W3}, {Nm}{W3}.{W45} Meninggalkanku{W4} begitu{W4} saja{W4}."
+
+@ERI_TEL:43 PLY f51a1681
+"M-maaf, Futami."
+
+@ERI_TEL:44 PLY f78578bc
+"Um... gimana ya... Maaf... Apa pun yang kukatakan cuma alasan belaka..."
+
+@ERI_TEL:45 PLY f8e04961
+"Aku nggak akan berbuat begitu lagi! Aku akan mengajakmu lagi nanti, jadi maafkan aku! Tolong!"
+
+@ERI_TEL:46 ERI 0d80b9d5
+"......"
+
+@ERI_TEL:47 ERI 1b99a705
+"{V1237}{W8}Baiklah.{W42} Kumaafkan{W3} kamu."
+
+@ERI_TEL:48 PLY c9918b04
+"Beneran?"
+
+@ERI_TEL:49 ERI fe60c1a0
+"{V1238}{W8}Tapi,{W47} jangan berbuat begitu lagi."
+
+@ERI_TEL:50 PLY ce7e3739
+"Iya, aku tahu."
+
+@ERI_TEL:51 ERI 66f4f160
+"{V1239}{W12}Selamat malam."
+
+@ERI_TEL:52 PLY a1725b56
+"S-selamat malam, Futami."
+
+@ERI_TEL:53 PLY 3c27ee02
+(Meninggalkan janjian itu masalah besar...)
+
+@ERI_TEL:54 ERI 5a1f9fca
+"{V1240}{W5}Ah,{W15} {Nm}?{W27} Ini{W8} aku,{W42} Futami{W3} Eriko."
+
+@ERI_TEL:55 ERI 5c6f54b3
+"{V1241}{W12}Aku{W5} mengganggu{W1}?"
+
+@ERI_TEL:56 PLY d8a7aace
+"Bukan, sama sekali. Aku senang kamu menelepon."
+
+@ERI_TEL:57 ERI 80a8188f
+"{V1242}{W12}Begitu..."
+
+@ERI_TEL:58 PLY a6c5705f
+"...Ada sesuatu yang terjadi?"
+
+@ERI_TEL:59 ERI 60b11869
+"{V1243}{W12}Tidak{W4} ada apa-apa.{W60}...{W8} Hanya saja..."
+
+@ERI_TEL:60 PLY 9e919dbd
+"Hanya saja?"
+
+@ERI_TEL:61 ERI 9339c438
+"{V1244}{W15}Menghabiskan{W3} malam sendirian{W4}...{W48} aku hanya{W2} merasa{W3} kesepian."
+
+@ERI_TEL:62 PLY 7cb658b8
+"Hah...?"
+
+@ERI_TEL:63 PLY 9f3a09f2
+"Kamu, merasa kesepian saat sendiri, Futami..."
+
+@ERI_TEL:64 ERI 3da86149
+"{V1245}{W8}Aneh{W5}, bukan?"
+
+@ERI_TEL:65 PLY 511b320d
+"I-iya."
+
+@ERI_TEL:66 ERI 7be0268d
+"{V1246}{W10}Bahkan{W3} aku{W3} terkejut{W6}.{W60} {Nm}{W3}, aku tak pernah membayangkan{W4} ingin mendengar{W45} suaramu..."
+
+@ERI_TEL:67 PLY 2ca64493
+"Futami..."
+
+@ERI_TEL:69 ERI 10ca576d
+"{V1247}{W8}Kalau{W3} ke{W3} sekolah,{W21} kita bisa{W4} ngobrol{W4} lagi,{W33} tapi aku tak bisa menunggu itu...{W27} Aku{W1} tak pernah membayangkannya."
+
+@ERI_TEL:70 ERI ad22f144
+"{V1248}{W8}Hati{W5} manusia{W2} itu{W8} memang{W4} hal{W2} yang{W2} aneh{W2}.{W63} Bahkan{W3} perasaanku{W33} sendiri{W2} tak terkendali."
+
+@ERI_TEL:71 PLY 94089abe
+"...Bukan justru itu yang membuatnya baik?"
+
+@ERI_TEL:72 ERI 6d22d53d
+"{V1249}{W8}Fufu{W5}{W3}{W3},{W30} mungkin kamu benar."
+
+@ERI_TEL:73 ERI 0a4012a9
+"{V1250}{W8}...{W8}Kalau begitu,{W21} kututup teleponnya.{W43} Selamat malam, {Nm}."
+
+@ERI_TEL:74 PLY 6783394f
+"Yakin?"
+
+@ERI_TEL:75 ERI c56957a3
+"{V1251}{W5}Iya,{W66} aku tidak{W4} kesepian{W4} lagi.{W45} Bisa{W3} tidur.{W57} Terima kasih."
+
+@ERI_TEL:76 PLY 2bd11876
+"...Selamat malam, Futami."
+
+@ERI_TEL:77 ERI 3c315373
+"{V1252}{W8}Selamat malam..."
