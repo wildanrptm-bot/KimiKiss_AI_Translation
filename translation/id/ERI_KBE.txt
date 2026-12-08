@@ -1,0 +1,152 @@
+# ERI_KBE -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_KBE:40 ERI eff1e968
+"{V0600}{W8}Heh,{W3}{W1}{W40}{Ec}{W5}{Eo} permainan yang bagus, {Nm}."
+
+@ERI_KBE:42 PLY daeef43c
+"Ah! F-Futami!"
+
+@ERI_KBE:45 ERI e52582d9
+"{V0601}{W10}Sedang bereksperimen{W5} juga,{W4} ternyata?"
+
+@ERI_KBE:46 PLY 62752346
+"B-bukan, bukan seperti itu."
+
+@ERI_KBE:49 ERI f74464bc
+"{V0602}{W12}Mungkin aku{W12} harus{W45} mencari{W5} cowok{W1} lain{W8} untuk{W1} {Ec}bereksperimen{W4} bersama{W6}."
+
+@ERI_KBE:50 PLY 2ca64493
+"Futami..."
+
+@ERI_KBE:52 ERI b094faed
+"{V0603}{W8}Kamu tak keberatan?"
+
+@ERI_KBE:53 PLY 2d752b11
+"Itu... kuharap kamu tidak..."
+
+@ERI_KBE:54 ERI fd2e7b11
+"{V0604}{W5}...Kamu{W3} begitu{W8} egois."
+
+@ERI_KBE:55 PLY bad3355d
+"Iya..."
+
+@ERI_KBE:56 PLY cd9776e5
+"Maaf... Futami... Aku nggak tahu harus bilang apa..."
+
+@ERI_KBE:57 ERI/PLY 0d80b9d5
+"......"
+
+@ERI_KBE:59 ERI af73663b
+"{V0605}{W2}...{W3}Hanya{W4} kali{W4} ini."
+
+@ERI_KBE:61 ERI 1f5990a8
+"{V0606}{W15}Kalau{W5} aku{W3} menangkapmu{W1} bersama{W1} dia{W1} lagi,{W75} {Nm},{W3} kamu{W2} bahkan{W6} tak lagi{W6} jadi teman."
+
+@ERI_KBE:62 PLY f3e6556e
+"Iya, aku mengerti."
+
+@ERI_KBE:64 ERI 626aa8b7
+"{V0607}{W6}Sampai jumpa."
+
+@ERI_KBE:67 PLY d662dece
+(Maaf... Futami. ...Aku pria yang menyedihkan...)
+
+@ERI_KBE:68 PLY 772be3f3
+(Perasaanku harus segera kuluruskan. Sebelum tak bisa ditarik lagi...)
+
+@ERI_KBE:69 ERI bfa8bf3b
+"{V0608}{W8}Heh,{W3}{W1}{W80} {Eh}jadi kamu{W1} masih{W1} bereksperimen{W1} dengan{W5} cewek{W12} itu,{W6} ya{W1}."
+
+@ERI_KBE:72 ERI 0792c783
+"{V0609}{W15}Kamu begitu menyukai cewek itu?"
+
+@ERI_KBE:73 ERI 5596153f
+"{V0610}{W12}Aku{W2} bisa{W2} mengerti{W1} kenapa{W1}.{W1}{W42} Toh, dia{W4} terlihat{W1} penyayang."
+
+@ERI_KBE:74 ERI 1d45349b
+"{V0611}{W12}Aku bisa mengerti.{W45} Toh, dia cewek yang imut."
+
+@ERI_KBE:75 ERI c630141e
+"{V0612}{W12}Aku{W2} bisa{W2} mengerti{W2}...{W1}{W25} Toh, dia{W1} cukup{W1} cantik{W4}."
+
+@ERI_KBE:76 ERI 81445d1e
+"{V0613}{W17}Aku{W2} bisa{W2} mengerti{W1}...{W1}{W40} Toh, dia{W5} terlihat{W3} sehat."
+
+@ERI_KBE:77 ERI 8ec46da9
+"{V0614}{W12}Aku{W2} bisa{W2} mengerti{W1}...{W1}{W30} Toh, dia{W5} terlihat{W5} seperti{W1} cewek{W1} yang lembut."
+
+@ERI_KBE:78 ERI c01f2ed9
+"{V0615}{W12}Aku{W2} bisa{W2} mengerti{W1}...{W1}{W33} Toh, dia{W5} cewek{W1} yang rasional."
+
+@ERI_KBE:79 ERI 154b0fad
+"{V0616}{W10}Selamat tinggal, aku tak akan melihatmu lagi."
+
+@ERI_KBE:80 PLY 299df50c
+"Ah... tunggu, Futami."
+
+@ERI_KBE:83 ERI 81ab25f9
+"{V0617}{W12}Selamat tinggal.{W45} Eksperimennya{W4} sudah usai."
+
+@ERI_KBE:84 PLY 8cccea6e
+"Ah... Futami...!"
+
+@ERI_KBE:85 PLY 471fac2d
+(...Aku, kulakukan hal yang tak akan pernah bisa ditarik kembali...)
+
+@ERI_KBE:86 PLY 0050b859
+(Futami... maaf...)
+
+@ERI_KBE:88 ERI b0bfd420
+"{V0618}{W10}Heh,{W51} {Eo}permainan yang bagus, {Nm}."
+
+@ERI_KBE:90 ERI 5126b705
+"{V0619}{W13}Kali ini eksperimen{W5} dengan cewek itu?"
+
+@ERI_KBE:91 PLY 581945bc
+"I-itu..."
+
+@ERI_KBE:92 ERI 41e901df
+"{V0620}{W8}Bodoh{W2} sekali{W1}..."
+
+@ERI_KBE:93 ERI 919afee2
+"{V0621}{W15}Maafkan{W5} aku,{W27} sudah membuatmu{W8} menuruti{W1} aku{W1} selama{W1} ini.{W50}{Fm1}{Eo} Mulai{W1} sekarang,{W1} lakukan{W1} sesukamu."
+
+@ERI_KBE:95 ERI 800cd828
+"{V0622}{W15}Eksperimen{W8} kita{W1} bersama{W1} sudah{W3} usai{W4}."
+
+@ERI_KBE:96 ERI e0b4d045
+"{V0623}{W15}Selamat tinggal."
+
+@ERI_KBE:97 PLY 37788190
+"Ah{!} Futami!"
+
+@ERI_KBE:98 PLY e0164981
+(Aku... aku... tak ada harapan. Tidak bisa memilih satu saja, ragu-ragu, menunda sampai sekarang...)
+
+@ERI_KBE:99 PLY 4de7c50b
+(Aku... aku...)
+
+@ERI_KBE:100 ERI f9150de2
+"{V0624}{W10}Heh,{W48} {Eo}Permainan{W2} yang bagus{W3} memang,{W5} {Nm}."
+
+@ERI_KBE:101 ERI 2c7ec5f3
+"{V0625}{W8}Heh,{W42}{Fe8}{Eo} Mengatakan{W2} sudah{W8} lupa{W8} tentang itu{W2}{W3},{W45} alasan{W4} kaku{W1} seperti itu{W4} tak akan berhasil padaku."
+
+@ERI_KBE:102 PLY 6b410038
+"Ugh..."
+
+@ERI_KBE:103 ERI ca9eb6d0
+"{V0626}{W12}Kali{W6} ini,{W57} kamu{W2} memamerkan{W1} eksperimenmu{W4} dengan{W4} cewek{W1} itu{W1} tepat{W2} di depanku,{W50}{Fe8m3} begitulah{W1} cara{W3}mu yang{W2} rumit{W2}."
+
+@ERI_KBE:104 ERI 816451fe
+"{V0627}{W12}Heh,{W45} {Eo}Permainan{W2} yang bagus{W2} memang,{W2} {Nm}."
+
+@ERI_KBE:105 ERI 11b69d4d
+"{V0628}{W12}{Ec}Heh,{W66} {Eo}Mengatakan{W3} kamu{W5} sudah{W6} lupa{W1} tentang{W2} itu{W3},{W60} alasan{W1} kaku{W5} seperti{W4} itu{W4} tak akan berhasil padaku."
+
+@ERI_KBE:106 ERI 05b4c711
+"{V0629}{W12}Eksperimen{W7} lagi,{W4} dan{W4} sekarang{W4}{W5}{W7}{W11}{W12}...{W60}{Fe3} dengan{W81} cewek{W1} baru{W6} kali ini{W1}, dipamerkan{W1} kepadaku{W2}{W2}{W2}{W2}{W2}{W3}{W3}.{W47}{Fe1}{Eh} Aku{W5} tak pernah{W2} membayangkannya{W1} darimu{W1}{W2}{W1}."
+
+@ERI_KBE:107 PLY f3cc5197
+"A-aku nggak bermaksud seperti itu..."
