@@ -1,0 +1,260 @@
+# MAO_MKI -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@MAO_MKI:49 MAO 9e3c9325
+"{V1533}Maaf. {W30}Aku sama sekali{W10} tak tertarik, {W10}pada omongan begituan."
+
+@MAO_MKI:52 MAO dd3d3e4c
+"{V1534}Yaelah, {W15}aku nggak mau dengar hal yang berbelit itu, {W15}oke?"
+
+@MAO_MKI:53 PLY 6c6b1e77
+"I-iya..."
+
+@MAO_MKI:54 MAO 181ac274
+"{V1535}{W5}Aku nggak pandai{W5} soal itu{W5}, tahu...{W30} omongan{W3} begituan..."
+
+@MAO_MKI:55 MAO aebbf979
+"{V1536}Maaf bilang begini, {W30}tapi topik itu membosankan..."
+
+@MAO_MKI:56 PLY 499877e1
+"B-begitu?"
+
+@MAO_MKI:57 MAO d2d83738
+"{V1537}Hmm...{W40} Daripada itu, {W25}{F2}ayom bahas yang lebih seru. {W30}{Ec}Oke?"
+
+@MAO_MKI:60 MAO 5915cebd
+"{V1538}{W10}Hei, {W15}hei{W5}, {W20}tolong jangan bahas itu{W5}."
+
+@MAO_MKI:62 MAO ce94d2c4
+"{V1528}{W5}Hmm{W3}{W3}, {W60}sebenarnya{W2}{W2}{W2} kedengeran menarik{W3}{W3},{W8} tapi..."
+
+@MAO_MKI:65 MAO 8f0d822e
+"{V1529}{W5}Hmm{W3}{W5}, {W65}aku nggak lagi mood{W8} bahas itu {W10}sekarang{W5}..."
+
+@MAO_MKI:66 MAO 0501c461
+"{V1530}{W5}Ooh, {W45}topik{W5} yang nggak buruk{W8}."
+
+@MAO_MKI:67 MAO 58283635
+"{V1531}{W3}Hmm{W2}{W3}, {W50}kedengeran seru{W3}{W3}, tapi{W15} bukan{W3} sekarang."
+
+@MAO_MKI:69 MAO 17f25f8d
+"{V1532}{W3}Hei, {W15}hei{W5}, {W30}dibilang begitu{W8} sekarang{W8}, {W3}mauku{W2} aku ngapain..."
+
+@MAO_MKI:71 MAO 224d1633
+"{V1553}{W10}Eeh?! {W30}T-tiba-tiba,{W30} {W10}ngomong apa{W5} sih?!"
+
+@MAO_MKI:72 PLY 6c1b2754
+"S-sorry."
+
+@MAO_MKI:83 MAO 575403c1
+"{V1920}{W5}Hm?"
+
+@MAO_MKI:84 SYS 9b3cbf89
+{Ti0}{Ti2}Menatap...
+
+@MAO_MKI:85 MAO 78423455
+"{V1921}{W5}Ada apa? {W33}Kenapa{W5} tiba-tiba{W8} diam? {W3}{W30}{Sd}Selesai{W8} sudah ngobrolnya?"
+
+@MAO_MKI:86 PLY 1c80789b
+"B-bukan, bukan itu..."
+
+@MAO_MKI:89 PLY 439f97f3
+"Mao."
+
+@MAO_MKI:90 MAO 7da54a36
+"{V1922}{W5}Hm?"
+
+@MAO_MKI:94 MAO 0d80b9d5
+"......"
+
+@MAO_MKI:96 MAO 968717cd
+"{V1924}{W8}K-{W30}kenapa? {W30}Kamu kenapa,{W15} tiba-tiba{W3} nyengir{W3} begitu?"
+
+@MAO_MKI:97 MAO bb67983f
+"{V1925}{W3}Nggak keren, {W15}ketawa{W5} karena inget hal kayak gitu."
+
+@MAO_MKI:98 PLY 76a622ad
+"Bukan, bukan seperti itu..."
+
+@MAO_MKI:100 MAO b9e3a604
+"{V1926}Hm?"
+
+@MAO_MKI:103 MAO 516227a0
+"{V1927}{Sp}{W8}K-{W30}kenapa? {W30}Alismu berkerut. {Sd}{Fe9m7}{W15}Kekedek{W5} lidah atau gimana?"
+
+@MAO_MKI:104 PLY 384136a9
+"B-bukan... Bukan apa-apa..."
+
+@MAO_MKI:113 MAO a4e2b57c
+"{V1928}{W5}Aduh{W5}{W3}!"
+
+@MAO_MKI:114 PLY 77e38448
+"Ah, m-maaf!"
+
+@MAO_MKI:115 MAO cf71a9e8
+"{V1929}{W8}Yaelah, {W15}ngapain begitu? {W30}Aku nggak bisa menang lawanmu{W5}{W5} adu{W3} kekuatan. {W15}Sekarang bukan masa{W3} kecil{W3} kita lagi{W3}, tahu."
+
+@MAO_MKI:116 PLY e1eed651
+"I-iya, kamu benar. Hahaha..."
+
+@MAO_MKI:118 MAO b3b5a584
+"{V1539}{W5}Hmm{W3}{W5}...{W60} entah{W3} kenapa{W30} ngobrolan{W5} kita nggak{W1} nyambung."
+
+@MAO_MKI:119 PLY 511b320d
+"I-iya."
+
+@MAO_MKI:120 MAO 8b30b859
+"{V1540}{W3}...{W10}Hei, {W33}bosan{W8} ngobrol{W5} denganku{W15}?"
+
+@MAO_MKI:121 PLY ae3874ee
+"B-bukan, sama sekali nggak."
+
+@MAO_MKI:122 MAO 15960135
+"{V1541}{W5}Begitu{W3} ya? {W45}{F6}{Ec}Kalau begitu{W5} tidak apa-apa, tapi..."
+
+@MAO_MKI:123 MAO 49e70b60
+"{V1542}{W5}Fufu, {W60}aku bercanda{W8}{W3},{W30} bercanda{W5}{W5}.{W25} {Eh}Lihat, merah{W3} banget wajahmu,{W20} polos sekali{W8}{W8}.{Eo}"
+
+@MAO_MKI:124 PLY cb788239
+(Ugh... panik sekali, aku nggak tahu lagi apa yang terjadi.)
+
+@MAO_MKI:125 MAO 6f41a8a8
+"{V1543}Nah kan,{W10} kamu{W5} malu sendiri{W5}.{Ec}"
+
+@MAO_MKI:126 PLY 499877e1
+"B-begitu?"
+
+@MAO_MKI:127 MAO 31c3d3f0
+"{V1544}{W5}Bukannya lebih baik kita coba topik{W8} yang lain{W3}{W5}?"
+
+@MAO_MKI:128 PLY eb4f502b
+(Baiklah! Saatnya ganti topik dan pikirkan yang lain!)
+
+@MAO_MKI:129 MAO dde597be
+"{V1560}{W5}{Nn}{W5}, {W50}kamu punya pesona{W3} banyak, tahu."
+
+@MAO_MKI:130 MAO 60a56911
+"{V1561}{W3}Itu bener. {W45}Akulah{W5} yang tahu, jadi nggak salah{W5}. {W30}{Eo}Detak jantungku{W3} cepat{W5} kalau kita ngobrol{W12} bersama."
+
+@MAO_MKI:131 PLY 6442e32f
+"T-terima kasih..."
+
+@MAO_MKI:132 PLY 0d30e523
+(Ugh... detak jantungku kencang dan aku nggak tahu lagi apa yang terjadi.)
+
+@MAO_MKI:133 MAO 0968ff00
+"{V1562}{W8}Fiuh..."
+
+@MAO_MKI:134 PLY c8ed5e4a
+"Kenapa, Mao?"
+
+@MAO_MKI:135 MAO e2016105
+"{V1563}{W5}...{W8}Belakangan ini{W5}{W5}, {W40}{Eo}bra-ku{W5} sempit lagi.{W3}"
+
+@MAO_MKI:136 PLY 57f4ee88
+"K-kata sih?!"
+
+@MAO_MKI:137 MAO f3ce3d08
+"{Nn}, {W7}{V1564}{W8}mau pegang{W3} dan lihat?"
+
+@MAO_MKI:138 PLY b6b3717a
+"W-kenapa ngomong begitu, tiba-tiba?!"
+
+@MAO_MKI:139 MAO 49e70b60
+"{V1565}{W5}Fufu, {W60}aku bercanda{W8}{W3}, {W30}bercanda{W5}{W5}. {W25}{Eh}Lihat, merah{W3} banget kamu,{W20} polos sekali{W8}{W8}.{Eo}"
+
+@MAO_MKI:140 PLY cb788239
+(Ugh... panik sekali, aku nggak tahu lagi apa yang terjadi.)
+
+@MAO_MKI:141 MAO fbf47fa7
+"{V2732}{W5}Aah, {W15}maaf, {W3}{F9}{Nn}. {W10}Aku barusan{W5} inget{W3} ada urusan."
+
+@MAO_MKI:142 PLY f596f20c
+"Hah? Beneran?"
+
+@MAO_MKI:143 MAO 62b461d8
+"{V2733}{W5}Maaf. {W18}Sampai nanti."
+
+@MAO_MKI:144 PLY 1f144e40
+(Ah... dia sudah pergi... Percakapannya memang nggak jalan...)
+
+@MAO_MKI:145 MAO 7d68dbca
+"{V2734}{W5}G-{W30}geez{W3}! {W30}{Ec}Sering bilang hal begituan, {W15}{Eo}nggak malu?"
+
+@MAO_MKI:146 PLY 122df4f6
+"Hah?"
+
+@MAO_MKI:147 MAO 3cbed6e7
+"{V2735}{W5}Sekarang{W3} aku yang malu! {W50}{F8}Pikirkan topik yang{W3}{W2} lebih baik{W5}, {W8}{W2}{W8}{W2}{W1}{W1}oke!"
+
+@MAO_MKI:148 MAO b8fb311a
+"{V2736}{W5}Sampai{W2} nanti, {Ec}{Nn}."
+
+@MAO_MKI:149 PLY 5ad65645
+"Ah... Mao..."
+
+@MAO_MKI:149 PLY 3d796206
+(Dia pergi... Kuberbicara terlalu banyak hal memalukan, ya?)
+
+@MAO_MKI:150 MAO cc658835
+"{V2737}{W5}Aaah{W5}, {W45}hampir waktunya{W3}. {W45}Ingin ngobrol lagi dengan {Nn}{W3}, {W3}sih."
+
+@MAO_MKI:151 PLY 851b6dc4
+"Iya."
+
+@MAO_MKI:152 MAO 8c2a683f
+"{V2738}{W5}Sampai nanti. {W30}Seru, {W8}{Nn}."
+
+@MAO_MKI:153 PLY 2a7133fc
+"Iya, sampai nanti, Mao."
+
+@MAO_MKI:154 MAO 7d67c270
+"{V2739}{W3}Ah... {W35}{F9}masih mau lanjut ngobrol{W5}, tapi {W15}sebentar lagi harus jalan."
+
+@MAO_MKI:155 PLY e43f389d
+"Begitu."
+
+@MAO_MKI:156 MAO 643dd7f7
+"{V2740}{W5}Sampai nanti. {W30}Seru, {W8}{Nn}."
+
+@MAO_MKI:157 MAO 440494cb
+"{V2741}{W5}Hampir waktunya {F1}pelajaran{W5}{W5}{W5} mulai."
+
+@MAO_MKI:158 MAO 68cf91e5
+"{V2742}{W10}Yah,{W8} sampai nanti, {W8}{Nn}."
+
+@MAO_MKI:159 PLY e03a6130
+"Iya, sampai nanti."
+
+@MAO_MKI:160 MAO 10cbb014
+"{V2743}{W15}Yah, {W15}aku jalan dulu ya, {W5}{Nn}."
+
+@MAO_MKI:161 PLY a57547b7
+"Iya, sampai nanti, Mao."
+
+@MAO_MKI:162 MAO c8324091
+"{V2744}{W10}Sampai nanti."
+
+@MAO_MKI:163 PLY 56ff50e4
+"Mao, maaf. Sebentar lagi aku harus jalan."
+
+@MAO_MKI:164 MAO 624a54ad
+"{V2745}{W8}Hah? {W5}Beneran? {W20}Kenapa?"
+
+@MAO_MKI:165 PLY edad0425
+"Ada urusan..."
+
+@MAO_MKI:166 MAO 186bcb5e
+"{V2746}{W13}Beneran? {W40}Padahal lagi seru{W5}{W1}{W2}{W1}..."
+
+@MAO_MKI:167 PLY 5603bf05
+"Kita lanjutkan percakapannya lain kali."
+
+@MAO_MKI:168 MAO b901a961
+"{V2747}{W8}Mau bagaimana lagi... {W42}{F3}Kalau begitu, {W12}sampai nanti, {Nn}."
+
+@MAO_MKI:169 MAO 9401486c
+"{V2748}Oh, {W3}begitu."
+
+@MAO_MKI:170 MAO c1be1c2f
+"{V2749}{W8}Kalau begitu, {W3}sampai nanti, {W5}{Nn}."
