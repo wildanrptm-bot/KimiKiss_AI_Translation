@@ -1,0 +1,239 @@
+# ASU_KBE -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ASU_KBE:38 ASU f1b83597
+"{V0487}{Nm}..."
+
+@ASU_KBE:40 PLY b681e81b
+"Ah! S-Sakino!"
+
+@ASU_KBE:42 ASU 096aad23
+"{V0488}{W15}Barusan...{W66} kamu{W4} sedang ngapain?"
+
+@ASU_KBE:43 PLY 581945bc
+"I-itu..."
+
+@ASU_KBE:47 ASU ba6d099e
+"{V0489}{W15}Aku{W1} terlalu{W1} jauh{W4} untuk{W1} melihatnya{W1} dengan jelas{W1}{W1}, tapi{W1}...{W84} {Eh}kamu dan{W1} cewek{W1} itu,{W36} keliatan{W1} lumayan{W4} dekat, ya?"
+
+@ASU_KBE:48 PLY 0d80b9d5
+"......"
+
+@ASU_KBE:52 ASU 77259885
+"{V0490}{W3}...{W3} {Nm},{W1} bagimu,{W2} apakah aku{W9}...{W57} masih{W1} hanya{W1} seorang{W1} teman{W4}{W4}?{W42} {Fm6}{Ec}Maksudmu kita harus tetap jadi teman baik{W3} saja{W3}?"
+
+@ASU_KBE:53 PLY 98d86410
+"Sakino..."
+
+@ASU_KBE:54 ASU 61a9ba4c
+"{V0491}{W12}Kan,{W1}{W75} aku{W8}...{W6} aku{W4} lambat menyadari hal-hal begituan... {W45}{Fe9}{Eo}Kalau kamu nggak bilang langsung,{W25} {Ec}aku nggak akan mengerti..."
+
+@ASU_KBE:56 ASU 1f1ed8cb
+"{V0492}{W5}...{W3}Jangan{W5} khawatir,{W5}{W51} aku sudah biasa diminta{W3} jadi teman saja{W3}..."
+
+@ASU_KBE:57 ASU c9c325e7
+"{V0493}{W12}Kulakukan dengan bener,{W81} aku akan jadi teman{W9} yang baik{W5}{W6}...{W40} {Ec}Kupastikan..."
+
+@ASU_KBE:58 PLY 560aa0d7
+"Itu... kamu cuma salah lihat."
+
+@ASU_KBE:60 ASU f2e42aa9
+"{V0494}{W8}Hah?"
+
+@ASU_KBE:61 PLY 1c8be33b
+"Nggak ada apa-apa antara aku dan cewek itu... Bukan yang kamu pikirkan, Sakino..."
+
+@ASU_KBE:62 ASU ac261dde
+"{V0495}{W12}Beneran?{W6}"
+
+@ASU_KBE:63 PLY 751ce1bc
+"Iya... beneran."
+
+@ASU_KBE:64 ASU 088f3a12
+"{V0496}{W8}{Nm}..."
+
+@ASU_KBE:65 ASU f2e94798
+"{V0497}{W12}...{W3}Oh{W2}...{W8} begitu,{W30} maaf.{W30} Aku membuat{W4} keributan{W3} besar."
+
+@ASU_KBE:66 ASU bea8d5b6
+"{V0499}{W12}Oke! {Ti2}{W60}Aku percaya kamu, {Nm}!"
+
+@ASU_KBE:67 ASU d5e40e24
+"{V0500}{W5}...{W3}Tapi,{W72} aku nggak mau melihat itu lagi.{W78} {Fe9}Kamu{W1} mengerti,{W1} kan?{W1}"
+
+@ASU_KBE:68 PLY 7f2390da
+"Iya, aku mengerti."
+
+@ASU_KBE:71 ASU c4764870
+"{V0501}{W8}Dah,{W6} {Nm}.{W30} {Ec}Sampai nanti."
+
+@ASU_KBE:75 PLY d8abd815
+(Maaf... Sakino. ...Aku pria yang menyedihkan...)
+
+@ASU_KBE:76 PLY 772be3f3
+(Perasaanku harus segera kuluruskan. Sebelum terlambat...)
+
+@ASU_KBE:77 ASU 606ce7df
+"{V0502}{W12}{Nm}..."
+
+@ASU_KBE:78 ASU b7503ddc
+"{V0503}{W12}Seharusnya aku{W4} nggak{W1} percaya padamu,{W60} {Nm}..."
+
+@ASU_KBE:79 PLY f725dd6d
+"Kenapa..."
+
+@ASU_KBE:81 ASU ebbc7859
+"{V0504}{W12}Kamu orang yang menyedihkan,{W4}{W23} {Nm}.{W97} {F6}Hanya karena{W8} aku{W5} buta{W4} soal{W4} cinta...{W58} {Ec}ternyata kamu bisa menipuku."
+
+@ASU_KBE:83 ASU fe9be493
+"{V0505}{W12}Kalau{W5} kamu{W2} suka{W1} orang{W1} lain{W1},{W5} kenapa{W1} nggak bilang saja?{W60} Katakan{W1} dengan jujur{W2}{W5}{W5}{W1}!"
+
+@ASU_KBE:84 ASU d38ff86c
+"{V0506}{W13}Cewek tadi{W1}...{W48} dia cantik{W1} sekali, ya?{W59} {Fe9}Dan,{W60} dia terlihat begitu kalem{W3},{W42} dan penyayang{W3}..."
+
+@ASU_KBE:85 ASU 8eab982c
+"{V0507}{W10}Aku{W8} nggak{W4} ada apa-apanya{W3} dibanding dia..."
+
+@ASU_KBE:86 ASU 4071fdf1
+"{V0508}{W12}Cewek tadi,{W60} dia anak{W4} kelas 1,{W3} kan?{W102} Mungil,{W45} dan imut sekali..."
+
+@ASU_KBE:87 ASU 9cdf6dda
+"{V0509}{W10}Aku{W8} nggak{W3} ada apa-apanya{W4} dibanding dia..."
+
+@ASU_KBE:88 ASU 8d82a634
+"{V0510}{W12}Cewek tadi{W3},{W43} itu Mizusawa{W3} dari kelas 3, kan?{W77} {Ec}Dia cantik{W3} dan terkenal{W2}, kan{W2}?"
+
+@ASU_KBE:90 ASU abe02e39
+"{V0511}{W12}Kulitnya putih{W3},{W45} posturnya bagus,{W45} begitu feminin..."
+
+@ASU_KBE:91 ASU b6bb4c99
+"{V0512}{W10}Aku{W8} nggak{W4} ada apa-apanya{W4} dibanding dia..."
+
+@ASU_KBE:92 ASU 2b834fbd
+"{V0513}{W12}Cewek tadi,{W33} itu Futami{W3}, kan?{W1}{W1}{W1}{W87} {Ec}Dia benar-benar{W12} pintar{W8} dan terkenal{W15}{W4}{W4}, kan?"
+
+@ASU_KBE:93 ASU 35730b16
+"{V0514}{W3}...Ternyata benar,{W9} {Nm}.{W54} Kamu suka{W1} cewek{W8} yang pintar{W1}, ya?"
+
+@ASU_KBE:94 ASU c09381cd
+"{V0515}{W15}Orang sepertiku{W8} dari awal{W24} memang{W4} nggak{W3} akan{W3} punya{W1} peluang{W4} dari{W1} awal{W1}{W1}{W1}..."
+
+@ASU_KBE:95 ASU 615d7cb1
+"{V0516}{W12}Cewek tadi,{W49} dia nona terkenal itu,{W6}{W4} Shijou,{W3}{W3} kan?{W4}"
+
+@ASU_KBE:96 ASU ed5d33df
+"{V0517}{W8}Rapi{W4} dan{W1} elegan,{W1} anggun,{W60} begitu lembut..."
+
+@ASU_KBE:97 ASU e4939057
+"{V0518}{W12}Aku{W8} nggak{W2} ada{W4} apa-apanya dibanding dia..."
+
+@ASU_KBE:98 ASU 092e2fa3
+"{V0519}{W12}Cewek tadi,{W75} itu Kuryuu dari{W1} Komite Disiplin{W3}{W3}{W4}, kan?"
+
+@ASU_KBE:99 ASU 19fdf5e3
+"{V0520}{W10}Serius, imut,{W48} dan{W1} lagi{W1} sabuk{W5} hitam{W5} judo{W1}{W3}{W3}..."
+
+@ASU_KBE:100 ASU e62238e2
+"{V0521}{W12}Aku{W9} nggak{W1} ada{W1} apa-apanya{W1} dibanding dia{W1}{W24}{W3}{W3}..."
+
+@ASU_KBE:101 PLY 6216afbe
+"Sakino, maaf... aku..."
+
+@ASU_KBE:102 ASU f7bee6bb
+"{V0522}{W8}Jangan buat alasan!"
+
+@ASU_KBE:103 ASU e751bac1
+"{V0523}{W12}Bagaimanapun{W1} bodohnya{W3} aku{W1} menyadari hal-hal begituan...{W84} aku nggak{W10} akan tertipu lagi."
+
+@ASU_KBE:105 ASU 9c8742b6
+"{V0524}{W15}Aku{W8} nggak bisa{W51} jadi teman baikmu lagi,{W60} {Nm}..."
+
+@ASU_KBE:107 ASU 789acdba
+"{V0525}{W10}Jangan pernah bicara padaku lagi!"
+
+@ASU_KBE:109 ASU c2fffb76
+"{V0526}{W10}Selamat tinggal!"
+
+@ASU_KBE:110 PLY 34bde391
+"Ah... Sakino...!"
+
+@ASU_KBE:111 PLY 471fac2d
+(...Kulakukan hal yang nggak bisa ditarik kembali...)
+
+@ASU_KBE:112 PLY 60f1a751
+(Sakino... maaf...)
+
+@ASU_KBE:113 ASU deb86a5b
+"{V0527}{W12}{Nm}..."
+
+@ASU_KBE:114 ASU 6876a9b8
+"{V0528}{W15}Seharusnya aku{W5} nggak{W1} percaya{W1} padamu,{W1}{W1}{W59} {Nm}{W1}{W1}{W1}{W1}..."
+
+@ASU_KBE:115 ASU 304f1b03
+"{V0529}{W15}Kamu{W1} orang yang menyedihkan{W1}{W4}, {Nm}.{W1}{W9}{W78} Hanya karena{W9} aku{W5} buta{W4} soal{W1} cinta{W4}{W1}{W1}{W1}...{W48} {Eh}kamu melakukan ini padaku..."
+
+@ASU_KBE:116 ASU 092619d0
+"{V0530}{W12}Lagi cewek yang beda dari kemarin{W8}{W3}{W1}{W1}...{W83} {Ec}Melakukannya dengan banyak{W3} cewek{W8} begitu...{W42} {Fe9}{Eo}Aku nggak{W3} bisa mempercayainya!"
+
+@ASU_KBE:117 PLY 0ceaf3ba
+"Sakino... aku..."
+
+@ASU_KBE:118 ASU 153c5735
+"{V0531}{W5}Aku{W3} sudah{W2} muak{W1}!{W45} Aku nggak mau dengar alasan apa pun!"
+
+@ASU_KBE:119 ASU 4dc69cd4
+"{V0532}{W12}Bagaimanapun aku{W8} lambat{W1} menyadarinya...{W84} {Fe9}{Eo}aku nggak akan tertipu lagi!"
+
+@ASU_KBE:120 ASU aa87fc9f
+"{V0533}{W12}Aku{W8}...{W45} {Nm}, aku nggak bisa jadi{W60} teman baikmu{W3} lagi..."
+
+@ASU_KBE:121 ASU bd690e56
+"{V0534}{W10}Jangan pernah bicara padaku lagi!"
+
+@ASU_KBE:122 ASU f5c36c7d
+"{V0535}{W12}Selamat tinggal!"
+
+@ASU_KBE:123 PLY aa968cf8
+"Ah! Sakino!"
+
+@ASU_KBE:124 PLY e0164981
+(Aku... aku tak ada harapan. Tidak bisa memilih satu saja, ragu-ragu, menunda sampai sekarang...)
+
+@ASU_KBE:125 PLY 4de7c50b
+(Aku... aku...)
+
+@ASU_KBE:126 ASU 5f470bb0
+"{V0536}{W12}{Nm}..."
+
+@ASU_KBE:127 ASU 02ae7239
+"{V0537}{W12}Jangan-jangan,{W1}{W90} kamu mau bilang kamu{W4} lupa{W4} janji kita{W4}{W2}{W1}{W1}, kan?"
+
+@ASU_KBE:128 PLY b2ecf847
+"Ugh..."
+
+@ASU_KBE:129 ASU 3edfacfe
+"{V0538}{W12}Kamu orang yang menyedihkan,{W4}{W18} {Nm}.{W126} Hanya karena{W8} aku{W5} buta{W3} soal{W3} cinta...{W37} {Ec}melakukannya seperti ini..."
+
+@ASU_KBE:130 ASU b234e3d4
+"{V0505}{W12}Kalau{W5} kamu{W2} suka{W1} orang{W1} lain{W1},{W5} kenapa{W2} nggak bilang saja,{W60} katakan{W1} padaku dengan jujur{W2}{W4}{W4}{W1}{W1}{W1}{W1}!"
+
+@ASU_KBE:131 ASU f0024ba7
+"{V0537}{W12}Jangan-jangan,{W1}{W93} kamu mau bilang kamu{W4} lupa{W3} janji itu,{W4} kan?"
+
+@ASU_KBE:132 ASU 675f4397
+"{V0538}{W10}Kamu orang yang menyedihkan,{W4}{W15} {Nm}.{W124} {Ec}{W5}{Fe6}{Eo}Hanya karena{W12} aku{W8} buta{W4} soal{W4} cinta...{W27} {Ec}melakukannya seperti ini..."
+
+@ASU_KBE:133 ASU 9fe4db14
+"{V0627}{W12}Lalu di atas itu,{W60} cewek yang beda dari kemarin{W6}{W3}...{W47} {Fe9}Aku nggak{W4} bisa mempercayainya!"
+
+@ASU_KBE:134 ASU 708e4a06
+"{V0628}{W8}Aku{W3} sudah{W1} muak!{W48} Aku nggak mau dengar alasan apa pun!"
+
+@ASU_KBE:135 ASU a03eec66
+"{V0629}{W12}Bagaimanapun aku{W8} lambat menyadarinya...{W63} {Fe9}{Eo}aku nggak akan tertipu lagi!"
+
+@ASU_KBE:136 ASU c1cd1ffa
+"{V0630}{W5}Jangan pernah bicara padaku lagi!"
+
+@ASU_KBE:137 ASU 8219400d
+"{V0631}{W12}Selamat tinggal!"
