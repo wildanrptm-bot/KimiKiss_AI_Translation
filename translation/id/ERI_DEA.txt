@@ -1,0 +1,269 @@
+# ERI_DEA -- Indonesia. Edit the line under each @ header. Empty line under a header = untranslated.
+# Format: docs/translation-format.md
+
+@ERI_DEA:17 PLY e1a5efcf
+(Hm? Ada sesuatu terbang turun dari atas.)
+
+@ERI_DEA:20 PLY d007d9c9
+(Fiuh, akhirnya selesai merapikan gudang olahraga.)
+
+@ERI_DEA:24 PLY 6f3e476c
+(Begitu Bu Kawada minta, aku nggak bisa menolak...)
+
+@ERI_DEA:25 PLY 845a09ce
+(Susah menolak kalau Bu Kawada minta...)
+
+@ERI_DEA:26 PLY be0a0485
+(Hm? Ada sesuatu tergeletak di sana?)
+
+@ERI_DEA:28 PLY 52d7c83f
+"Itu pesawat kertas. ...Hah? Bukankah ini kuis kemarin?"
+
+@ERI_DEA:29 PLY fb7f2c38
+"Siapa yang akan melempar hal beginian..."
+
+@ERI_DEA:33 PLY db5e35fd
+"Nilainya... nol... Sebenarnya, kotak jawabannya kosong."
+
+@ERI_DEA:34 PLY 17ea1dd2
+"Namanya... Futami Eriko... Hah? Futami Eriko itu..."
+
+@ERI_DEA:35 PLY 83a90a7f
+"Ah, satu lagi jatuh."
+
+@ERI_DEA:36 PLY 33b5949a
+"Ini juga kosong... Kenapa ada orang yang berbuat begitu..."
+
+@ERI_DEA:37 PLY 2dd76e03
+"Kelihatannya dilempar dari atas gedung..."
+
+@ERI_DEA:41 PLY 44ebd691
+(Tidak ada orang di sini... Bukannya di atas gedung?)
+
+@ERI_DEA:42 PLY 263e79f2
+(Hm? Ada tas di sini...)
+
+@ERI_DEA:43 PLY 20324689
+(Mungkinkah... di atas sana?)
+
+@ERI_DEA:85 - 64c62dc2
+Cewek
+
+@ERI_DEA:87 PLY cdb63969
+"{Ts3}Ah!"
+
+@ERI_DEA:88 PLY f7e57ed8
+"{Ts3}Awas!"
+
+@ERI_DEA:89 ERI c6cb50eb
+"{V5000}{W10}Hah?"
+
+@ERI_DEA:90 PLY ad96dc8c
+"Berbahaya naik ke sana!"
+
+@ERI_DEA:91 ERI 8794fad4
+"{V5001}Berbahaya{W7}?{W5} {W35}...Memangnya?{W60} Di{W2} sini,{W45} anginnya{W1} terasa enak."
+
+@ERI_DEA:92 PLY 767539a6
+"Mungkin, tapi turunlah!"
+
+@ERI_DEA:93 ERI 146df872
+"{V5002}{W10}...Kamu benar.{W35} Baiklah,{W5} kuturun sekarang."
+
+@ERI_DEA:100 ERI aacb0e05
+"{V5003}{W5}Kamunya yang tiba-tiba teriak, jadi {Ec}aku kaget."
+
+@ERI_DEA:101 PLY 5a752ca0
+"M-maaf. Tapi naik ke tempat seperti itu..."
+
+@ERI_DEA:102 ERI 3cda8466
+"{V5004}{W15}Apa{W2} itu{W2} salah{W2}?"
+
+@ERI_DEA:103 PLY 1b1ec621
+"Di sana nggak ada pagar, dan bagaimana kalau terjadi sesuatu?"
+
+@ERI_DEA:107 ERI 2640c28e
+"{V5005}{W3}Bagaimana kalau{W8} terjadi sesuatu?{W73} {F9}Maksudmu aku bisa mati?"
+
+@ERI_DEA:108 PLY 5a319c73
+"Mati? Jangan bilang sembarangan begitu..."
+
+@ERI_DEA:109 ERI 92891212
+"{V5006}{W5}Populasi{W3} dunia{W2} saja berkurang satu.{W43} {Ec}Bukan masalah besar."
+
+@ERI_DEA:110 ERI/PLY 0d80b9d5
+"......"
+
+@ERI_DEA:111 ERI e0899a28
+"{V5007}{W2}Ada apa?{W5} Kenapa wajahmu{W2} menakutkan?"
+
+@ERI_DEA:112.1 - e6b1b0cd
+{Ti0}- Itu bukan cara berpikir yang baik／- Kalau kamu mati, orang akan sedih, bukan?／- ...Jangan-jangan kamu berniat mati?
+
+@ERI_DEA:113 PLY 32c43044
+"Itu bukan cara berpikir yang baik. Kalau kamu mati, kamu kehilangan semuanya."
+
+@ERI_DEA:115 ERI ee942d99
+"{V5008}...{W3}Mungkin iya."
+
+@ERI_DEA:116 PLY f5db6a73
+"Kenapa melempar pesawat kertas dari atas sana?"
+
+@ERI_DEA:117 PLY acce3441
+"Kalau kamu mati, ada orang yang akan sedih, kan?"
+
+@ERI_DEA:118 ERI 5e584012
+"{V5009}{W5}Mungkin..."
+
+@ERI_DEA:119 PLY 18560b5e
+"Kalau begitu, sebaiknya jangan bilang 'mati' sembarangan begitu."
+
+@ERI_DEA:120 ERI bacb21fd
+"{V5010}{W5}Begitu...{W45} akan kulakukan hati-hati."
+
+@ERI_DEA:122 PLY 1be04e20
+"...Jangan-jangan kamu berniat mati?"
+
+@ERI_DEA:123 ERI b106a7f1
+"{V5011}{W5}{Ec}Heh,{W30} {Eo}dari mana ide itu datang?{W45} {Eh}Itu{W25} hal terakhir{W2} yang{W2} akan kulakukan."
+
+@ERI_DEA:124 ERI 553c27dc
+"{V5012}Aku{W5} hanya{W3} melempar pesawat kertas."
+
+@ERI_DEA:125 PLY 7681766d
+"Kalau begitu kenapa naik ke sana?"
+
+@ERI_DEA:126 ERI c7d3f55b
+"{V5013}{W10}Awalnya{W2} aku{W2} melemparnya{W2} di dekat{W2} gym.{W20} Tapi lalu,{W25} {F3}jadi seru..."
+
+@ERI_DEA:127 ERI d6bfffc7
+"{V5014}{W5}Untuk melempar dari tempat tinggi{W5} aku naik ke atap,{W20} dan ternyata ada tempat yang bahkan lebih{W8} tinggi.{W10} {Ec}...Heh."
+
+@ERI_DEA:128 PLY 5deba3f5
+"I-iya..."
+
+@ERI_DEA:129 ERI a952ba59
+"{V5015}Aku{W45} dari kelas 2-B{W2}, namaku{W3} Futami{W2} Eriko.{W45} {Ec}Bukan berarti{W23} perkenalan{W2} itu {Eo}diperlukan."
+
+@ERI_DEA:131 PLY ac6824f8
+"Aku tahu. Kamu genius, kan? Katanya IQ-mu di atas 190..."
+
+@ERI_DEA:132 ERI e298245d
+"{V0000}{W8}Genius, ya...{W90} semua orang bilang begitu..."
+
+@ERI_DEA:133 ERI 31157763
+"{V0001}Tapi,{W25} mungkin{W2} mau{W3} bagaimana lagi.{W15} {Fm3}Toh..."
+
+@ERI_DEA:134 ERI 1efccf7f
+"{V0002}{W5}Orang yang{W8} lebih pintar{W8} dariku{W3},{W25} belum pernah kutemu."
+
+@ERI_DEA:135 PLY de8c6411
+(Dia mengatakan hal luar biasa dengan begitu santai...)
+
+@ERI_DEA:136 ERI 5b341515
+"{V0003}{W5}Dan{W2} kamu{W2} itu{W2} siapa{W10}?"
+
+@ERI_DEA:137 PLY e435c247
+"Aku {Nm} {Nn}, dari kelas 2-A."
+
+@ERI_DEA:138 ERI 88b8a252
+"{V0004}{Nm}, ya.{W105} Pesawat-pesawat kertasku,{W40} {Ec}maukah mengembalikannya?"
+
+@ERI_DEA:139 PLY 122df4f6
+"Hah?"
+
+@ERI_DEA:141 ERI 1235ee6b
+"{V0005}{W5}Kamu{W2} yang mengambilnya, kan?"
+
+@ERI_DEA:142 PLY 7650e9ce
+"I-iya..."
+
+@ERI_DEA:143 ERI a608f03e
+"{V0006}{Ec}{W3}Terima kasih.{Eo}"
+
+@ERI_DEA:144 PLY 80802c12
+"Kenapa melipat lembar ujian jadi pesawat kertas..."
+
+@ERI_DEA:145 ERI 60e1d101
+"{V0007}{W7}Apa itu salah?"
+
+@ERI_DEA:146 PLY 47ce6423
+"Yah, bukan... persis salah, sih..."
+
+@ERI_DEA:147 ERI 83ba4652
+"{V0008}{W2}Heh{W3},{W45} {Eo}kan?"
+
+@ERI_DEA:148 ERI 97422b6d
+"{V0009}{W5}{Ec}Itu kebetulan."
+
+@ERI_DEA:149 PLY bbb6bcd3
+"Kebetulan?"
+
+@ERI_DEA:151 ERI a5438836
+"{V0010}Iya.{W75} Kertas yang di tangan{W30} kebetulan lembar ujian.{W30} {Ec}Kalau ada kertas lain,{W20} akan kupakai itu."
+
+@ERI_DEA:152 PLY 6c6b1e77
+"I-iya..."
+
+@ERI_DEA:153 PLY 82f7fc80
+(Ugh... rasanya seperti dikibulkan...)
+
+@ERI_DEA:154 PLY 20fea22f
+"Tapi kenapa lembar kosong? Kamu genius, kan?"
+
+@ERI_DEA:155 ERI 36a6893d
+"{V0011}{W2}Bukan{W2} lucu?{W30} Aku{W5} dapat nilai{W3} nol{W3}."
+
+@ERI_DEA:156 ERI 31c9374d
+"{V0012}{W10}Aku{W2} ingin melihat reaksi{W2} gurunya.{W20} {Ec}Fufu...{W45} {Eo}Gurunya terlihat bingung."
+
+@ERI_DEA:157.1 - 4a89515e
+{Ti0}- Hahaha, itu brilian／- Itu tidak sopan／- Kamu orang aneh
+
+@ERI_DEA:158 PLY da0b7b7d
+"Hahaha, itu karya agung."
+
+@ERI_DEA:159 ERI c3aefcbf
+"{V0013}{W10}Hmm{W2}...{W30} reaksi seperti itu{W3}...{W3} ya."
+
+@ERI_DEA:160 ERI bdb26f11
+"{V0014}{Ec}Senyum yang{W2} bagus{W3}."
+
+@ERI_DEA:161 PLY b5e29c43
+"Itu tidak sopan."
+
+@ERI_DEA:162 ERI a1923387
+"{V0015}Hmm{W2}...{W35} reaksi seperti itu{W2}...{W10} ya."
+
+@ERI_DEA:163 ERI 29e66763
+"{V0016}Kamu{W3} tipe{W3} yang serius."
+
+@ERI_DEA:164 PLY 77577441
+"Kamu orang aneh."
+
+@ERI_DEA:165 ERI 4d35373c
+"{V0017}{W5}{Ec}Heh,{W50} {Eo}sering{W3} banget{W3} dikata begitu."
+
+@ERI_DEA:167 ERI fed18af0
+"{V0018}{W10}Selamat tinggal,{W5} {Nm}."
+
+@ERI_DEA:168 PLY 45a268f7
+"Ah... S-sampai jumpa..."
+
+@ERI_DEA:170 SYS 8b0a957a
+Futami Eriko... Cewek yang, meski baru saja bertemu, langsung memanggilku dengan nama polos. Anehnya, itu tidak menggangguku.
+
+@ERI_DEA:171 SYS 7fe68757
+IQ-nya di atas 190, tapi dia dapat nilai nol dan melempar lembar ujian itu ke atap sebagai pesawat kertas... Kenapa dia memancing orang seperti itu?
+
+@ERI_DEA:172 SYS 84575049
+Aku tak bisa mengerti apa yang dilakukan para genius. Ada garis tipis antara orang bodoh dan genius... Mudah berhenti di peribahasa semacam itu, tapi...
+
+@ERI_DEA:173 SYS 47dfd490
+Aku mendapati diriku ingin tahu cewek seperti apa dia.
+
+@ERI_DEA:174 SYS e8728eb1
+...Saat dia pamit, jantungku berdetak kencang. Meski baru saja bertemu, rasanya seperti aku tak akan pernah bertemu dia lagi...
+
+@ERI_DEA:175 SYS d4af2e37
+Jadi aku buru-buru mengatakannya. "Sampai jumpa"...
