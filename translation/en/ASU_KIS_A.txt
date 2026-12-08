@@ -1,4 +1,4 @@
-# ASU_KIS_A -- Indonesian (in progress: entries 1-300 of 332).
+# ASU_KIS_A -- Indonesian translation complete (332 records).
 # Format: docs/translation-format.md
 
 @ASU_KIS_A:38 PLY e4cfa1fe
@@ -902,97 +902,97 @@
 "{V0355}{W12}Begitu.{W75} Kalau begitu{W15} mau menyemangati{W3} klub{W3} sepak bola{W3} bersamaku?"
 
 @ASU_KIS_A:386 PLY d00b36d9
-"Cheer?"
+"Bersorak?"
 
 @ASU_KIS_A:387 ASU 38f700d9
-"{V0356}{W12}Yeah.{W60} Kibito{W3} Commercial,{W3} a top-eight{W3} national{W3} power,{W20} {W3}{W5}is{W5} coming{W5} for{W3} an{W5} invitational{W6} match."
+"{V0356}{W12}Iya.{W60} Kibito{W3} Commercial,{W3} salah satu{W3} tim terkuat{W3} di tingkat nasional,{W20} {W3}{W5}akan datang{W5} untuk{W5} berlaga{W3} dalam{W5} pertandingan undangan{W6}."
 
 @ASU_KIS_A:388 PLY d4cd3c17
-"Oh, right, the soccer club plays a match at the school festival every year, doesn't it?"
+"Oh, benar, setiap tahun klub sepak bola bertanding di festival sekolah, ya?"
 
 @ASU_KIS_A:389 ASU 46e0510b
-"{V0357}{W12}Yeah."
+"{V0357}{W12}Iya."
 
 @ASU_KIS_A:390 ASU a509d3d2
-"{V0358}{W10}This{W3} year's{W3} opponent{W3} is{W3} especially{W3} strong,{W25} so{W3} everyone's{W5} fired up."
+"{V0358}{W10}Lawan{W3} kami{W3} tahun{W3} ini{W3} sangat{W3} kuat,{W25} jadi{W3} semua orang{W5} bersemangat."
 
 @ASU_KIS_A:391 PLY 551f3675
-"I see. ...But cheer together? Can't you play, Sakino?"
+"Begitu... Tapi kita menyemangati mereka bersama? Kamu tidak bisa bermain, Sakino?"
 
 @ASU_KIS_A:392 ASU 1a721c49
-"{V0359}{W12}Oh,{W30} {Ec}me?{W6} No{W5} way!{W35} {Eo}It's not official,{W3}{W3}{W3}{W15} but{W5} it's a match{W3} against a{W3} powerhouse team.{W3}{W28} {F8}I can't play..."
+"{V0359}{W12}Oh,{W30} {Ec}aku?{W6} Tidak{W5} mungkin!{W35} {Eo}Ini bukan pertandingan resmi,{W3}{W3}{W3}{W15} tapi{W5} ini pertandingan{W3} melawan{W3} tim yang sangat kuat.{W3}{W28} {F8}Aku tidak bisa bermain..."
 
 @ASU_KIS_A:393 PLY 308d3155
-"I see... That's too bad."
+"Begitu... Sayang sekali."
 
 @ASU_KIS_A:394 ASU b06eb1e4
-"{V0360}{W15}B{W8}ut{W8}...{W63} if I got{W3} to play,{W5} {Ec}{W5}{Fe3}{Eo}I'd be so happy.{W77} {W1}Maybe{W1} I{W2} won't{W2} measure up,{W30} {Fe2}but I want to{W3} test{W3} my{W5} strength{W6}..."
+"{V0360}{W15}T{W8}api{W8}...{W63} kalau aku bisa{W3} ikut bermain{W5} {Ec}{W5}{Fe3}{Eo}aku pasti senang.{W77} {W1}Mungkin{W1} aku{W2} tidak{W2} akan cukup bagus,{W30} {Fe2}tapi aku ingin{W3} menguji{W3} kekuatanku{W5}...{W6}"
 
 @ASU_KIS_A:395 PLY 7f268c9c
-"I get it. I'll cheer for you."
+"Aku mengerti. Aku akan menyemangatimu."
 
 @ASU_KIS_A:396 ASU 02b9d909
-"{V0361}{W15}Thank you..."
+"{V0361}{W15}Terima kasih..."
 
 @ASU_KIS_A:398 ASU ac9180cb
-"{V0362}{W12}I{W10}...{W90} if you're{W3} watching{W3} over me, {Nm},{W45} I feel like I can do anything..."
+"{V0362}{W12}Aku{W10}...{W90} kalau kamu{W3} terus mengawasiku{W3}, {Nm},{W45} rasanya aku bisa melakukan apa pun..."
 
 @ASU_KIS_A:399 PLY 5e807dfd
-(Watching over her... huh...)
+(Menjaganya, ya...)
 
 @ASU_KIS_A:400 ASU 06e0f626
-"{V0363}{W12}Hey,{W120} hold me tight.{W110} So I'll{W6} find{W10} my{W3} courage.{W70} {F9}{Eh}So I... {W50}won't lose..."
+"{V0363}{W12}Hei,{W120} peluk aku erat-erat.{W110} Dengan begitu aku{W6} bisa{W10} menemukan{W3} keberanianku.{W70} {F9}{Eh}Jadi aku... {W50}tidak akan kalah..."
 
 @ASU_KIS_A:405 PLY 4fc31779
-"You can do it, Sakino. Do your best."
+"Kamu pasti bisa, Sakino. Semangat."
 
 @ASU_KIS_A:406 ASU df09063d
-"{V0364}{W12}Yeah..."
+"{V0364}{W12}Iya..."
 
 @ASU_KIS_A:410 ASU 4d89b03f
-"{V0365}{W13}Thank you, {Nm}."
+"{V0365}{W13}Terima kasih, {Nm}."
 
 @ASU_KIS_A:411 ASU ba2be53f
-"{V0366}...{W10}Well,{W20} I'm{W11} going now."
+"{V0366}...{W10}Kalau begitu,{W20} aku{W11} pergi dulu."
 
 @ASU_KIS_A:412 PLY 1a17a932
-"Okay. I'll always be watching over you."
+"Oke. Aku akan selalu mengawasimu."
 
 @ASU_KIS_A:413 ASU 0d97c33d
-"{V0367}Thanks!"
+"{V0367}Terima kasih!"
 
 @ASU_KIS_A:414 PLY 829182a9
-(Is this... really okay...?)
+(Apa ini... benar-benar tidak masalah...?)
 
 @ASU_KIS_A:415 ASU b730af0c
-"{V0368}{W12}What?"
+"{V0368}{W12}Apa?"
 
 @ASU_KIS_A:416 PLY abfec4d3
-"I hope you get to play in the match. I'm cheering for you."
+"Semoga kamu bisa bermain di pertandingan nanti. Aku akan menyemangatimu."
 
 @ASU_KIS_A:417 ASU a16aa287
-"{V0369}{W12}Thanks.{W35} {Ec}{W5}{F9}{Eo}...But{W20} I probably won't get to play."
+"{V0369}{W12}Terima kasih.{W35} {Ec}{W5}{F9}{Eo}...Tapi{W20} sepertinya aku tidak akan bisa bermain."
 
 @ASU_KIS_A:418 ASU f092aa75
-"{V0370}{W12}As long as{W3} everyone does their best{W6} for my share too,{W30}{W10} {Ec}that's enough for me."
+"{V0370}{W12}Asalkan{W3} semua orang berusaha sebaik mungkin{W6} untuk menggantikanku,{W30}{W10} {Ec}itu sudah cukup bagiku."
 
 @ASU_KIS_A:419 ASU e157c1b7
-"{V0371}...{W10}But you know,{W60} {Ec}{W5}{F7}{Eo}when I think about what if I{W3} did play,{W30} {Ec}my heart pounds."
+"{V0371}...{W10}Tapi tahu tidak,{W60} {Ec}{W5}{F7}{Eo}saat membayangkan seandainya aku{W3} benar-benar bermain,{W30} {Ec}jantungku berdebar kencang."
 
 @ASU_KIS_A:420 ASU 267786b8
-"{V0372}{W12}I want to{W3} try{W5} the{W3} Asuka{W3} Turn{W5} we perfected together,{W25} {Nm},{W30} {Fe8}on Kibito Commercial."
+"{V0372}{W12}Aku ingin{W3} mencoba{W5} Putaran{W3} Asuka{W3} yang{W5} kita sempurnakan bersama,{W25} {Nm},{W30} {Fe8}melawan Kibito Commercial."
 
 @ASU_KIS_A:421 PLY 0275bd8a
-"...It'll work, for sure. I'm cheering for you."
+"...Pasti bisa. Aku akan menyemangatimu."
 
 @ASU_KIS_A:422 ASU 09bb140c
-"{V0373}{W12}Yeah,{W30} thank you."
+"{V0373}{W12}Iya,{W30} terima kasih."
 
 @ASU_KIS_A:423 ASU 6e38e0d9
-"{V0374}{W12}Well, I'm{W6} off,{W5} okay?"
+"{V0374}{W12}Kalau begitu, aku{W6} pergi{W5}, ya?"
 
 @ASU_KIS_A:424 ASU 7244f621
-"{V0375}{W12}During{W3} the match,{W56} stay by my side!"
+"{V0375}{W12}Selama{W3} pertandingan nanti,{W56} tetaplah di sisiku!"
 
 @ASU_KIS_A:425 PLY 98adcd37
-"Hey, welcome to the No Way House. Yeah, it's KIS A."
+"Hei, selamat datang di No Way House. Ya, ini KIS A."

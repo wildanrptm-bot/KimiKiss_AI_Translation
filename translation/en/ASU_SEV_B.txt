@@ -1,4 +1,4 @@
-# ASU_SEV_B -- Indonesian (in progress: entries 1-300 of 307).
+# ASU_SEV_B -- Indonesian translation complete (307 records).
 # Format: docs/translation-format.md
 
 @ASU_SEV_B:42 AKI 9a019e20
@@ -902,22 +902,22 @@ Dengan belajar sebanyak ini, hasilnya pasti bagus...
 "{V0880}Apa pun yang terjadi?"
 
 @ASU_SEV_B:386 PLY 2069dbbf
-"Remember? I said I'm Player Sakino's number one fan."
+"Ingat? Kataku, aku penggemar nomor satu Sakino sebagai pemain."
 
 @ASU_SEV_B:387 ASU 4fb971c5
 "{V0881}{Nm}..."
 
 @ASU_SEV_B:388 ASU 6947f515
-"{V0882}With you by my side, {W120}{Nm}, {W30}I feel like I could make any pass, {W50}{F3}even a shot under pressure..."
+"{V0882}Kalau kamu ada di sisiku, {W120}{Nm},{W30} rasanya aku bisa melakukan umpan apa pun,{W50}{F3}bahkan menembak dalam tekanan..."
 
 @ASU_SEV_B:389 ASU 520d1218
-"{V0883}I feel like I could nail it."
+"{V0883}Rasanya aku bisa melakukannya dengan sempurna."
 
 @ASU_SEV_B:390 ASU b2ad1a18
-"{V0884}Thanks{W5} for{W5} listening to my dream, {W50}{F2}{Ec}really..."
+"{V0884}Terima kasih{W5} sudah{W5} mendengarkan impianku, {W50}{F2}{Ec}sungguh..."
 
 @ASU_SEV_B:391 PLY ba518efe
-(Italy's league, huh... That's a huge dream.)
+(Liga Italia, ya... Itu impian yang besar.)
 
 @ASU_SEV_B:392 PLY 370754ce
-(What can I do for Sakino... What is it...?)
+(Apa yang bisa kulakukan untuk Sakino... Apa, ya...?)
